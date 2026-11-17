@@ -47,15 +47,13 @@ const rating = (value: number, count: number) =>
     ? { aggregateRating: { "@type": "AggregateRating", ratingValue: value.toFixed(1), reviewCount: count, bestRating: "5", worstRating: "1" } }
     : {};
 
-const CLINIC_META: Record<Clinic["id"], { label: string; image: string; closes: string; areaServed: string[] }> = {
+const CLINIC_META: Record<Clinic["id"], { image: string; closes: string; areaServed: string[] }> = {
   sector53: {
-    label: "Sector 53 (South Point Mall)",
     image: "/images/clinic/sector-53-storefront.webp",
     closes: "20:00",
     areaServed: ["Gurugram", "Golf Course Road", "DLF Phase 5", "Sector 53"],
   },
   sector57: {
-    label: "Sector 57 (Bestech Central Square)",
     image: "/images/clinic/sector-57-operatory.webp",
     closes: "20:30",
     areaServed: ["Gurugram", "Sushant Lok", "Sector 57", "Golf Course Extension Road"],
@@ -68,7 +66,7 @@ function clinicGraphNode(c: Clinic) {
   return {
     "@type": ["Dentist", "MedicalClinic"],
     "@id": c.id === "sector53" ? ID.clinic53 : ID.clinic57,
-    name: `Dental Krafts, ${meta.label}`,
+    name: c.listingName,
     parentOrganization: { "@id": ID.org },
     url: abs(c.slug),
     image: abs(meta.image),
@@ -77,16 +75,16 @@ function clinicGraphNode(c: Clinic) {
     address: {
       "@type": "PostalAddress",
       streetAddress: c.id === "sector53"
-        ? "DSP-211, 2nd Floor, South Point Mall, Golf Course Road, Sector 53"
-        : "UG-12, 1st Floor, Bestech Central Square Mall, Sushant Lok 2, Sector 57",
+        ? "DSP-211, 2nd Floor, South Point Mall, Golf Course Road, DLF Phase 5, Sector 53"
+        : "UG-12, 1st Floor, Bestech Central Square Mall, Opp. Hong Kong Bazaar Road, Block G, Sushant Lok 2, Sector 57",
       addressLocality: "Gurugram",
       addressRegion: "Haryana",
       postalCode: c.id === "sector53" ? "122002" : "122011",
       addressCountry: "IN",
     },
     geo: { "@type": "GeoCoordinates", ...GEO[c.id] },
-    hasMap: g.url,
-    sameAs: [g.url],
+    hasMap: c.mapsUrl,
+    sameAs: [c.mapsUrl],
     openingHoursSpecification: hours(meta.closes),
     areaServed: meta.areaServed,
     medicalSpecialty: "Dentistry",

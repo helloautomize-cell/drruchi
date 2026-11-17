@@ -29,7 +29,7 @@ function build(): string {
     lines.push(`  - Address: ${c.address}`);
     lines.push(`  - Phone: ${c.phone}`);
     lines.push(`  - Hours: ${c.hoursLabel}, Monday, Tuesday, Thursday–Sunday. Closed Wednesdays.`);
-    lines.push(`  - Map: https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery)}`);
+    lines.push(`  - Map: ${c.mapsUrl}`);
   }
   lines.push("");
   lines.push("## Treatments");

@@ -435,7 +435,7 @@ export default function Home() {
                 <dl className="hrs"><dt>Mon, Tue, Thu–Sun</dt><dd>{c.hoursLabel}</dd><dt>Wednesday</dt><dd>Closed</dd></dl>
                 <p className="near" style={{ margin: 0 }}>Near {c.nearby.join(", ")}</p>
                 <div className="row" style={{ marginTop: 6 }}>
-                  <a className="btn btn-p btn-sm" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery)}`} target="_blank" rel="noopener"><Icon name="map-pin" cls="ic ic-sm" /> Directions</a>
+                  <a className="btn btn-p btn-sm" href={c.mapsUrl} target="_blank" rel="noopener"><Icon name="map-pin" cls="ic ic-sm" /> Directions</a>
                   <a className="btn btn-s btn-sm" href={c.phoneHref}><Icon name="phone-call" cls="ic ic-sm" /> {c.phone}</a>
                 </div>
               </div>

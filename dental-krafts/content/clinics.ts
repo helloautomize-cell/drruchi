@@ -12,7 +12,12 @@ export type Clinic = {
   closeMin: number;
   hoursLabel: string;
   closedDay: number; // 3 = Wednesday
-  mapQuery: string;
+  /** Canonical name matching the Google Business Profile / JSON-LD name. */
+  listingName: string;
+  /** Google Business Profile short link. */
+  mapsUrl: string;
+  /** Lazy iframe src for the footer map (no API key needed). */
+  mapEmbedSrc: string;
   nearby: string[];
   driveTimes: [string, string][];
   image: string;
@@ -35,7 +40,10 @@ export const clinics: Clinic[] = [
     closeMin: 1200,
     hoursLabel: "10 am – 8 pm",
     closedDay: 3,
-    mapQuery: "Dental Krafts Sector 53 Gurgaon",
+    listingName: "Dental Krafts, Sector 53 (South Point Mall)",
+    mapsUrl: "https://maps.app.goo.gl/p8Reh2dkz6BjWugJA",
+    mapEmbedSrc:
+      "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s14824324156040072020",
     nearby: ["DLF Phase 5", "Sectors 54 and 55", "Sushant Lok", "Nirvana Country"],
     driveTimes: [
       ["Golf Course Rd", "5 min"],
@@ -66,7 +74,10 @@ export const clinics: Clinic[] = [
     closeMin: 1230,
     hoursLabel: "10 am – 8:30 pm",
     closedDay: 3,
-    mapQuery: "Dental Krafts Sector 57 Gurgaon",
+    listingName: "Dental Krafts, Sector 57 (Bestech Central Square)",
+    mapsUrl: "https://maps.app.goo.gl/8fb4yLBerubmNbMD6",
+    mapEmbedSrc:
+      "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s511340412253274476",
     nearby: ["Sectors 56 and 57", "Sushant Lok 2", "Golf Course Extension Road"],
     driveTimes: [
       ["Golf Course Rd", "8 min"],

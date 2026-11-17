@@ -43,7 +43,7 @@ function build(): string {
     L.push(`Address: ${c.address}`);
     L.push(`Phone: ${c.phone}`);
     L.push(`Hours: ${c.hoursLabel}, Monday, Tuesday, Thursday–Sunday. Closed Wednesdays.`);
-    L.push(`Map: https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery)}`);
+    L.push(`Map: ${c.mapsUrl}`);
     L.push(`Areas nearby: ${c.nearby.join(", ")}`);
     L.push(`Drive times: ${c.driveTimes.map(([f, m]) => `${f} ${m}`).join("; ")}`);
     L.push("");

@@ -58,7 +58,7 @@ export default function Sector53() {
           <ClinicWeek clinicId={c.id} />
           <div className="row" style={{ margin: 0 }}>
             <a className="btn btn-p btn-sm" href={c.phoneHref}><Icon name="phone-call" cls="ic ic-sm" /> Call {c.phone}</a>
-            <a className="btn btn-s btn-sm" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery)}`} target="_blank" rel="noopener"><Icon name="map-pin" cls="ic ic-sm" /> Directions</a>
+            <a className="btn btn-s btn-sm" href={c.mapsUrl} target="_blank" rel="noopener"><Icon name="map-pin" cls="ic ic-sm" /> Directions</a>
           </div>
         </aside>
       </div>

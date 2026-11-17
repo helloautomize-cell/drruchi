@@ -32,7 +32,7 @@ export default function ContactUs() {
               <a className="chip" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> WhatsApp us</a>
             </div>
           </div>
-          <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/clinic/reception-lounge-wide.webp" width={1128} height={624} alt="The Dental Krafts reception lounge" /></div>
+          <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/clinic/reception-lounge-wide.webp" width={1128} height={624} alt="The Dental Krafts reception lounge" fetchPriority="high" /></div>
         </div>
       </div></section>
 
@@ -56,7 +56,7 @@ export default function ContactUs() {
                 <dl className="hrs"><dt>Mon, Tue, Thu–Sun</dt><dd>{c.hoursLabel}</dd><dt>Wednesday</dt><dd>Closed</dd></dl>
                 <p className="near" style={{ margin: 0 }}>Near {c.nearby.join(", ")}</p>
                 <div className="row" style={{ marginTop: 6 }}>
-                  <a className="btn btn-p btn-sm" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery)}`} target="_blank" rel="noopener"><Icon name="map-pin" cls="ic ic-sm" /> Directions</a>
+                  <a className="btn btn-p btn-sm" href={c.mapsUrl} target="_blank" rel="noopener"><Icon name="map-pin" cls="ic ic-sm" /> Directions</a>
                   <a className="btn btn-s btn-sm" href={c.phoneHref}><Icon name="phone-call" cls="ic ic-sm" /> {c.phone}</a>
                   <Link className="tl" href={c.slug}>Clinic page <Icon name="arrow-right" cls="ic ic-sm" /></Link>
                 </div>
