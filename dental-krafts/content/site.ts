@@ -14,7 +14,6 @@ export const site = {
   signage: "Expert Dentists from AIIMS & PGI (CHD)",
   // feature flags
   showGoogleRating: false,
-  bookingEndpoint: process.env.BOOKING_ENDPOINT ?? "",
   gaId: "G-435EXMXJGW",
 };
 

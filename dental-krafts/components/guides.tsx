@@ -6,6 +6,7 @@ import { Eb } from "./bits";
 import { GUIDE_AUTHORS, GUIDE_CATEGORIES, type Guide } from "@/content/guides";
 import { clinics } from "@/content/clinics";
 import { site } from "@/content/site";
+import { waUrl } from "@/lib/whatsapp";
 
 /** Intrinsic sizes of the webp files in /public/images (avoids layout shift). */
 const DIMS: Record<string, [number, number]> = {
@@ -86,7 +87,7 @@ export function TreatmentCard({ g }: { g: Guide }) {
   );
 }
 
-const WA_ASK = "https://wa.me/919810448720?text=I%20have%20a%20question%20for%20the%20dentists";
+const WA_ASK = waUrl("I have a question for the dentists");
 
 /** Peach "Ask the dentists" card that spans two grid columns. */
 export function AskCard({ hidden = false }: { hidden?: boolean }) {
@@ -109,7 +110,7 @@ export function BookBand({ id }: { id: string }) {
       <div>
         <Eb>Book a visit</Eb>
         <h2 className="d gd-h2" id={id}>Questions about <em>your</em> teeth?</h2>
-        <p className="lead">Call either clinic, message us on WhatsApp, or send a request and we will call you back to find a time.</p>
+        <p className="lead">Call either clinic, message us on WhatsApp, or send a request on WhatsApp and we will confirm a time.</p>
       </div>
       <div className="gd-book-act">
         <Link className="btn btn-p" href="/contact-us">Book a visit <Icon name="arrow-right" cls="ic ic-sm" /></Link>

@@ -29,7 +29,7 @@ export default function PrivacyPolicy() {
           <h2>1. Information we collect</h2>
           <p>When you interact with Dental Krafts, we may collect the following types of information:</p>
           <ul>
-            <li><b>Website enquiry information:</b> when you submit an appointment or contact form, we collect the name, email address, phone number, preferred date, and message that you provide.</li>
+            <li><b>Website enquiry information:</b> when you send an appointment request through WhatsApp, the details you provide (name, phone number, preferred day and enquiry) reach the practice&rsquo;s WhatsApp number.</li>
             <li><b>Clinic information:</b> this may include contact details, relevant medical or dental history, and other information needed to provide care.</li>
             <li><b>Treatment records:</b> details of your dental treatments and visits to our clinic.</li>
             <li><b>Payment information:</b> information related to your transactions and billing.</li>
@@ -39,7 +39,7 @@ export default function PrivacyPolicy() {
           <ul>
             <li><b>To provide dental services:</b> to offer you customised treatment plans and care based on your specific needs.</li>
             <li><b>To improve our services:</b> to enhance our services and ensure we meet your expectations.</li>
-            <li><b>To respond to enquiries:</b> website enquiries are delivered to our practice-controlled email account so our team can contact you about your request.</li>
+            <li><b>To respond to enquiries:</b> appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice&rsquo;s WhatsApp number. The website itself does not store or email them.</li>
             <li><b>To communicate with you:</b> to provide appointment information and appropriate follow-up communication.</li>
             <li><b>To process payments:</b> to handle billing and payment transactions securely.</li>
           </ul>
@@ -48,7 +48,7 @@ export default function PrivacyPolicy() {
           <p>We use reasonable administrative and technical measures intended to protect personal information from unauthorized access or disclosure. No internet transmission or storage system can be guaranteed to be completely secure.</p>
           <ul>
             <li><b>Limited access:</b> access is limited to staff and service providers who need the information for the purposes described in this policy.</li>
-            <li><b>Email delivery:</b> website forms are sent through the clinic's configured email service. Please do not include sensitive medical information in a website enquiry.</li>
+            <li><b>WhatsApp delivery:</b> appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice&rsquo;s WhatsApp number. The website itself does not store or email them. Please do not include sensitive medical information in a website enquiry.</li>
           </ul>
 
           <h2>4. Sharing your information</h2>

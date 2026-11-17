@@ -15,6 +15,7 @@ import { caseByFile } from "@/content/results";
 import { reviewById } from "@/content/reviews";
 import { site } from "@/content/site";
 import { JsonLd, medicalProcedure, medicalWebPage, faqPage, breadcrumb } from "@/lib/schema";
+import { waUrl } from "@/lib/whatsapp";
 import { emLast } from "@/lib/inner";
 
 export const ensureStatic = "navigation";
@@ -85,7 +86,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
           <p className="sub">{v?.answer ?? t.sub}</p>
           <div className="row">
             <Link className="btn btn-p" href={`/contact-us?concern=${encodeURIComponent(t.name)}`}>Book a consultation <Icon name="arrow-right" cls="ic ic-sm" /></Link>
-            <a className="btn btn-wa" href={`https://wa.me/919810448720?text=${encodeURIComponent(`Hello Dental Krafts, I'd like to ask about ${t.name.toLowerCase()}.`)}`}><Icon name="whatsapp" cls="ic ic-sm" /> Ask on WhatsApp</a>
+            <a className="btn btn-wa" href={waUrl(`Hello Dental Krafts, I'd like to ask about ${t.name.toLowerCase()}.`)}><Icon name="whatsapp" cls="ic ic-sm" /> Ask on WhatsApp</a>
           </div>
           <p className="th-led">Led by <Link href={who.href}><b>{who.label}</b></Link></p>
         </div>

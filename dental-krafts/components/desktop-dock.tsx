@@ -4,20 +4,7 @@ import { Icon } from "./icons";
 import { OpenStatus } from "./open-status";
 import { clinics } from "@/content/clinics";
 import { site } from "@/content/site";
-
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
-const track = (event: string, params?: Record<string, unknown>) => {
-  try {
-    window.gtag?.("event", event, params);
-  } catch {
-    /* analytics must never break the UI */
-  }
-};
+import { track } from "@/lib/track";
 
 /** Desktop-only floating WhatsApp + Call dock. The mobile counterpart is the
     .mbar (StickyBar) — CSS keeps them mutually exclusive at the 1024px line. */

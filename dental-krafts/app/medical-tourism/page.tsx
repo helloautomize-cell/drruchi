@@ -6,6 +6,7 @@ import { Icon } from "@/components/icons";
 import { clinics } from "@/content/clinics";
 import { site } from "@/content/site";
 import { JsonLd, ID, LAST_REVIEWED, faqPage, breadcrumb } from "@/lib/schema";
+import { waUrl } from "@/lib/whatsapp";
 
 const META_TITLE = "Dental Tourism in India | Dental Care | Dental Krafts";
 const META_DESC = "Visiting Delhi NCR? Get your X-rays reviewed before you travel, a written plan and specialist care from AIIMS and PGIMER-trained dentists at two clinics in Gurgaon.";
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
   },
 };
 
-const WA_PLAN = `https://wa.me/919810448720?text=${encodeURIComponent("Hello Dental Krafts, I'd like to plan a dental visit from abroad.")}`;
+const WA_PLAN = waUrl("Hello Dental Krafts, I'd like to plan a dental visit from abroad.");
 const TI = (f: string) => `/images/tourism/${f}`;
 
 const FAQS = [

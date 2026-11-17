@@ -1,13 +1,15 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Icon } from "./icons";
 import { FitSelect } from "./concierge";
-import { Icon as I2 } from "./icons";
 import { site } from "@/content/site";
 import { clinics } from "@/content/clinics";
 import { OpenStatus } from "./open-status";
+import { validateBooking, bookingWhatsappUrl, openWhatsApp, NAME_ERR } from "@/lib/booking";
+import { WA_NUMBER } from "@/lib/whatsapp";
+import { track } from "@/lib/track";
 
 const DOC_OPTS = ["either dentist", "Dr Ruchi Goel", "Dr Parmod Gulia"];
 const CONCERN_OPTS = ["missing teeth", "tooth pain", "a broken tooth", "crooked teeth", "stained teeth", "my child's teeth", "dentures", "a second opinion", "a check-up"];
@@ -104,8 +106,14 @@ export function BookingV5() {
   const [tm, setTm] = useState("morning");
   const [days, setDays] = useState<DayPill[]>([]);
   const [err, setErr] = useState("");
-  const [done, setDone] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [sent, setSent] = useState("");
+  const nameRef = useRef<HTMLInputElement>(null);
+  const phoneRef = useRef<HTMLInputElement>(null);
+  const okRef = useRef<HTMLHeadingElement>(null);
+
+  useEffect(() => {
+    if (sent) okRef.current?.focus();
+  }, [sent]);
 
   useEffect(() => {
     /* "Earliest we can" + next 8 open days, skipping Wednesday (clinic closed). */
@@ -137,28 +145,31 @@ export function BookingV5() {
     return () => window.removeEventListener("dk-book", onBook);
   }, []);
 
-  const msg = `Hello Dental Krafts, my name is ${name.trim() || "…"}. I'd like to see ${doctor} about ${topic} at ${clinic}, on ${day} (${tm}).`;
-  const wa = `https://wa.me/919810448720?text=${encodeURIComponent(msg)}`;
-
-  async function submit(e: React.FormEvent) {
+  function submit(e: React.FormEvent) {
     e.preventDefault();
     setErr("");
     if (hp) return;
+    const bad = validateBooking({ name, phone });
+    if (bad) {
+      setErr(bad);
+      (bad === NAME_ERR ? nameRef : phoneRef).current?.focus();
+      return;
+    }
     const p = phone.replace(/\D/g, "");
-    if (!name.trim()) return setErr("Please enter your name.");
-    if (p.length !== 10) return setErr("Please enter a 10-digit mobile number.");
-    setBusy(true);
-    try {
-      if (site.bookingEndpoint) {
-        await fetch(site.bookingEndpoint, {
-          method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ name: name.trim(), phone: p, topic, clinic, doctor, day, time: tm }),
-        });
-      }
-      setDone(`Thanks, ${name.trim()}. We'll call you on ${p.replace(/(\d{5})(\d{5})/, "$1 $2")} within working hours to confirm ${day} with ${doctor}.`);
-    } catch {
-      setErr("Something went wrong — please WhatsApp or call us instead.");
-    } finally { setBusy(false); }
+    const dp = days.find((d) => d.value === day);
+    const dayLabel = day === "the earliest day" ? "Earliest we can" : dp ? `${dp.label} ${dp.sub}` : day;
+    const url = bookingWhatsappUrl([
+      ["Your name", name],
+      ["Mobile number", p.replace(/(\d{5})(\d{5})/, "$1 $2")],
+      ["Who would you like to see?", V5_DOC.find((o) => o.v === doctor)?.label ?? doctor],
+      ["What is it about?", V5_CON.find((o) => o.v === topic)?.label ?? topic],
+      ["Which clinic?", V5_CLINIC.find((o) => o.v === clinic)?.label ?? clinic],
+      ["When suits you?", `${dayLabel} · ${tm[0].toUpperCase() + tm.slice(1)}`],
+    ]);
+    track("whatsapp_click", { placement: "booking_form" });
+    track("generate_lead", { form_type: "booking_whatsapp" });
+    openWhatsApp(url);
+    setSent(url);
   }
 
   const seg = (name: string, opts: { v: string; label: string; img?: string }[], val: string, set: (v: string) => void, cls = "") => (
@@ -188,14 +199,14 @@ export function BookingV5() {
         </div>
       </aside>
       <form className="dk5-frm" onSubmit={submit} noValidate>
-        {!done && (
+        {!sent && (
           <div>
             <p className="eb"><span className="tri"><i /><i /><i /></span>Book a visit</p>
             <h2 className="d h2">Book in under a <em>minute</em>.</h2>
-            <p className="dk5-sub">Pick what suits you. We'll call you back within working hours to confirm a time.</p>
+            <p className="dk5-sub">Pick what suits you. WhatsApp will open with your request written for you — press Send and we&rsquo;ll confirm your slot by WhatsApp or phone.</p>
             <div className="dk5-two">
-              <label className="dk5-fld"><span>Your name</span><input autoComplete="name" placeholder="Full name" value={name} onChange={(e) => setName(e.target.value)} /></label>
-              <label className="dk5-fld"><span>Mobile number</span><span className="dk5-pre"><i>+91</i><input inputMode="numeric" autoComplete="tel-national" maxLength={11} placeholder="10-digit mobile" value={phone} onChange={(e) => setPhone(e.target.value)} /></span></label>
+              <label className="dk5-fld"><span>Your name</span><input ref={nameRef} autoComplete="name" placeholder="Full name" value={name} onChange={(e) => setName(e.target.value)} /></label>
+              <label className="dk5-fld"><span>Mobile number</span><span className="dk5-pre"><i>+91</i><input ref={phoneRef} inputMode="numeric" autoComplete="tel-national" maxLength={11} placeholder="10-digit mobile" value={phone} onChange={(e) => setPhone(e.target.value)} /></span></label>
             </div>
             <fieldset><legend>Who would you like to see?</legend>{seg("doc", V5_DOC, doctor, setDoctor, " dk5-who")}</fieldset>
             <fieldset><legend>What is it about?</legend>{seg("con", V5_CON, topic, setTopic)}</fieldset>
@@ -214,16 +225,22 @@ export function BookingV5() {
               <p className="fine">By sending this, you agree Dental Krafts may contact you about your enquiry. See our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
               <p className="err" role="alert">{err}</p>
               <div className="dk5-bt">
-                <a className="btn btn-wa" href={wa} target="_blank" rel="noopener"><I2 name="whatsapp" cls="ic ic-sm" />Send on WhatsApp</a>
-                <button className="btn btn-p" type="submit" disabled={busy}>{busy ? "Sending…" : "Request a call back"} <I2 name="arrow-right" cls="ic ic-sm" /></button>
+                <button className="btn btn-wa" type="submit"><Icon name="whatsapp" cls="ic ic-sm" /> Send on WhatsApp</button>
               </div>
+              <p className="fine dk5-wn">WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.</p>
+              <noscript><p className="fine dk5-wn"><a href={site.whatsappLink}>Message us on WhatsApp</a> instead.</p></noscript>
             </div>
           </div>
         )}
-        <div className={`dk5-ok${done ? " show" : ""}`} role="status" aria-live="polite">
-          <span className="tick"><I2 name="check" cls="ic" /></span>
-          <h3 className="d">Request received.</h3>
-          <p>{done}</p>
+        <div className={`dk5-ok${sent ? " show" : ""}`} role="status" aria-live="polite">
+          <span className="tick"><Icon name="check" cls="ic" /></span>
+          <h3 className="d" tabIndex={-1} ref={okRef}>Your message is ready in WhatsApp</h3>
+          <p>Press Send in WhatsApp to request your appointment. The {site.name} team will confirm your time by WhatsApp or phone.</p>
+          <div className="row" style={{ margin: 0, justifyContent: "center" }}>
+            <a className="btn btn-wa btn-sm" href={sent} target="_blank" rel="noopener"><Icon name="whatsapp" cls="ic ic-sm" /> Open WhatsApp again</a>
+            <button type="button" className="btn btn-s btn-sm" onClick={() => setSent("")}>Edit details</button>
+          </div>
+          <p className="fine">No WhatsApp? Call <a href={`tel:+${WA_NUMBER}`}>{site.whatsapp}</a></p>
         </div>
       </form>
     </div>
@@ -240,8 +257,14 @@ export function BookingForm({ presetClinic, presetDoctor, presetConcern }: { pre
   const [phone, setPhone] = useState("");
   const [hp, setHp] = useState("");
   const [err, setErr] = useState("");
-  const [done, setDone] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [sent, setSent] = useState("");
+  const nameRef = useRef<HTMLInputElement>(null);
+  const phoneRef = useRef<HTMLInputElement>(null);
+  const okRef = useRef<HTMLParagraphElement>(null);
+
+  useEffect(() => {
+    if (sent) okRef.current?.focus();
+  }, [sent]);
 
   useEffect(() => {
     // next 12 days, skipping Wednesdays
@@ -272,35 +295,36 @@ export function BookingForm({ presetClinic, presetDoctor, presetConcern }: { pre
     return () => window.removeEventListener("dk-book", onBook);
   }, [presetConcern, presetClinic, presetDoctor]);
 
-  const sentence = `Hello Dental Krafts, my name is ${name.trim() || "…"}. I'd like to see ${doctor} about ${concern} at ${clinic}${day ? ` on ${day}` : ", on the earliest day"}.`;
-  const wa = `https://wa.me/919810448720?text=${encodeURIComponent(sentence)}`;
-
-  async function submit(e: React.FormEvent) {
+  function submit(e: React.FormEvent) {
     e.preventDefault();
     setErr("");
     if (hp) return;
-    if (!name.trim()) return setErr("Please enter your name.");
-    if (phone.replace(/\D/g, "").length !== 10) return setErr("Please enter a 10-digit mobile number.");
-    setBusy(true);
-    try {
-      if (site.bookingEndpoint) {
-        await fetch(site.bookingEndpoint, {
-          method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ name: name.trim(), phone, concern, clinic, doctor, day }),
-        });
-      }
-      setDone(`Thanks, ${name.trim()}. We'll call you from +91 98104 48720 within working hours.`);
-    } catch {
-      setErr("Something went wrong — please WhatsApp or call us instead.");
-    } finally { setBusy(false); }
+    const bad = validateBooking({ name, phone });
+    if (bad) {
+      setErr(bad);
+      (bad === NAME_ERR ? nameRef : phoneRef).current?.focus();
+      return;
+    }
+    const url = bookingWhatsappUrl([
+      ["Your name", name],
+      ["Dentist", doctor],
+      ["Concern", concern],
+      ["Clinic", clinic],
+      ["Preferred day", day || "the earliest day"],
+      ["Mobile number", phone],
+    ]);
+    track("whatsapp_click", { placement: "booking_form" });
+    track("generate_lead", { form_type: "booking_whatsapp" });
+    openWhatsApp(url);
+    setSent(url);
   }
 
   return (
     <form className="bk" onSubmit={submit} noValidate data-r>
-      {!done && (
+      {!sent && (
         <div>
           <p className="sent">Hello, my name is{" "}
-            <input className="w" autoComplete="name" placeholder="your name" aria-label="Your name" value={name} onChange={(e) => setName(e.target.value)} />. I'd like to see{" "}
+            <input ref={nameRef} className="w" autoComplete="name" placeholder="your name" aria-label="Your name" value={name} onChange={(e) => setName(e.target.value)} />. I'd like to see{" "}
             <FitSelect id="b-doc" label="Dentist" value={doctor} onChange={setDoctor}>
               {DOC_OPTS.map((o) => <option key={o}>{o}</option>)}
             </FitSelect>{" "}
@@ -319,21 +343,28 @@ export function BookingForm({ presetClinic, presetDoctor, presetConcern }: { pre
               <option value="">the earliest day</option>
               {days.map((d) => <option key={d} value={d}>{d}</option>)}
             </FitSelect>. Please call me on{" "}
-            <input className="w" inputMode="numeric" autoComplete="tel-national" placeholder="10-digit mobile" aria-label="10-digit mobile number" maxLength={10} value={phone} onChange={(e) => setPhone(e.target.value)} />.
+            <input ref={phoneRef} className="w" inputMode="numeric" autoComplete="tel-national" placeholder="10-digit mobile" aria-label="10-digit mobile number" maxLength={10} value={phone} onChange={(e) => setPhone(e.target.value)} />.
           </p>
           <input className="hp" tabIndex={-1} autoComplete="off" aria-hidden="true" value={hp} onChange={(e) => setHp(e.target.value)} />
           <p className="err" role="alert" aria-live="polite">{err}</p>
           <div className="foot">
             <p>By sending this, you agree Dental Krafts may contact you about your enquiry. See our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
             <div className="row" style={{ margin: 0 }}>
-              <a className="btn btn-wa" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" cls="ic ic-sm" /> Send on WhatsApp</a>
-              <button className="btn btn-p" type="submit" disabled={busy}>{busy ? "Sending…" : "Request appointment"} <Icon name="arrow-right" cls="ic ic-sm" /></button>
+              <button className="btn btn-wa" type="submit"><Icon name="whatsapp" cls="ic ic-sm" /> Send on WhatsApp</button>
             </div>
+            <p className="bk-wn">WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.</p>
+            <noscript><p className="bk-wn"><a href={site.whatsappLink}>Message us on WhatsApp</a> instead.</p></noscript>
           </div>
         </div>
       )}
-      <div className={`ok${done ? " show" : ""}`} aria-live="polite">
-        <p className="sent">{done || "Thank you. We'll call you within working hours."}</p>
+      <div className={`ok${sent ? " show" : ""}`} role="status" aria-live="polite">
+        <p className="sent" tabIndex={-1} ref={okRef}>Your message is ready in WhatsApp</p>
+        <p style={{ margin: "16px auto 0", maxWidth: "46ch" }}>Press Send in WhatsApp to request your appointment. The {site.name} team will confirm your time by WhatsApp or phone.</p>
+        <div className="row" style={{ justifyContent: "center" }}>
+          <a className="btn btn-wa btn-sm" href={sent} target="_blank" rel="noopener"><Icon name="whatsapp" cls="ic ic-sm" /> Open WhatsApp again</a>
+          <button type="button" className="btn btn-s btn-sm" onClick={() => setSent("")}>Edit details</button>
+        </div>
+        <p className="fine" style={{ marginTop: 14 }}>No WhatsApp? Call <a href={`tel:+${WA_NUMBER}`}>{site.whatsapp}</a></p>
       </div>
     </form>
   );
