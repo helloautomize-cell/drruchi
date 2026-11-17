@@ -6,6 +6,18 @@ import { GuideBrowser } from "./guides-client";
 import { GuideCard, AskCard, BookBand, WA_ASK } from "./guides";
 import { GUIDE_CATEGORIES, GUIDE_AUTHORS, guidesByDate, type Guide, type DoctorKey } from "@/content/guides";
 import { JsonLd, guidesIndexGraph, guideCategoryGraph } from "@/lib/schema";
+import { ANSWERS, ANSWER_TOPICS, type AnswerTopic } from "@/content/answers";
+
+/** Guide category -> answer topics shown on that category page. */
+const CAT_TOPICS: Record<string, AnswerTopic[]> = {
+  "implants-and-missing-teeth": ["missing-teeth"],
+  "root-canal-and-saving-teeth": ["saving-teeth", "pain-emergencies"],
+  "smile-design": ["smile-straightening"],
+  "braces-and-aligners": ["smile-straightening"],
+  "kids-teeth": ["children"],
+  "gums-and-everyday-care": ["checkups-gums"],
+};
+const BRACES = ["clear-aligners-or-braces", "when-should-my-child-get-braces"];
 
 /**
  * The /guides list view — also used by /guides/category/[category] with
@@ -55,8 +67,31 @@ export function GuideIndex({ catSlug }: { catSlug?: string }) {
           {rest.map((g) => <GuideCard key={g.slug} g={g} hidden={hide(g)} sizes="(min-width:981px) 30vw, 100vw" />)}
           <AskCard hidden={!!cat} />
         </div>
-        <p className="gd-empty" hidden={visible > 0}>No guides on this topic yet. <a href={WA_ASK} rel="noopener" target="_blank">Ask us on WhatsApp</a> and we may write one.</p>
+        <p className="gd-empty" hidden={visible > 0}>No long guide on this topic yet; the short answers below cover the questions patients ask most. <a href={WA_ASK} rel="noopener" target="_blank">Ask us on WhatsApp</a> if yours is missing.</p>
       </GuideBrowser>
+
+      {(() => {
+        const topics = cat ? CAT_TOPICS[cat.slug] ?? [] : ANSWER_TOPICS.map((t) => t.slug);
+        let list = ANSWERS.filter((a) => topics.includes(a.topic));
+        if (cat?.slug === "braces-and-aligners") list = list.filter((a) => BRACES.includes(a.slug));
+        if (cat?.slug === "smile-design") list = list.filter((a) => !BRACES.includes(a.slug));
+        if (!cat) list = list.slice(0, 9);
+        if (!list.length) return null;
+        return (
+          <section className="sec ans-hub" aria-labelledby="pa-guides"><div className="wrap">
+            <div className="ans-group-h">
+              <span className="ans-badge" aria-hidden="true"><Icon name="search" cls="ic" /></span>
+              <div><h2 className="d gd-h2" id="pa-guides">Patient answers{cat ? <> on {cat.name.toLowerCase()}</> : null}</h2><p>Short pages that start with a direct answer, reviewed by Dr Ruchi Goel or Dr Parmod Gulia.</p></div>
+            </div>
+            <ul className="ans-cards">
+              {list.map((a) => (
+                <li key={a.slug}><Link href={`/answers/${a.slug}`}><b>{a.title}</b><span>{a.description}</span><i>Read the answer <Icon name="arrow-right" cls="ic ic-sm" /></i></Link></li>
+              ))}
+            </ul>
+            <p style={{ marginTop: 18 }}><Link className="tl" href="/answers">All {ANSWERS.length} patient answers <Icon name="arrow-right" cls="ic ic-sm" /></Link></p>
+          </div></section>
+        );
+      })()}
 
       <section className="gd-writers"><div className="wrap">
         <div className="gd-writers-h"><Eb>Who writes these guides</Eb><h2 className="d gd-h2">Two specialists, <em>side by side.</em></h2></div>

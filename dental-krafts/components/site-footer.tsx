@@ -37,8 +37,8 @@ export function SiteFooter() {
           <li><Link href="/guides">Patient guides</Link></li>
           <li><Link href="/answers">Patient answers</Link></li>
           <li><Link href="/blog">Blog</Link></li>
-          <li><Link href="/best-dental-clinic-gurgaon">Choosing a dental clinic</Link></li>
-          <li><Link href="/best-dental-clinic-golf-course-road-gurgaon">Dentist on Golf Course Road</Link></li>
+          <li><Link href="/answers/which-dentist-do-i-need">Choosing a dentist</Link></li>
+          <li><Link href="/dental-clinic-sector-53-gurgaon">Dentist on Golf Course Road</Link></li>
           <li><Link href="/about-us">About</Link></li>
           <li><Link href="/japanese" lang="ja">日本語</Link> · <Link href="/korean" lang="ko">한국어</Link></li>
         </ul></div>

@@ -22,12 +22,12 @@ const QUOTE = reviewById("bijay");
 
 const TOP8: [string, string, string][] = [
   ["Kids' dentistry", "Dr Parmod", "/pediatric-dentist"],
-  ["Root canal treatment", "Either dentist", "/root-canal-treatment"],
+  ["Root canal treatment", "Dr Parmod Gulia", "/root-canal-treatment"],
   ["Dental implants", "Dr Ruchi", "/dental-implants"],
   ["Crowns and bridges", "Dr Ruchi", "/dental-crowns"],
-  ["Teeth whitening", "Either dentist", "/teeth-whitening"],
-  ["Teeth cleaning", "Either dentist", "/teeth-cleaning"],
-  ["Braces and aligners", "Either dentist", "/teeth-braces"],
+  ["Teeth whitening", "Dr Parmod Gulia", "/teeth-whitening"],
+  ["Teeth cleaning", "Dr Parmod Gulia", "/teeth-cleaning"],
+  ["Braces and aligners", "Dr Parmod Gulia", "/teeth-braces"],
   ["Emergency care", "Call us", "/emergency-dentist"],
 ];
 
@@ -74,7 +74,7 @@ export default function Sector57() {
           <h2 className="d h2" style={{ margin: "22px 0 18px" }}>Opposite <em>Hong Kong</em> Bazaar.</h2>
           <div className="prose">
             <p>Bestech Central Square is opposite Hong Kong Bazaar, near Kendriya Vihar, Sector 56. We're on the 1st floor, unit UG-12.</p>
-            <p>Parking and which entrance to use: to be confirmed by the clinic.</p>
+            <p>Ample parking is available in and around the mall.</p>
           </div>
         </div>
         <div className="drive">
@@ -92,7 +92,7 @@ export default function Sector57() {
           <h2 className="d h2" style={{ margin: "22px 0 18px" }}>A room of their own for the little <em>ones</em>.</h2>
           <div className="prose">
             <p>Sector 57 has twin treatment rooms, plus a children's room with its own murals and a kid-sized chair. Children get to look around and settle in before anyone picks up an instrument.</p>
-            <p>Dr Parmod Gulia is a specialist pediatric dentist (MDS, PGIMER Chandigarh) — first visits, sealants, fluoride, fillings and, when it's the kindest option, treatment under general anaesthesia in a hospital setting.</p>
+            <p>Dr Parmod Gulia is a specialist pediatric dentist (MDS, PGIMER Chandigarh), first visits, sealants, fluoride, fillings and, when it's the kindest option, treatment under general anaesthesia in a hospital setting.</p>
           </div>
           <Link className="btn btn-p" href="/contact-us?concern=My%20child%27s%20teeth" style={{ marginTop: 8 }}>Book your child's visit <Icon name="arrow-right" cls="ic ic-sm" /></Link>
         </div>

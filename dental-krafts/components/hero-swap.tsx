@@ -13,7 +13,7 @@ const DOCTORS = [
     h: 1280,
     alt: "Dr Ruchi Goel, prosthodontist, with arms folded in the clinic",
     name: "Dr Ruchi Goel",
-    role: "Prosthodontist & implantologist · AIIMS",
+    role: "Prosthodontist · AIIMS",
     btn: "Implants and smile design",
     preload: true,
   },

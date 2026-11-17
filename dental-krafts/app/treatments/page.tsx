@@ -8,9 +8,9 @@ import { site } from "@/content/site";
 import { JsonLd, treatmentsCollection, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dental Treatments in Gurgaon | Implants, RCT, Kids | Dental Krafts" },
+  title: { absolute: "Dental Treatments in Gurgaon | Dental Krafts" },
   description:
-    `All ${treatments.length} dental treatments at Dental Krafts, Gurgaon — implants, root canals, kids' dentistry, braces, whitening and more. Specialist care, explained first.`,
+    `All ${treatments.length} dental treatments at Dental Krafts, Gurgaon, implants, root canals, kids' dentistry, braces, whitening and more. Specialist care, explained first.`,
   alternates: { canonical: "/treatments" },
 };
 
@@ -31,7 +31,7 @@ const GROUPS: { id: string; name: string; desc: string; feature: string; who: st
   {
     id: "save", name: "Save a tooth",
     desc: "Root canals, fillings and crowns to keep your natural tooth.",
-    feature: "rct_causes-of-root-canal", who: "either dentist",
+    feature: "rct_causes-of-root-canal", who: "Dr Parmod Gulia and Dr Ruchi Goel",
     cards: [
       ["root-canal-treatment", "rool-canal-treatment"],
       ["dental-fillings", "dental-fillings"],
@@ -52,7 +52,7 @@ const GROUPS: { id: string; name: string; desc: string; feature: string; who: st
   {
     id: "straight", name: "Straighten teeth",
     desc: "Braces or near-invisible aligners, for teens and adults.",
-    feature: "best-invisible-aligners", who: "either dentist",
+    feature: "best-invisible-aligners", who: "Dr Parmod Gulia",
     cards: [
       ["teeth-braces", "teeth-braces-banner"],
       ["invisalign", "what-problems-can-invisalign"],
@@ -69,7 +69,7 @@ const GROUPS: { id: string; name: string; desc: string; feature: string; who: st
   {
     id: "gums", name: "Gums, surgery and urgent care",
     desc: "Bleeding gums, wisdom teeth, sudden pain. Same-day slots when we can.",
-    feature: "contact-us", who: "either dentist",
+    feature: "contact-us", who: "Dr Parmod Gulia",
     cards: [
       ["gum-disease", "gum-disease-treatment"],
       ["laser-dentistry", "teeth-whitening-banner"],

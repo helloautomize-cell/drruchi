@@ -5,7 +5,7 @@ import { Icon } from "@/components/icons";
 export const metadata: Metadata = {
   title: { absolute: "Editorial Policy | Dental Krafts Gurgaon" },
   description:
-    "How Dental Krafts writes and reviews its dental guides and articles — who writes them, who checks them, and the sources we use.",
+    "How Dental Krafts writes and reviews its dental guides and articles, who writes them, who checks them, and the sources we use.",
   alternates: { canonical: "/editorial-policy" },
 };
 
@@ -28,8 +28,8 @@ export default function EditorialPolicy() {
           <h2>1. Who writes our content</h2>
           <p>Every guide and article on this website is written by one of our two specialists and medically reviewed by the other:</p>
           <ul>
-            <li><b>Dr Ruchi Goel</b> — BDS, MDS (Prosthodontics), AIIMS New Delhi. Delhi State Dental Council registration A-7387.</li>
-            <li><b>Dr Parmod Gulia</b> — BDS, MDS (Paedodontics &amp; Preventive Dentistry), PGIMER Chandigarh. Delhi State Dental Council registration A-12323.</li>
+            <li><b>Dr Ruchi Goel</b>, prosthodontist: MDS (Prosthodontics), AIIMS New Delhi; BDS, D.A.V. Centenary Dental College, Yamuna Nagar. Delhi State Dental Council registration A-7387.</li>
+            <li><b>Dr Parmod Gulia</b>, BDS, MDS (Paedodontics &amp; Preventive Dentistry), PGIMER Chandigarh. Delhi State Dental Council registration A-12323.</li>
           </ul>
 
           <h2>2. How content is reviewed</h2>

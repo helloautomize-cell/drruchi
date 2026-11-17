@@ -8,9 +8,10 @@ import { visibleCases } from "@/content/results";
 import { JsonLd, imageObject, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: { absolute: "Before & After Dental Results | Dental Krafts Gurgaon" },
   description:
-    "Real before-and-after results from Dental Krafts patients — implants, crowns, dentures, full-mouth rehabilitation, veneers and whitening. Shared with consent.",
+    "Real before-and-after results from Dental Krafts patients, implants, crowns, dentures, full-mouth rehabilitation, veneers and whitening. Shared with consent.",
   alternates: { canonical: "/gallery" },
 };
 
@@ -36,7 +37,7 @@ export default function Gallery() {
 
       <section className="sp"><div className="wrap">
         <GalleryGrid cases={visibleCases} />
-        <p className="note" style={{ marginTop: 24 }}>Shared with patient consent. Results vary from person to person — your dentist will show you what's realistic for your teeth.</p>
+        <p className="note" style={{ marginTop: 24 }}>Shared with patient consent. Results vary from person to person, your dentist will show you what's realistic for your teeth.</p>
       </div></section>
 
       <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">

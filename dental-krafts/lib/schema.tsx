@@ -28,7 +28,7 @@ const GEO: Record<Clinic["id"], { latitude: number; longitude: number }> = {
 };
 
 /* Google shows no star snippets for a LocalBusiness rating about itself, and
-   discourages marking up ratings collected on another site — kept behind one
+   discourages marking up ratings collected on another site, kept behind one
    flag so a Search Console warning can turn it off without touching markup. */
 const INCLUDE_GOOGLE_RATING_SCHEMA = true;
 
@@ -117,7 +117,7 @@ function physicianGraphNode(id: "ruchi" | "parmod") {
   if (id === "ruchi") {
     return {
       ...base,
-      jobTitle: "Prosthodontist and Implantologist",
+      jobTitle: "Prosthodontist",
       medicalSpecialty: "Prosthodontics",
       hasCredential: [
         { "@type": "EducationalOccupationalCredential", name: "MDS, Prosthodontics", recognizedBy: { "@type": "CollegeOrUniversity", name: "AIIMS New Delhi" } },
@@ -277,7 +277,7 @@ export function treatmentsCollection() {
     "@id": `${site.domain}/treatments#collection`,
     url: abs("/treatments"),
     name: "Dental treatments in Gurgaon",
-    description: "All dental treatments at Dental Krafts — implants, root canals, kids' dentistry, braces, whitening and more.",
+    description: "All dental treatments at Dental Krafts, implants, root canals, kids' dentistry, braces, whitening and more.",
     inLanguage: "en-IN",
     isPartOf: { "@id": ID.website },
     mainEntity: {
@@ -308,7 +308,7 @@ export function videoObject(r: ReelLike) {
     "@context": "https://schema.org",
     "@type": "VideoObject",
     name: r.title,
-    description: `${r.title} — a short explainer video from Dental Krafts, Gurgaon.`,
+    description: `${r.title}, a short explainer video from Dental Krafts, Gurgaon.`,
     thumbnailUrl: abs(poster),
     uploadDate: LAST_REVIEWED,
     duration: DUR[r.file] ?? "PT60S",
@@ -326,7 +326,7 @@ export function imageObject(c: Case) {
     caption: c.caption,
     contentUrl: abs(`/images/results/split/${c.file}__after.webp`),
     representativeOfPage: false,
-    creditText: "Dental Krafts — shared with patient consent",
+    creditText: "Dental Krafts, shared with patient consent",
     creator: { "@id": ID.org },
     inLanguage: "en-IN",
   };
@@ -414,7 +414,7 @@ export function guideCategoryGraph(catSlug: string) {
         "@type": "CollectionPage",
         "@id": `${url}#webpage`,
         url,
-        name: `${cat?.name ?? "Guides"} — patient guides from Dental Krafts`,
+        name: `${cat?.name ?? "Guides"}, patient guides from Dental Krafts`,
         description: `Plain-language dental guides on ${(cat?.name ?? "dental care").toLowerCase()}, written and reviewed by the specialists at Dental Krafts, Gurgaon.`,
         isPartOf: { "@id": ID.website },
         about: { "@id": ID.org },

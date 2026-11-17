@@ -9,6 +9,7 @@ import { reviews } from "@/content/reviews";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: { absolute: "Patient Reviews | Dental Krafts Gurgaon | 5.0 on Practo" },
   description:
     "1,000+ patient stories on Practo, rated 5.0. Real reviews of implants, root canals, kids' dentistry and more at Dental Krafts, Gurgaon.",
@@ -80,7 +81,7 @@ export default function PatientStories() {
         <div className="band2" style={{ marginBottom: 16 }}>
           <div>
             <h2 className="d">Had a visit <em>with us?</em></h2>
-            <p>Share your story on Practo or Google — it helps other patients choose.</p>
+            <p>Share your story on Practo or Google, it helps other patients choose.</p>
           </div>
           <div className="cta">
             <a className="btn btn-w" href={site.practo} target="_blank" rel="noopener">Review on Practo <Icon name="arrow-up-right" cls="ic ic-sm" /></a>

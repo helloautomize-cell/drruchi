@@ -72,7 +72,7 @@ export default function ContactUs() {
           <span className="eyebrow">Other ways to reach us</span>
           <h2 className="d h2">Email, WhatsApp <em>or a call.</em></h2>
           <div className="prose">
-            <p>Email us at <a href={`mailto:${site.email}`}>{site.email}</a> — please don't include sensitive medical details in an email or form.</p>
+            <p>Email us at <a href={`mailto:${site.email}`}>{site.email}</a>. Please don't include sensitive medical details in an email or form.</p>
             <p>For pain or swelling, call the nearest clinic. During working hours we try to see urgent cases the same day.</p>
           </div>
         </div>

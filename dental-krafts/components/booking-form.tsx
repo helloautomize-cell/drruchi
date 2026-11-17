@@ -33,7 +33,7 @@ const MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"
 const V5_DOC = [
   { v: "Dr Ruchi Goel", label: "Dr Ruchi", img: "/images/ai/dr-ruchi-portrait.webp" },
   { v: "Dr Parmod Gulia", label: "Dr Parmod", img: "/images/ai/dr-parmod-portrait.webp" },
-  { v: "either dentist", label: "Either" },
+  { v: "either dentist", label: "No preference" },
 ];
 const V5_CON = [
   { v: "missing teeth", label: "Missing teeth" },
@@ -203,7 +203,7 @@ export function BookingV5() {
           <div>
             <p className="eb"><span className="tri"><i /><i /><i /></span>Book a visit</p>
             <h2 className="d h2">Book in under a <em>minute</em>.</h2>
-            <p className="dk5-sub">Pick what suits you. WhatsApp will open with your request written for you — press Send and we&rsquo;ll confirm your slot by WhatsApp or phone.</p>
+            <p className="dk5-sub">Pick what suits you. WhatsApp will open with your request written for you, press Send and we&rsquo;ll confirm your slot by WhatsApp or phone.</p>
             <div className="dk5-two">
               <label className="dk5-fld"><span>Your name</span><input ref={nameRef} autoComplete="name" placeholder="Full name" value={name} onChange={(e) => setName(e.target.value)} /></label>
               <label className="dk5-fld"><span>Mobile number</span><span className="dk5-pre"><i>+91</i><input ref={phoneRef} inputMode="numeric" autoComplete="tel-national" maxLength={11} placeholder="10-digit mobile" value={phone} onChange={(e) => setPhone(e.target.value)} /></span></label>

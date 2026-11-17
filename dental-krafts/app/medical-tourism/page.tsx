@@ -35,14 +35,14 @@ const FAQS = [
   ["Do I need to send X-rays before I travel?", "It helps a lot. Recent X-rays or clear photos let our dentist review your case, suggest a plan and tell you how many visits to expect. We still examine you in person before any treatment starts."],
   ["What documents or visa do I need?", "Visa rules depend on your country and change over time, so check the current medical visa requirements with the Indian embassy or consulate. We can confirm your appointment dates in writing to support your plans."],
   ["Is dental treatment at Dental Krafts safe and hygienic?", "Yes. Instruments are sterilised and pouch-sealed for every patient, treatment is done under local anaesthesia, and the clinics follow standard infection-control procedures. You can see the sterilisation steps when you visit."],
-  ["Which dentist will treat me?", "Dr Ruchi Goel, a prosthodontist and implantologist (MDS, AIIMS New Delhi), leads implants, crowns, veneers and smile makeovers. Dr Parmod Gulia, a pediatric dentist (MDS, PGIMER Chandigarh), treats children and root canals. They plan complex cases together."],
+  ["Which dentist will treat me?", "Dr Ruchi Goel, a prosthodontist (MDS, AIIMS New Delhi), leads implants, crowns, veneers and smile makeovers. Dr Parmod Gulia, a pediatric dentist (MDS, PGIMER Chandigarh), treats children and root canals. They plan complex cases together."],
   ["Can I get follow-up care after I return home?", "Yes. We stay in touch by WhatsApp or email for questions, and we explain which check-ups to have with a local dentist. For some treatments, such as implants and aligners, we plan follow-up visits when you're next in India."],
   ["How do I get from the airport to the clinic?", "Both clinics are in Gurgaon, usually 20 to 40 minutes by road from Delhi's international airport depending on traffic. Taxis and ride apps are available at the airport, and we can share directions to either clinic."],
   ["Which language will the dentists speak?", "Our dentists speak English and Hindi. Information pages are available in Japanese and Korean, and you're welcome to bring a friend or interpreter to appointments."],
 ] as const;
 
 const PILLARS = [
-  { img: "doctors-together.webp", alt: "Dr Parmod Gulia and Dr Ruchi Goel together", t: "Two specialists", p: "A prosthodontist and implantologist (AIIMS) and a pediatric dentist (PGIMER) who plan complex cases together." },
+  { img: "doctors-together.webp", alt: "Dr Parmod Gulia and Dr Ruchi Goel together", t: "Two specialists", p: "A prosthodontist (AIIMS) and a pediatric dentist (PGIMER) who plan complex cases together." },
   { img: "dental-implants-gurgaon.webp", alt: "Dental implant model", t: "A written plan first", p: "You see the treatment, the number of visits and the timeline in writing before you book flights." },
   { img: "sector-57-operatory.webp", alt: "Treatment room at Dental Krafts Sector 57", t: "Clean, modern clinics", p: "Instruments are sterilised and pouch-sealed for every patient, in two clinics on Golf Course Road and in Sushant Lok 2." },
   { img: "national-achievers-2025-gulshan-grover-1.webp", alt: "Dr Ruchi Goel receiving the National Achievers Award 2025", t: "Recognised by peers", p: "Awards and recognition from AIIMS, PGIMER and national events, and 1,000+ patient stories on Practo." },

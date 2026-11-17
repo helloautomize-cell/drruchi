@@ -18,7 +18,7 @@ export function GalleryGrid({ cases }: { cases: Case[] }) {
       <div className="res3">
         {list.map((c) => (
           <figure key={c.file}>
-            <BaSlider file={c.file} altB={`Before — ${c.caption}`} altA={`After — ${c.caption}`} />
+            <BaSlider file={c.file} altB={`Before, ${c.caption}`} altA={`After, ${c.caption}`} />
             <figcaption>{c.cat}<span>{c.caption}</span></figcaption>
           </figure>
         ))}

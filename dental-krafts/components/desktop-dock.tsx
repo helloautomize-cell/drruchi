@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 import { track } from "@/lib/track";
 
 /** Desktop-only floating WhatsApp + Call dock. The mobile counterpart is the
-    .mbar (StickyBar) — CSS keeps them mutually exclusive at the 1024px line. */
+    .mbar (StickyBar), CSS keeps them mutually exclusive at the 1024px line. */
 export function DesktopDock() {
   const [show, setShow] = useState(false);
   const [card, setCard] = useState(false);

@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: { absolute: "About Dental Krafts | Specialist Dental Practice in Gurgaon" },
   description:
-    "Dental Krafts was founded by two specialists — Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER). Our story, our values and two clinics in Gurgaon.",
+    "Dental Krafts was founded by two specialists, Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER). Our story, our values and two clinics in Gurgaon.",
   alternates: { canonical: "/about-us" },
 };
 
@@ -101,9 +101,9 @@ export default function AboutUs() {
         </div>
         <div className="prose">
           <dl className="wk" style={{ margin: 0 }}>
-            <div style={{ display: "contents" }}><dt>Founded</dt><dd>2015, Gurgaon — by Dr Ruchi Goel and Dr Parmod Gulia</dd></div>
+            <div style={{ display: "contents" }}><dt>Founded</dt><dd>2015, Gurgaon, by Dr Ruchi Goel and Dr Parmod Gulia</dd></div>
             <div style={{ display: "contents" }}><dt>Experience</dt><dd>17+ years in practice (Dr Ruchi since 2007, Dr Parmod since 2008)</dd></div>
-            <div style={{ display: "contents" }}><dt>Dentists</dt><dd>Dr Ruchi Goel — MDS Prosthodontics, AIIMS New Delhi · Dr Parmod Gulia — MDS Paedodontics, PGIMER Chandigarh</dd></div>
+            <div style={{ display: "contents" }}><dt>Dentists</dt><dd>Dr Ruchi Goel, MDS Prosthodontics, AIIMS New Delhi · Dr Parmod Gulia, MDS Paedodontics, PGIMER Chandigarh</dd></div>
             <div style={{ display: "contents" }}><dt>Registrations</dt><dd>A-7387 and A-12323, Delhi State Dental Council</dd></div>
             <div style={{ display: "contents" }}><dt>Memberships</dt><dd>Indian Dental Association · Indian Prosthodontic Society · Indian Society of Pedodontics &amp; Preventive Dentistry</dd></div>
             <div style={{ display: "contents" }}><dt>Sector 53</dt><dd>DSP-211, 2nd Floor, South Point Mall, Golf Course Road, DLF Phase 5, Gurugram 122002</dd></div>
@@ -115,7 +115,7 @@ export default function AboutUs() {
       {/* CTA */}
       <section className="sp"><div className="wrap">
         <div className="band2">
-          <div><h2 className="d">Meet the <em>dentists.</em></h2><p>Prosthodontics and pediatric dentistry, under one roof — the people who plan your treatment are the people who do it.</p></div>
+          <div><h2 className="d">Meet the <em>dentists.</em></h2><p>Prosthodontics and pediatric dentistry, under one roof, the people who plan your treatment are the people who do it.</p></div>
           <div className="cta">
             <Link className="btn btn-w" href="/our-dentists">Meet the dentists <span className="bic"><Icon name="arrow-right" cls="ic ic-sm" /></span></Link>
             <a className="btn btn-wa" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> WhatsApp</a>

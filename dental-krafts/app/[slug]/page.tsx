@@ -19,6 +19,7 @@ import { waUrl } from "@/lib/whatsapp";
 import { emLast } from "@/lib/inner";
 import { PatientAnswers } from "@/components/patient-answers";
 import { answersFor } from "@/content/answers";
+import { postsForTreatment } from "@/content/posts";
 
 export const ensureStatic = "navigation";
 
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 const WHO = {
   ruchi: { label: "Dr Ruchi Goel", href: "/dr-ruchi-goel", img: "/images/ai/dr-ruchi-portrait.webp" },
   parmod: { label: "Dr Parmod Gulia", href: "/dr-parmod-gulia", img: "/images/ai/dr-parmod-portrait.webp" },
-  either: { label: "Either dentist", href: "/our-dentists", img: "/images/ai/doctors-duo.webp" },
+  either: { label: "Dr Ruchi Goel and Dr Parmod Gulia", href: "/our-dentists", img: "/images/ai/doctors-duo.webp" },
 } as const;
 
 export default async function TreatmentPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -100,7 +101,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
         <div><small>Planned by</small><Link className="who" href={who.href} style={{ textDecoration: "none", color: "inherit" }}><Image sizes="(max-width: 768px) 100vw, 760px" src={who.img} width={60} height={60} alt="" /><b>{who.label}</b></Link></div>
         <div><small>Planning</small><b>Explained first</b><span className="fine">itemised before anything starts</span></div>
         <div><small>First visit</small><b>Exam &amp; X-rays</b><span className="fine">only if they're needed</span></div>
-        <div><small>{t.urgent ? "Urgent cases" : "You leave with"}</small><b>{t.urgent ? "Same-day slots" : "A written plan"}</b><span className="fine">{t.urgent ? "when we can — call first" : "options and visits, in writing"}</span></div>
+        <div><small>{t.urgent ? "Urgent cases" : "You leave with"}</small><b>{t.urgent ? "Same-day slots" : "A written plan"}</b><span className="fine">{t.urgent ? "when we can, call first" : "options and visits, in writing"}</span></div>
       </div></section>
 
       {/* 3 · Guide */}
@@ -147,7 +148,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
           <section className="gs" id="t-plan">
             <Eb>Before anything starts</Eb>
             <h2 className="d h2">A written plan, <em>itemised</em>.</h2>
-            <p>After the examination you get a written plan: your options, what each step involves and how many visits it takes — itemised part by part. You decide before anything begins, and there's no pressure to start that day.</p>
+            <p>After the examination you get a written plan: your options, what each step involves and how many visits it takes, itemised part by part. You decide before anything begins, and there's no pressure to start that day.</p>
             <ul className="fit" style={{ gridTemplateColumns: "minmax(0,1fr)" }}>
               <li><Icon name="check" /><span><b>Options, simplest to ideal.</b> You'll hear the honest trade-offs of each.</span></li>
               <li><Icon name="check" /><span><b>Everything in writing.</b> Take it home, ask anything, decide when you're ready.</span></li>
@@ -170,7 +171,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
             </section>
           )}
           <section className="gs" id="t-care">
-            <Eb>Aftercare{who.label !== "Either dentist" ? " and who treats you" : ""}</Eb>
+            <Eb>Aftercare{" and who treats you"}</Eb>
             <h2 className="d h2">Looking after <em>the result</em>.</h2>
             {v ? (
               <>
@@ -180,7 +181,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
             ) : (
               <div className="care">
                 {t.aftercare.map((a) => {
-                  const m = a.match(/^([^:–—]{3,60})[:–—]\s*(.+)$/);
+                  const m = a.match(/^([^:–, ]{3,60})[:–, ]\s*(.+)$/);
                   return <div key={a}>{m ? <><b>{m[1]}</b><span>{m[2]}</span></> : <span>{a}</span>}</div>;
                 })}
               </div>
@@ -193,6 +194,14 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
             <div>{faqs.map((f) => <QA key={f.q} q={f.q} a={f.a} />)}</div>
           </section>
           <PatientAnswers items={answersFor(`/${t.slug}`)} />
+          {postsForTreatment(t.slug).length > 0 && (
+            <section className="ans-pa" aria-labelledby="t-reading">
+              <h2 id="t-reading" className="gd-bh2 gd-small-h">Related reading</h2>
+              <ul className="gd-rel ans-rel">
+                {postsForTreatment(t.slug).map((p) => <li key={p.slug}><Icon name="arrow-right" cls="ic ic-sm" /><Link href={`/blog/${p.slug}`}>{p.title}</Link></li>)}
+              </ul>
+            </section>
+          )}
         </div>
       </div></section>
 

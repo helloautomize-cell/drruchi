@@ -10,7 +10,7 @@ import { doctorById } from "@/content/doctors";
 export const metadata: Metadata = {
   title: { absolute: "Dental Blog | Questions Answered by Specialists | Dental Krafts" },
   description:
-    "Plain-English dental articles written and reviewed by Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER) — implants, kids' teeth and more.",
+    "Plain-English dental articles written and reviewed by Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER), implants, kids' teeth and more.",
   alternates: { canonical: "/blog" },
 };
 
@@ -44,7 +44,7 @@ export default function Blog() {
       </div></section>
 
       <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
-        <CtaBand title="Rather ask" em="a dentist?" text="Book a consultation and ask your own questions — you'll leave with a written plan." />
+        <CtaBand title="Rather ask" em="a dentist?" text="Book a consultation and ask your own questions, you'll leave with a written plan." />
       </div></section>
     </>
   );

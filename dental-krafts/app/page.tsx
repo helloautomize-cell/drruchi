@@ -19,8 +19,8 @@ import { ratings } from "@/data/ratings";
 import { googleReviews } from "@/data/google-reviews";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dental Clinic in Gurgaon | AIIMS & PGIMER Dentists | Dental Krafts" },
-  description: "Implants, root canals, kids' dentistry and smile design by Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER). Rated 5.0 on Practo. Clinics in Sector 53 & 57.",
+  title: { absolute: "Dental Clinic in Gurgaon, Sector 53 & 57 | Dental Krafts" },
+  description: "Dentists in Gurgaon at Sector 53 (Golf Course Road) and Sector 57 (Sushant Lok 2). Implants, root canals and kids' dentistry. Rated 5.0 on Practo.",
   alternates: { canonical: "/", languages: { "en-IN": "/", ja: "/japanese", ko: "/korean", "x-default": "/" } },
 };
 
@@ -79,11 +79,11 @@ const STEPS = [
 
 const TCARDS: { t: string; p: string; img: string; alt: string; who: "ruchi" | "parmod" | "either"; whoLabel: string }[] = [
   { t: "Replace missing teeth", p: "Implants, dentures and full-arch fixed teeth that look and chew like your own.", img: "/images/v5/t-implants.webp", alt: "A dental implant with its crown", who: "ruchi", whoLabel: "Usually with Dr Ruchi" },
-  { t: "Save a tooth", p: "Root canals, fillings and crowns that keep your natural tooth working.", img: "/images/v5/t-rootcanal.webp", alt: "A dentist showing a tooth model", who: "either", whoLabel: "With either dentist" },
+  { t: "Save a tooth", p: "Root canals, fillings and crowns that keep your natural tooth working.", img: "/images/v5/t-rootcanal.webp", alt: "A dentist showing a tooth model", who: "either", whoLabel: "With Dr Parmod and Dr Ruchi" },
   { t: "Smile design", p: "Veneers, whitening and makeovers, previewed and planned around your face.", img: "/images/v5/t-smile.webp", alt: "A bright, natural smile", who: "ruchi", whoLabel: "Usually with Dr Ruchi" },
-  { t: "Straighten teeth", p: "Braces or near-invisible clear aligners, for teens and adults.", img: "/images/v5/t-aligners.webp", alt: "Clear aligners being fitted", who: "either", whoLabel: "With either dentist" },
+  { t: "Straighten teeth", p: "Braces or near-invisible clear aligners, for teens and adults.", img: "/images/v5/t-aligners.webp", alt: "Clear aligners being fitted", who: "parmod", whoLabel: "With Dr Parmod" },
   { t: "Kids and teens", p: "First visits, sealants, fluoride and gentle fillings with a specialist.", img: "/images/ai/treat-kids.webp", alt: "A child's toothbrush and a knitted toy tooth", who: "parmod", whoLabel: "With Dr Parmod" },
-  { t: "Gums and urgent care", p: "Bleeding gums, wisdom teeth, sudden pain. Same-day slots when we can.", img: "/images/ai/treat-gums-emergency.webp", alt: "A dentist checking a patient's gums", who: "either", whoLabel: "With either dentist" },
+  { t: "Gums and urgent care", p: "Bleeding gums, wisdom teeth, sudden pain. Same-day slots when we can.", img: "/images/ai/treat-gums-emergency.webp", alt: "A dentist checking a patient's gums", who: "parmod", whoLabel: "With Dr Parmod" },
 ];
 
 const MOSAIC: { cls: string; src: string; alt: string; cap: string }[] = [
@@ -154,7 +154,7 @@ export default function Home() {
         <div className="dk5-docs">
           <article className="dk5-doc" data-r>
             <figure className="ph" data-unveil><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/v5/doc-ruchi-clinic.webp" width={1536} height={1024} alt="Dr Ruchi Goel at the Dental Krafts clinic" /></figure>
-            <p className="role">Prosthodontist &amp; implantologist</p>
+            <p className="role">Prosthodontist</p>
             <h3 className="d nm">Dr Ruchi Goel</h3>
             <p className="cred">BDS · MDS Prosthodontics, AIIMS New Delhi</p>
             <p className="bio">Replaces and rebuilds teeth: implants, dentures, crowns and full-mouth rehabilitation, planned end to end and explained step by step.</p>

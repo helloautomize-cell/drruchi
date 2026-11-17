@@ -21,10 +21,10 @@ export const doctors: Doctor[] = [
     id: "ruchi",
     name: "Dr Ruchi Goel",
     slug: "/dr-ruchi-goel",
-    role: "Prosthodontist & Implantologist",
-    eyebrow: "Prosthodontist and implantologist · Dental Krafts",
+    role: "Prosthodontist",
+    eyebrow: "Prosthodontist · Dental Krafts",
     degree:
-      "BDS, MDS (Prosthodontics), All India Institute of Medical Sciences, New Delhi",
+      "MDS (Prosthodontics), All India Institute of Medical Sciences, New Delhi; BDS, D.A.V. Centenary Dental College, Yamuna Nagar",
     portrait: "/images/ai/dr-ruchi-portrait.webp",
     atWork: "/images/ai/dr-ruchi-at-work.webp",
     chips: [
@@ -82,7 +82,7 @@ export const doctors: Doctor[] = [
     practo: "95% on Practo · 740 votes",
     reg: "A-12323",
     timeline: [
-      { year: "2008", text: "BDS, Govt Dental College, Rohtak" },
+      { year: "2007", text: "BDS, Govt Dental College, PGIMS Rohtak" },
       { year: "2009–10", text: "House Surgeon, PGIMER Chandigarh" },
       { year: "2010–13", text: "Junior Resident, Paedodontics, PGIMER Chandigarh" },
       { year: "2013", text: "MDS Paedodontics & Preventive Dentistry, PGIMER · Silver Medal", key: true },

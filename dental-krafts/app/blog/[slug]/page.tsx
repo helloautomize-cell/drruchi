@@ -3,7 +3,9 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/icons";
-import { posts, postBySlug } from "@/content/posts";
+import { posts, postBySlug, POST_TREATMENTS } from "@/content/posts";
+import { PatientAnswers } from "@/components/patient-answers";
+import { answersFor, type Answer } from "@/content/answers";
 import { doctorById } from "@/content/doctors";
 import { treatments } from "@/content/treatments";
 import { site } from "@/content/site";
@@ -21,20 +23,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) notFound();
   const desc = p.excerpt.replace(/[“”]/g, '"').slice(0, 155);
   return {
-    title: p.title,
+    title: `${p.title} | Dental Krafts`.length <= 60 ? p.title : { absolute: p.title },
     description: desc,
     alternates: { canonical: `/blog/${p.slug}` },
   };
 }
 
-const RELATED: Record<string, string[]> = {
-  "Implants and dentures": ["dental-implants", "all-on-4-dental-implants", "dentures"],
-  "Root canals and fillings": ["root-canal-treatment", "dental-fillings", "dental-crowns"],
-  "Kids' teeth": ["pediatric-dentist"],
-  Cosmetic: ["smile-makeover", "dental-veneers", "teeth-whitening"],
-  "Gums and cleaning": ["gum-disease", "teeth-cleaning"],
-  "Everyday care": ["general-dentistry", "teeth-cleaning"],
-};
 
 export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -43,9 +37,13 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
   const doc = doctorById(p.author);
   const headings = p.body.filter((l) => l.startsWith("## ")).map((l) => l.slice(3));
-  const related = (RELATED[p.category] ?? [])
+  const related = POST_TREATMENTS[p.category].slice(0, 4)
     .map((s) => treatments.find((t) => t.slug === s))
     .filter(Boolean);
+
+  const more = posts.filter((x) => x.category === p.category && x.slug !== p.slug).slice(0, 4);
+  const pa: Answer[] = [];
+  for (const t of POST_TREATMENTS[p.category]) for (const a of answersFor(`/${t}`)) if (!pa.includes(a) && pa.length < 4) pa.push(a);
 
   const LD = [
     articleNode(p),
@@ -99,6 +97,16 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           </div>
         )}
 
+        <PatientAnswers items={pa} id={`pa-${p.slug}`} />
+        {more.length > 0 && (
+          <section className="ans-pa" aria-labelledby={`mr-${p.slug}`}>
+            <h2 id={`mr-${p.slug}`} className="gd-bh2 gd-small-h">More on {p.category.toLowerCase()}</h2>
+            <ul className="gd-rel ans-rel">
+              {more.map((x) => <li key={x.slug}><Icon name="arrow-right" cls="ic ic-sm" /><Link href={`/blog/${x.slug}`}>{x.title}</Link></li>)}
+            </ul>
+          </section>
+        )}
+
         <div className="authorbox">
           <Image sizes="(max-width: 768px) 100vw, 760px" src={doc.portrait} width={1055} height={1318} alt={doc.name} />
           <span>
@@ -107,7 +115,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <Link className="link" href={doc.slug} style={{ marginTop: 6 }}>Full profile <Icon name="arrow-right" cls="ic ic-sm" /></Link>
           </span>
         </div>
-        <p className="mrev"><Icon name="shield-check" cls="ic" /> Medically reviewed by {doc.name}, {doc.degree.split(",")[1]?.trim() ?? doc.role} · Last updated October 2026.</p>
+        <p className="mrev"><Icon name="shield-check" cls="ic" /> Medically reviewed by {doc.name}, {doc.role} · Last updated October 2026.</p>
       </div></section>
 
       <JsonLd data={LD} />

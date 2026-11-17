@@ -10,7 +10,7 @@ export default function NotFound() {
         <div>
           <p className="eb"><span className="tri"><i /><i /><i /></span>Page not found</p>
           <h1 className="d h2" style={{ margin: "14px 0 0" }}>This page has moved, or <em>never existed.</em></h1>
-          <p style={{ maxWidth: "46ch" }}>Try one of these, or call us — we're happy to help.</p>
+          <p style={{ maxWidth: "46ch" }}>Try one of these, or call us, we're happy to help.</p>
           <div className="rel chips" style={{ marginTop: 20 }}>
             <Link className="chip" href="/treatments">Treatments</Link>
             <Link className="chip" href="/our-dentists">Our dentists</Link>

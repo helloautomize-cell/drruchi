@@ -16,8 +16,8 @@ import { answersReviewedBy } from "@/content/answers";
 import { JsonLd, faqPage, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dr Ruchi Goel | Prosthodontist, AIIMS | Dental Krafts" },
-  description: "Dr Ruchi Goel, BDS, MDS (AIIMS New Delhi), AIIMS MDS entrance topper. Dental implants, dentures, crowns, smile design and full-mouth rehab at Dental Krafts, Gurgaon.",
+  title: { absolute: "Dr Ruchi Goel, Prosthodontist in Gurgaon | Dental Krafts" },
+  description: "Dr Ruchi Goel, prosthodontist in Gurgaon: MDS Prosthodontics (AIIMS New Delhi), AIIMS MDS entrance topper. Implants, dentures, crowns and full-mouth rehab.",
   alternates: { canonical: "/dr-ruchi-goel" },
 };
 
@@ -57,7 +57,7 @@ export default function DrRuchiGoel() {
           </div>
           <p className="note">Reg. A-7387, Delhi State Dental Council · Consults at both clinics</p>
         </div>
-        <div className="portrait"><Image sizes="(max-width: 768px) 100vw, 760px" src={d.portrait} width={1055} height={1318} alt="Dr Ruchi Goel, prosthodontist and implantologist" fetchPriority="high" /></div>
+        <div className="portrait"><Image sizes="(max-width: 768px) 100vw, 760px" src={d.portrait} width={1055} height={1318} alt="Dr Ruchi Goel, prosthodontist" fetchPriority="high" /></div>
       </div></section>
 
       {/* 2 · Pull statement */}

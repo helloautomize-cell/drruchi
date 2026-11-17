@@ -32,7 +32,7 @@ export default function MedicalDisclaimer() {
           <p>Teeth, gums and jaws differ from person to person. What is right for one patient may be wrong for another. Please book a consultation so a dentist can examine you before any decision about treatment.</p>
 
           <h2>3. Emergencies</h2>
-          <p>If you have severe pain, facial swelling, uncontrolled bleeding or an injury to the teeth or jaw, do not wait for a website reply — call one of our clinics or seek urgent medical care.</p>
+          <p>If you have severe pain, facial swelling, uncontrolled bleeding or an injury to the teeth or jaw, do not wait for a website reply, call one of our clinics or seek urgent medical care.</p>
 
           <h2>4. External links</h2>
           <p>Where we link to outside sources (professional associations, health services), those sites are responsible for their own content. A link does not mean we endorse every statement on them.</p>

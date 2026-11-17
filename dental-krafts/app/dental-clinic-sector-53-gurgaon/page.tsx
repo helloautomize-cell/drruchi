@@ -22,12 +22,12 @@ const QUOTE = reviewById("rishav");
 
 const TOP8: [string, string, string][] = [
   ["Dental implants", "Dr Ruchi", "/dental-implants"],
-  ["Root canal treatment", "Either dentist", "/root-canal-treatment"],
+  ["Root canal treatment", "Dr Parmod Gulia", "/root-canal-treatment"],
   ["Crowns and bridges", "Dr Ruchi", "/dental-crowns"],
   ["Kids' dentistry", "Dr Parmod", "/pediatric-dentist"],
-  ["Teeth whitening", "Either dentist", "/teeth-whitening"],
+  ["Teeth whitening", "Dr Parmod Gulia", "/teeth-whitening"],
   ["Dentures", "Dr Ruchi", "/dentures"],
-  ["Teeth cleaning", "Either dentist", "/teeth-cleaning"],
+  ["Teeth cleaning", "Dr Parmod Gulia", "/teeth-cleaning"],
   ["Emergency care", "Call us", "/emergency-dentist"],
 ];
 
@@ -73,8 +73,8 @@ export default function Sector53() {
           <Eb>Getting here</Eb>
           <h2 className="d h2" style={{ margin: "22px 0 18px" }}>Take the lift to the <em>2nd</em> floor.</h2>
           <div className="prose">
-            <p>South Point Mall is on Golf Course Road in DLF Phase 5, Sector 53. Take the lift to the 2nd floor — we're at DSP-211, above the main entrance.</p>
-            <p>Parking and which gate to use: to be confirmed by the clinic.</p>
+            <p>South Point Mall is on Golf Course Road in DLF Phase 5, Sector 53. Take the lift to the 2nd floor, we're at DSP-211, above the main entrance.</p>
+            <p>Ample parking is available in and around the mall.</p>
           </div>
         </div>
         <div className="drive">
