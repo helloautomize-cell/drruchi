@@ -105,7 +105,7 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
           <aside className="ans-author" aria-label="About this page">
             <Image src={rev.img} alt={rev.name} width={56} height={56} loading="lazy" />
             <div>
-              <p><b>About this page.</b> Prepared by the Dental Krafts team and medically reviewed and approved by <Link href={rev.url}>{rev.name}</Link>, {rev.cred}. Read our <Link href="/editorial-policy">editorial policy</Link>.</p>
+              <p><b>About this page.</b> Prepared by the Dental Krafts team and medically reviewed and approved by <Link href={rev.url}>{rev.name}</Link>, {rev.cred}, {rev.reg}. Read our <Link href="/editorial-policy">editorial policy</Link>.</p>
             </div>
           </aside>
           <section className="gd-src" id="sources" aria-labelledby={`sq-${a.slug}`}>
@@ -121,7 +121,7 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
           <div className="gd-rail-card gd-rail-a">
             <p className="gd-kick">Medically reviewed by</p>
             <div className="gd-rail-ah"><Image src={rev.img} alt={rev.name} width={56} height={56} loading="lazy" /><div><b>{rev.name}</b><small>{rev.role}</small></div></div>
-            <p className="gd-rail-x">{rev.cred}.</p>
+            <p className="gd-rail-x">{rev.cred}. {rev.reg}.</p>
             <Link className="tl" href={rev.url}>Full profile <Icon name="arrow-right" cls="ic ic-sm" /></Link>
           </div>
           <div className="gd-rail-card gd-rail-a">

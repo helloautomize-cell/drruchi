@@ -20,11 +20,12 @@ export const A1: Answer[] = [
       h2("training", "Where did Dr. Ruchi Goel train?"),
       table("Dr. Ruchi Goel: degrees and recognition", ["Qualification", "Institution", "Year"], [
         ["BDS", "D.A.V. Centenary Dental College, Yamuna Nagar", "2007"],
-        ["MDS (Prosthodontics)", "All India Institute of Medical Sciences (AIIMS), New Delhi", "See her profile"],
         ["First rank, AIIMS MDS entrance examination", "AIIMS, New Delhi", "2012"],
+        ["Junior Resident, Prosthodontics", "AIIMS, New Delhi", "2012 to 2015"],
+        ["MDS (Prosthodontics)", "All India Institute of Medical Sciences (AIIMS), New Delhi", "2015"],
         ["Co-founded Dental Krafts", "Gurugram", "2015"],
       ]),
-      p("She has been practising since 2007. Her BDS is from D.A.V. Centenary Dental College, Yamuna Nagar; her MDS is from AIIMS New Delhi. She is a member of the Indian Dental Association and the Indian Prosthodontic Society. Her registration details are on [her profile](/dr-ruchi-goel)."),
+      p("She has been practising since 2007. Her BDS is from D.A.V. Centenary Dental College, Yamuna Nagar; her MDS is from AIIMS New Delhi. She is a member of the Indian Dental Association and the Indian Prosthodontic Society, and is registered with the Delhi State Dental Council (A-7387). More on [her profile](/dr-ruchi-goel)."),
       h2("what-she-treats", "Which problems does Dr. Ruchi Goel treat?"),
       ul(
         "**One or more missing teeth.** Implants, bridges and partial dentures. See [am I suitable for dental implants?](/answers/am-i-suitable-for-dental-implants)",
@@ -68,11 +69,12 @@ export const A1: Answer[] = [
       h2("training", "Where did Dr. Parmod Gulia train?"),
       table("Dr. Parmod Gulia: degrees and posts", ["Qualification or post", "Institution", "Year"], [
         ["BDS", "Government Dental College, PGIMS Rohtak", "2007"],
+        ["Junior Resident, Paedodontics", "PGIMER, Chandigarh", "2010 to 2013"],
         ["MDS (Paedodontics and Preventive Dentistry), silver medal", "PGIMER, Chandigarh", "2013"],
-        ["Senior research fellow", "AIIMS, New Delhi", "After MDS"],
+        ["Senior Research Fellow", "AIIMS, New Delhi", "2013 to 2014"],
         ["Co-founded Dental Krafts", "Gurugram", "2015"],
       ]),
-      p("He has been practising since 2008 and is a member of the Indian Dental Association and the Indian Society of Pedodontics and Preventive Dentistry. His registration details are on [his profile](/dr-parmod-gulia)."),
+      p("He has been practising since 2008 and is a member of the Indian Dental Association and the Indian Society of Pedodontics and Preventive Dentistry. He is registered with the Delhi State Dental Council (A-12323). More on [his profile](/dr-parmod-gulia)."),
       h2("who-he-treats", "Who does Dr. Parmod Gulia treat?"),
       ul(
         "**Babies and toddlers:** the first dental visit, early decay from bottle or night feeding. See [when should my baby first see a dentist?](/answers/when-should-my-baby-see-a-dentist)",
