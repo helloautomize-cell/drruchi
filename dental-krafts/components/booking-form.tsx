@@ -11,7 +11,7 @@ import { validateBooking, bookingWhatsappUrl, openWhatsApp, NAME_ERR } from "@/l
 import { WA_NUMBER } from "@/lib/whatsapp";
 import { track } from "@/lib/track";
 
-const DOC_OPTS = ["either dentist", "Dr Ruchi Goel", "Dr Parmod Gulia"];
+const DOC_OPTS = ["first available dentist", "Dr Ruchi Goel", "Dr Parmod Gulia"];
 const CONCERN_OPTS = ["missing teeth", "tooth pain", "a broken tooth", "crooked teeth", "stained teeth", "my child's teeth", "dentures", "a second opinion", "a check-up"];
 const CLINIC_OPTS = ["either clinic", "Sector 53", "Sector 57"];
 
@@ -25,7 +25,7 @@ const CONCERN_MAP: Record<string, string> = {
 };
 const normConcern = (v: string | null) => (v && CONCERN_MAP[v.toLowerCase()]) || "missing teeth";
 const normClinic = (v: string | null) => (v && v.includes("53") ? "Sector 53" : v && v.includes("57") ? "Sector 57" : "either clinic");
-const normDoctor = (v: string | null) => (v && v.toLowerCase().includes("ruchi") ? "Dr Ruchi Goel" : v && v.toLowerCase().includes("parmod") ? "Dr Parmod Gulia" : "either dentist");
+const normDoctor = (v: string | null) => (v && v.toLowerCase().includes("ruchi") ? "Dr Ruchi Goel" : v && v.toLowerCase().includes("parmod") ? "Dr Parmod Gulia" : "first available dentist");
 
 const DN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -33,7 +33,7 @@ const MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"
 const V5_DOC = [
   { v: "Dr Ruchi Goel", label: "Dr Ruchi", img: "/images/ai/dr-ruchi-portrait.webp" },
   { v: "Dr Parmod Gulia", label: "Dr Parmod", img: "/images/ai/dr-parmod-portrait.webp" },
-  { v: "either dentist", label: "No preference" },
+  { v: "first available dentist", label: "No preference" },
 ];
 const V5_CON = [
   { v: "missing teeth", label: "Missing teeth" },
@@ -99,7 +99,7 @@ export function BookingV5() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [hp, setHp] = useState("");
-  const [doctor, setDoctor] = useState("either dentist");
+  const [doctor, setDoctor] = useState("first available dentist");
   const [topic, setTopic] = useState("a check-up");
   const [clinic, setClinic] = useState("either clinic");
   const [day, setDay] = useState("the earliest day");

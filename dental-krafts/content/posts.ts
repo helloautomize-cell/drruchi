@@ -1660,5 +1660,10 @@ export const POST_TREATMENTS: Record<Post["category"], string[]> = {
 };
 
 /** Posts to show on a treatment page, max n. */
-export const postsForTreatment = (slug: string, n = 4) =>
-  posts.filter((p) => POST_TREATMENTS[p.category].includes(slug)).slice(0, n);
+export function postsForTreatment(slug: string, n = 5) {
+  const list = posts.filter((p) => POST_TREATMENTS[p.category].includes(slug));
+  // rotate by the treatment's position in each category so sibling pages link different posts
+  const cats = Object.values(POST_TREATMENTS).find((v) => v.includes(slug)) ?? [];
+  const start = list.length ? (Math.max(0, cats.indexOf(slug)) * n) % list.length : 0;
+  return [...list.slice(start), ...list.slice(0, start)].slice(0, n);
+}
