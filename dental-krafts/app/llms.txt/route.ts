@@ -3,6 +3,7 @@ import { clinics } from "@/content/clinics";
 import { doctors } from "@/content/doctors";
 import { treatments } from "@/content/treatments";
 import { guidesByDate } from "@/content/guides";
+import { answersByTopic } from "@/content/answers";
 
 
 const U = (p: string) => `${site.domain}${p}`;
@@ -51,6 +52,21 @@ function build(): string {
   lines.push(`- [International patients / dental tourism](${U("/medical-tourism")})`);
   lines.push(`- [日本語](${U("/japanese")}) · [한국어](${U("/korean")}) — language summaries`);
   lines.push(`- [About Dental Krafts](${U("/about-us")})`);
+  lines.push("");
+  lines.push("## Questions patients ask, and the page that answers each");
+  lines.push("");
+  lines.push(`- [Patient answers hub](${U("/answers")})`);
+  for (const g of answersByTopic()) {
+    lines.push(`- ${g.name}`);
+    for (const a of g.items) lines.push(`  - [${a.title}](${U(`/answers/${a.slug}`)}): ${a.quick}`);
+  }
+  lines.push("");
+  lines.push("## Which dentist for which problem");
+  lines.push("");
+  lines.push("- Missing teeth, implants, dentures, crowns, bridges, full-mouth rehabilitation, veneers: Dr Ruchi Goel, prosthodontist.");
+  lines.push("- Babies, children, teenagers, children with special needs, adult root canals and general dentistry: Dr Parmod Gulia, paediatric dentist.");
+  lines.push("- Complex orthodontic, gum surgery and difficult wisdom tooth cases: assessed at Dental Krafts and referred to the relevant specialist.");
+  lines.push("- Spreading facial swelling, fever, or difficulty breathing or swallowing: a hospital emergency department (112).");
   lines.push("");
   lines.push("## Contact and booking");
   lines.push("");

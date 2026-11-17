@@ -17,6 +17,8 @@ import { site } from "@/content/site";
 import { JsonLd, medicalProcedure, medicalWebPage, faqPage, breadcrumb } from "@/lib/schema";
 import { waUrl } from "@/lib/whatsapp";
 import { emLast } from "@/lib/inner";
+import { PatientAnswers } from "@/components/patient-answers";
+import { answersFor } from "@/content/answers";
 
 export const ensureStatic = "navigation";
 
@@ -190,6 +192,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
             <h2 className="d h2">Questions about <em>{t.name.toLowerCase()}</em>.</h2>
             <div>{faqs.map((f) => <QA key={f.q} q={f.q} a={f.a} />)}</div>
           </section>
+          <PatientAnswers items={answersFor(`/${t.slug}`)} />
         </div>
       </div></section>
 

@@ -10,6 +10,8 @@ import { clinics } from "@/content/clinics";
 import { reviewById } from "@/content/reviews";
 import { caseByFile } from "@/content/results";
 import { site } from "@/content/site";
+import { PatientAnswers } from "@/components/patient-answers";
+import { answersReviewedBy } from "@/content/answers";
 import { JsonLd, faqPage, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -159,6 +161,10 @@ export default function DrParmodGulia() {
           <h2 className="d h2" style={{ marginTop: 22 }}>A first visit, and a plan for your <em>child</em>.</h2>
         </div>
         <div className="row"><a className="btn btn-wa" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> WhatsApp</a><Link className="btn btn-p" href="/contact-us?doctor=Dr%20Parmod%20Gulia">Book a visit <Icon name="arrow-right" cls="ic ic-sm" /></Link></div>
+      </div></section>
+
+      <section className="sec"><div className="wrap" style={{ maxWidth: 860 }}>
+        <PatientAnswers items={answersReviewedBy("parmod")} heading="Patient answers reviewed by Dr Parmod Gulia" id="pa-parmod" />
       </div></section>
 
       <JsonLd data={LD} />

@@ -6,6 +6,7 @@ import { ratings } from "@/data/ratings";
 import { treatments, type Treatment } from "@/content/treatments";
 import { GUIDE_CATEGORIES, GUIDE_AUTHORS, guidesByDate, type Guide, type DoctorKey } from "@/content/guides";
 import type { Post } from "@/content/posts";
+import { ANSWERS, ANSWER_TOPICS, ANSWERS_PUBLISHED, ANSWERS_REVIEWED, type Answer } from "@/content/answers";
 import type { Case } from "@/content/results";
 
 /** Stable @id anchors so the whole graph links up across pages. */
@@ -495,6 +496,100 @@ export function guideArticleGraph(g: Guide) {
           name: f.q,
           acceptedAnswer: { "@type": "Answer", text: f.a },
         })),
+      },
+    ],
+  };
+}
+
+
+/* -------------------------------- answers -------------------------------- */
+
+/** /answers/[slug]: MedicalWebPage (speakable direct answer) + FAQPage + BreadcrumbList. */
+export function answerGraph(a: Answer) {
+  const url = abs(`/answers/${a.slug}`);
+  const topic = ANSWER_TOPICS.find((t) => t.slug === a.topic);
+  const doc = a.reviewer === "ruchi" ? ID.ruchi : ID.parmod;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: a.title,
+        headline: a.title,
+        description: a.description,
+        abstract: a.quick,
+        speakable: { "@type": "SpeakableSpecification", cssSelector: [".ans-direct"] },
+        about: {
+          "@type": a.about.type,
+          name: a.about.name,
+          ...(a.about.alternateName ? { alternateName: a.about.alternateName } : {}),
+          ...(a.about.sameAs ? { sameAs: a.about.sameAs } : {}),
+        },
+        audience: { "@type": "PeopleAudience", audienceType: "Patient" },
+        author: { "@id": ID.org },
+        publisher: { "@id": ID.org },
+        reviewedBy: { "@id": doc },
+        datePublished: ANSWERS_PUBLISHED,
+        dateModified: ANSWERS_REVIEWED,
+        lastReviewed: ANSWERS_REVIEWED,
+        isPartOf: { "@id": ID.website },
+        breadcrumb: { "@id": `${url}#breadcrumb` },
+        inLanguage: "en-IN",
+        citation: a.sources.map((s) => s.url),
+        relatedLink: [abs(a.primary.href)],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
+        inLanguage: "en-IN",
+        mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: abs("/") },
+          { "@type": "ListItem", position: 2, name: "Patient answers", item: abs("/answers") },
+          { "@type": "ListItem", position: 3, name: topic?.name ?? a.topic, item: abs(`/answers#${a.topic}`) },
+          { "@type": "ListItem", position: 4, name: a.title, item: url },
+        ],
+      },
+    ],
+  };
+}
+
+/** /answers hub: CollectionPage + ItemList + BreadcrumbList. */
+export function answersHubGraph() {
+  const url = abs("/answers");
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: "Patient answers from Dental Krafts",
+        description: "Short, plain answers to the questions patients ask most, reviewed by Dr. Ruchi Goel and Dr. Parmod Gulia, Dental Krafts, Gurugram.",
+        isPartOf: { "@id": ID.website },
+        about: { "@id": ID.org },
+        breadcrumb: { "@id": `${url}#breadcrumb` },
+        mainEntity: { "@id": `${url}#list` },
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${url}#list`,
+        itemListElement: ANSWERS.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: abs(`/answers/${a.slug}`), name: a.title })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: abs("/") },
+          { "@type": "ListItem", position: 2, name: "Patient answers", item: url },
+        ],
       },
     ],
   };

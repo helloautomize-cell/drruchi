@@ -4,6 +4,7 @@ import { treatments } from "@/content/treatments";
 import { posts } from "@/content/posts";
 import { GUIDES, GUIDE_CATEGORIES, guidesByDate } from "@/content/guides";
 import { LAST_REVIEWED } from "@/lib/schema";
+import { ANSWERS, ANSWERS_REVIEWED } from "@/content/answers";
 
 const STATIC = [
   "/our-dentists",
@@ -20,6 +21,7 @@ const STATIC = [
   "/about-us",
   "/blog",
   "/guides",
+  "/answers",
   "/contact-us",
   "/privacy-policy",
   "/terms-conditions",
@@ -72,6 +74,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GUIDES.map((g) => ({
       url: `${site.domain}/guides/${g.slug}`,
       lastModified: new Date(g.modified),
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
+    ...ANSWERS.map((a) => ({
+      url: `${site.domain}/answers/${a.slug}`,
+      lastModified: new Date(ANSWERS_REVIEWED),
       changeFrequency: "yearly" as const,
       priority: 0.6,
     })),

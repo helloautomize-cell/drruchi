@@ -8,6 +8,8 @@ import { GuideToc, ShareButtons } from "@/components/guides-client";
 import { GUIDES, GUIDE_CATEGORIES, GUIDE_AUTHORS, getGuide } from "@/content/guides";
 import { site } from "@/content/site";
 import { JsonLd, guideArticleGraph } from "@/lib/schema";
+import { PatientAnswers } from "@/components/patient-answers";
+import { answersFor } from "@/content/answers";
 
 export const ensureStatic = "navigation";
 
@@ -81,6 +83,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <p><Inline text={g.quick} /></p>
           </aside>
           <GuideBlocks g={g} />
+          <PatientAnswers items={answersFor(`/guides/${g.slug}`)} />
           <h2 className="gd-bh2 gd-small-h">Read next</h2>
           <ul className="gd-rel">
             {others.map((o) => <li key={o.slug}><Link href={`/guides/${o.slug}`}>{o.title}</Link></li>)}

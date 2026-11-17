@@ -4,6 +4,7 @@ import { doctors } from "@/content/doctors";
 import { treatments } from "@/content/treatments";
 import { homeFaqs } from "@/content/faqs";
 import { guidesByDate } from "@/content/guides";
+import { answersByTopic, answerPlainText } from "@/content/answers";
 
 
 const U = (p: string) => `${site.domain}${p}`;
@@ -98,6 +99,18 @@ function build(): string {
   L.push(`- [日本語](${U("/japanese")}) · [한국어](${U("/korean")})`);
   L.push(`- [About Dental Krafts](${U("/about-us")})`);
   L.push("");
+
+  L.push("## Patient answers (full text)");
+  L.push("");
+  for (const g of answersByTopic()) {
+    for (const a of g.items) {
+      L.push(`## ${a.title}`);
+      L.push(`URL: ${U(`/answers/${a.slug}`)}`);
+      L.push("");
+      L.push(answerPlainText(a));
+      L.push("");
+    }
+  }
 
   L.push("## Contact and booking");
   L.push("");

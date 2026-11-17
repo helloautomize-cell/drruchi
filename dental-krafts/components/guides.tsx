@@ -127,7 +127,7 @@ export function BookBand({ id }: { id: string }) {
 }
 
 /** Renders a guide's body blocks (lead, p, h2, lists, callout, figure, table). */
-export function GuideBlocks({ g }: { g: Guide }) {
+export function GuideBlocks({ g }: { g: Pick<Guide, "body"> }) {
   return (
     <>
       {g.body.map((b, i) => {

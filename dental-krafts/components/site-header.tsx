@@ -20,6 +20,7 @@ const NAV: [string, string][] = [
   ["Clinics", "/#clinics"],
   ["Patient stories", "/patient-stories"],
   ["Patient guides", "/guides"],
+  ["Patient answers", "/answers"],
 ];
 
 export function SiteHeader({ active }: { active?: string }) {

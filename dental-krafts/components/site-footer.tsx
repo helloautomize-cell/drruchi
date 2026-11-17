@@ -35,6 +35,7 @@ export function SiteFooter() {
           <li><Link href="/#videos">Videos</Link></li>
           <li><Link href="/patient-stories">Patient stories</Link></li>
           <li><Link href="/guides">Patient guides</Link></li>
+          <li><Link href="/answers">Patient answers</Link></li>
           <li><Link href="/blog">Blog</Link></li>
           <li><Link href="/best-dental-clinic-gurgaon">Choosing a dental clinic</Link></li>
           <li><Link href="/best-dental-clinic-golf-course-road-gurgaon">Dentist on Golf Course Road</Link></li>
