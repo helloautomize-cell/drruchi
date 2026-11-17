@@ -9,7 +9,7 @@ import { clinics } from "@/content/clinics";
 import { doctors } from "@/content/doctors";
 import { reviewById } from "@/content/reviews";
 import { site } from "@/content/site";
-import { JsonLd, clinicNode, breadcrumb } from "@/lib/schema";
+import { JsonLd, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "Dentist in Sector 53, Golf Course Road | Dental Krafts" },
@@ -38,7 +38,6 @@ const MOS: [string, string][] = [
 ];
 
 const LD = [
-  clinicNode(c),
   breadcrumb([["Home", "/"], ["Clinics", "/contact-us"], ["Sector 53", c.slug]]),
 ];
 

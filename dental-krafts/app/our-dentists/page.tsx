@@ -5,7 +5,7 @@ import { Icon } from "@/components/icons";
 import { CtaBand } from "@/components/bits";
 import { Reveal } from "@/components/reveal";
 import { doctors } from "@/content/doctors";
-import { JsonLd, physicianNode, breadcrumb } from "@/lib/schema";
+import { JsonLd, breadcrumb } from "@/lib/schema";
 import { reviewById } from "@/content/reviews";
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ const bipin = reviewById("bipin");
 export default function OurDentists() {
   return (
     <>
-      <JsonLd data={[physicianNode("ruchi"), physicianNode("parmod"), breadcrumb([["Home", "/"], ["Our dentists", "/our-dentists"]])]} />
+      <JsonLd data={breadcrumb([["Home", "/"], ["Our dentists", "/our-dentists"]])} />
       {/* Hero */}
       <section className="ihero"><div className="wrap">
         <div className="crumb"><Link href="/">Home</Link> / Our dentists</div>

@@ -10,7 +10,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { StickyBar } from "@/components/sticky-bar";
 import { DesktopDock } from "@/components/desktop-dock";
 import { site, OG_IMAGE } from "@/content/site";
-import { JsonLd, organization, webSite } from "@/lib/schema";
+import { JsonLd, siteGraph } from "@/lib/schema";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -53,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteFooter />
         <StickyBar />
         <DesktopDock />
-        <JsonLd data={[organization(), webSite()]} />
+        <JsonLd data={siteGraph()} />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`} strategy="lazyOnload" />
         <Script id="ga4" strategy="lazyOnload">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.gaId}');`}</Script>
       </body>

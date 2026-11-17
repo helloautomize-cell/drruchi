@@ -25,3 +25,6 @@ dental-krafts-live-upgrade.zip
 
 # consumed reference packs, zips and asset backups (kept locally)
 _archive/
+
+# internal audit working dir
+audit/

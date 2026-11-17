@@ -3,14 +3,14 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 import { TreatmentsJump } from "@/components/treatments-jump";
-import { treatmentBySlug } from "@/content/treatments";
+import { treatments, treatmentBySlug } from "@/content/treatments";
 import { site } from "@/content/site";
 import { JsonLd, treatmentsCollection, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "Dental Treatments in Gurgaon | Implants, RCT, Kids | Dental Krafts" },
   description:
-    "All 21 dental treatments at Dental Krafts, Gurgaon — implants, root canals, kids' dentistry, braces, whitening and more. Specialist care, explained first.",
+    `All ${treatments.length} dental treatments at Dental Krafts, Gurgaon — implants, root canals, kids' dentistry, braces, whitening and more. Specialist care, explained first.`,
   alternates: { canonical: "/treatments" },
 };
 
@@ -85,7 +85,6 @@ const GROUPS: { id: string; name: string; desc: string; feature: string; who: st
 const JUMP = GROUPS.map((g) => ({ id: g.id, name: g.name, count: g.cards.length, thumb: TI(g.feature) }));
 
 export default function TreatmentsHub() {
-  const total = GROUPS.reduce((n, g) => n + g.cards.length, 0);
   return (
     <>
       <div className="wrap">
@@ -100,8 +99,8 @@ export default function TreatmentsHub() {
               <a className="btn btn-s" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" />Ask on WhatsApp</a>
             </div>
             <div className="tr-facts">
-              <div><b className="tnum">{total + 2}</b><span>treatments</span></div>
-              <div><b className="tnum">2</b><span>specialists</span></div>
+              <div><b className="tnum">{treatments.length}</b><span>treatments</span></div>
+              <div><b className="tnum">1,000+</b><span>patient stories</span></div>
               <div><b className="tnum">2</b><span>clinics in Gurugram</span></div>
             </div>
           </div>

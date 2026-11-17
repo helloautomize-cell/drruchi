@@ -6,7 +6,7 @@ import { OpenStatus } from "@/components/open-status";
 import { BookingForm } from "@/components/booking-form";
 import { clinics } from "@/content/clinics";
 import { site } from "@/content/site";
-import { JsonLd, clinicNode, breadcrumb } from "@/lib/schema";
+import { JsonLd, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "Book a Visit | Dental Krafts Gurgaon | Sector 53 & 57" },
@@ -85,7 +85,7 @@ export default function ContactUs() {
           <p className="note">Saturday and Sunday we're open as usual.</p>
         </div>
       </div></section>
-      <JsonLd data={[...clinics.map(clinicNode), breadcrumb([["Home", "/"], ["Book a visit", "/contact-us"]])]} />
+      <JsonLd data={breadcrumb([["Home", "/"], ["Book a visit", "/contact-us"]])} />
     </>
   );
 }

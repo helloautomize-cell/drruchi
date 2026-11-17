@@ -10,7 +10,7 @@ import { clinics } from "@/content/clinics";
 import { reviewById } from "@/content/reviews";
 import { caseByFile } from "@/content/results";
 import { site } from "@/content/site";
-import { JsonLd, physicianNode, faqPage, breadcrumb } from "@/lib/schema";
+import { JsonLd, faqPage, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "Dr Parmod Gulia | Pediatric Dentist, PGIMER | Dental Krafts" },
@@ -24,7 +24,6 @@ const CASES = ["ba-11-complete-dentures-face", "ba-12-smile-makeover", "ba-13-sm
   .map(caseByFile).filter((c): c is NonNullable<typeof c> => Boolean(c && c.consent !== false));
 
 const LD = [
-  physicianNode("parmod"),
   faqPage(d.faqs),
   breadcrumb([["Home", "/"], ["Our dentists", "/our-dentists"], ["Dr Parmod Gulia", "/dr-parmod-gulia"]]),
 ];

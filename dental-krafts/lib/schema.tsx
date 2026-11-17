@@ -2,6 +2,7 @@ import type { ReactElement } from "react";
 import { site, OG_IMAGE } from "@/content/site";
 import { clinics, type Clinic } from "@/content/clinics";
 import { doctorById } from "@/content/doctors";
+import { ratings } from "@/data/ratings";
 import { treatments, type Treatment } from "@/content/treatments";
 import { GUIDE_CATEGORIES, GUIDE_AUTHORS, guidesByDate, type Guide, type DoctorKey } from "@/content/guides";
 import type { Post } from "@/content/posts";
@@ -25,114 +26,111 @@ const GEO: Record<Clinic["id"], { latitude: number; longitude: number }> = {
   sector57: { latitude: 28.4216, longitude: 77.0904 },
 };
 
-const OPEN_DAYS = ["Monday", "Tuesday", "Thursday", "Friday", "Saturday", "Sunday"];
+/* Google shows no star snippets for a LocalBusiness rating about itself, and
+   discourages marking up ratings collected on another site — kept behind one
+   flag so a Search Console warning can turn it off without touching markup. */
+const INCLUDE_GOOGLE_RATING_SCHEMA = true;
 
-const hhmm = (min: number) => `${String(Math.floor(min / 60)).padStart(2, "0")}:${String(min % 60).padStart(2, "0")}`;
+const OPEN_DAYS = ["Monday", "Tuesday", "Thursday", "Friday", "Saturday", "Sunday"];
 
 const abs = (p: string) => (p.startsWith("http") ? p : `${site.domain}${p}`);
 
-const mapsUrl = (c: Clinic) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.mapQuery)}`;
+/* Wednesday closed: simply not listed */
+const hours = (closes: string) => [{
+  "@type": "OpeningHoursSpecification",
+  dayOfWeek: OPEN_DAYS,
+  opens: "10:00", closes,
+}];
 
-/* ------------------------------ site-wide ------------------------------- */
+const rating = (value: number, count: number) =>
+  INCLUDE_GOOGLE_RATING_SCHEMA
+    ? { aggregateRating: { "@type": "AggregateRating", ratingValue: value.toFixed(1), reviewCount: count, bestRating: "5", worstRating: "1" } }
+    : {};
 
-export function organization() {
+const CLINIC_META: Record<Clinic["id"], { label: string; image: string; closes: string; areaServed: string[] }> = {
+  sector53: {
+    label: "Sector 53 (South Point Mall)",
+    image: "/images/clinic/sector-53-storefront.webp",
+    closes: "20:00",
+    areaServed: ["Gurugram", "Golf Course Road", "DLF Phase 5", "Sector 53"],
+  },
+  sector57: {
+    label: "Sector 57 (Bestech Central Square)",
+    image: "/images/clinic/sector-57-operatory.webp",
+    closes: "20:30",
+    areaServed: ["Gurugram", "Sushant Lok", "Sector 57", "Golf Course Extension Road"],
+  },
+};
+
+function clinicGraphNode(c: Clinic) {
+  const meta = CLINIC_META[c.id];
+  const g = ratings.google.clinics[c.id];
   return {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": ID.org,
-    name: site.name,
-    url: site.domain,
-    logo: abs("/images/brand/dk-logo-colour.svg"),
-    image: abs(OG_IMAGE),
-    email: site.email,
-    sameAs: [site.instagram, site.facebook, site.youtube, site.practo, site.justdial],
-  };
-}
-
-export function webSite() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": ID.website,
-    name: site.name,
-    url: site.domain,
-    inLanguage: "en-IN",
-    publisher: { "@id": ID.org },
-  };
-}
-
-/* -------------------------------- clinics ------------------------------- */
-
-export function clinicNode(c: Clinic) {
-  return {
-    "@context": "https://schema.org",
     "@type": ["Dentist", "MedicalClinic"],
     "@id": c.id === "sector53" ? ID.clinic53 : ID.clinic57,
-    name: `Dental Krafts — ${c.name}`,
+    name: `Dental Krafts, ${meta.label}`,
+    parentOrganization: { "@id": ID.org },
     url: abs(c.slug),
-    image: abs(c.image),
+    image: abs(meta.image),
     telephone: c.phone,
     email: site.email,
     address: {
       "@type": "PostalAddress",
       streetAddress: c.id === "sector53"
-        ? "DSP-211, 2nd Floor, South Point Mall, Golf Course Road, DLF Phase 5"
-        : "UG-12, 1st Floor, Bestech Central Square Mall, Opp. Hong Kong Bazaar Road, Block G, Sushant Lok 2",
-      addressLocality: c.id === "sector53" ? "Sector 53, Gurugram" : "Sector 57, Gurugram",
+        ? "DSP-211, 2nd Floor, South Point Mall, Golf Course Road, Sector 53"
+        : "UG-12, 1st Floor, Bestech Central Square Mall, Sushant Lok 2, Sector 57",
+      addressLocality: "Gurugram",
       addressRegion: "Haryana",
       postalCode: c.id === "sector53" ? "122002" : "122011",
       addressCountry: "IN",
     },
     geo: { "@type": "GeoCoordinates", ...GEO[c.id] },
-    hasMap: mapsUrl(c),
-    openingHoursSpecification: OPEN_DAYS.map((d) => ({
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: d,
-      opens: hhmm(c.openMin),
-      closes: hhmm(c.closeMin),
-    })),
-    areaServed: ["Gurgaon", "Gurugram", ...c.nearby],
+    hasMap: g.url,
+    sameAs: [g.url],
+    openingHoursSpecification: hours(meta.closes),
+    areaServed: meta.areaServed,
     medicalSpecialty: "Dentistry",
     availableService: treatments.map((t) => ({
       "@type": "MedicalProcedure",
       name: t.name,
       url: abs(`/${t.slug}`),
     })),
-    parentOrganization: { "@id": ID.org },
-    sameAs: [site.practo, site.justdial, mapsUrl(c)],
+    employee: [{ "@id": ID.ruchi }, { "@id": ID.parmod }],
     inLanguage: "en-IN",
+    ...rating(g.value, g.count),
   };
 }
 
-/* -------------------------------- doctors ------------------------------- */
-
-export function physicianNode(id: "ruchi" | "parmod") {
+function physicianGraphNode(id: "ruchi" | "parmod") {
   const d = doctorById(id);
   const base = {
-    "@context": "https://schema.org",
-    "@type": "Physician",
+    "@type": ["Person", "Physician"],
     "@id": id === "ruchi" ? ID.ruchi : ID.parmod,
     name: d.name,
-    jobTitle: d.role,
+    honorificPrefix: "Dr",
     image: abs(d.portrait),
     url: abs(d.slug),
     identifier: { "@type": "PropertyValue", propertyID: "Delhi State Dental Council registration", value: d.reg },
-    medicalSpecialty: id === "ruchi" ? "Prosthodontics" : "Paedodontics",
-    alumniOf:
-      id === "ruchi"
-        ? [
-            { "@type": "CollegeOrUniversity", name: "All India Institute of Medical Sciences, New Delhi" },
-            { "@type": "CollegeOrUniversity", name: "D.A.V. Centenary Dental College, Yamuna Nagar" },
-          ]
-        : [{ "@type": "CollegeOrUniversity", name: "PGIMER Chandigarh" }],
-    knowsAbout: d.treats.map((t) => t.title),
     worksFor: clinics.map((c) => ({ "@id": c.id === "sector53" ? ID.clinic53 : ID.clinic57 })),
+    memberOf: [{ "@id": ID.org }],
     inLanguage: "en-IN",
   };
   if (id === "ruchi") {
     return {
       ...base,
+      jobTitle: "Prosthodontist and Implantologist",
+      medicalSpecialty: "Prosthodontics",
+      hasCredential: [
+        { "@type": "EducationalOccupationalCredential", name: "MDS, Prosthodontics", recognizedBy: { "@type": "CollegeOrUniversity", name: "AIIMS New Delhi" } },
+        { "@type": "EducationalOccupationalCredential", name: "BDS", recognizedBy: { "@type": "CollegeOrUniversity", name: "D.A.V. Centenary Dental College, Yamuna Nagar" } },
+      ],
+      alumniOf: [
+        { "@type": "CollegeOrUniversity", name: "All India Institute of Medical Sciences, New Delhi" },
+        { "@type": "CollegeOrUniversity", name: "D.A.V. Centenary Dental College, Yamuna Nagar" },
+      ],
+      knowsAbout: ["Dental implants", "Full mouth rehabilitation", "Crowns and bridges", "Veneers", "Dentures", "Smile makeover"],
       memberOf: [
+        { "@id": ID.org },
         { "@type": "Organization", name: "Indian Dental Association" },
         { "@type": "Organization", name: "Indian Prosthodontic Society" },
       ],
@@ -142,10 +140,67 @@ export function physicianNode(id: "ruchi" | "parmod") {
   }
   return {
     ...base,
-    alternateName: "Pramod Gulia",
+    jobTitle: "Pediatric Dentist",
+    alternateName: "Dr Pramod Gulia",
+    medicalSpecialty: "PediatricDentistry",
+    hasCredential: [
+      { "@type": "EducationalOccupationalCredential", name: "MDS, Pedodontics and Preventive Dentistry", recognizedBy: { "@type": "CollegeOrUniversity", name: "PGIMER Chandigarh" } },
+      { "@type": "EducationalOccupationalCredential", name: "BDS", recognizedBy: { "@type": "CollegeOrUniversity", name: "Government Dental College, Rohtak" } },
+    ],
+    alumniOf: [
+      { "@type": "CollegeOrUniversity", name: "Post Graduate Institute of Medical Education and Research, Chandigarh" },
+      { "@type": "CollegeOrUniversity", name: "Government Dental College, Rohtak" },
+    ],
+    knowsAbout: ["Children's dentistry", "Root canal treatment", "Wisdom tooth extraction", "Preventive dentistry", "Dental implants"],
     memberOf: [
+      { "@id": ID.org },
       { "@type": "Organization", name: "Indian Dental Association" },
       { "@type": "Organization", name: "Indian Society of Pedodontics & Preventive Dentistry" },
+    ],
+  };
+}
+
+/* --------------------------- site-wide @graph ---------------------------- */
+
+/** Single site-wide entity graph — rendered once in the root layout. Page-level
+    schema (FAQPage, BreadcrumbList, MedicalProcedure) references these @ids. */
+export function siteGraph() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "MedicalOrganization"],
+        "@id": ID.org,
+        name: site.name,
+        alternateName: ["Dental Krafts Clinic", "Dentalkraft", "Dental Kraft"],
+        url: site.domain,
+        logo: abs("/images/brand/dk-logo-colour.svg"),
+        image: abs(OG_IMAGE),
+        email: site.email,
+        medicalSpecialty: ["Dentistry", "Prosthodontics", "PediatricDentistry"],
+        founder: [{ "@id": ID.ruchi }, { "@id": ID.parmod }],
+        subOrganization: [{ "@id": ID.clinic53 }, { "@id": ID.clinic57 }],
+        sameAs: [
+          ratings.google.clinics.sector53.url,
+          ratings.google.clinics.sector57.url,
+          site.practo,
+          site.justdial,
+          site.instagram,
+          site.facebook,
+          site.youtube,
+        ],
+      },
+      {
+        "@type": "WebSite",
+        "@id": ID.website,
+        name: site.name,
+        url: site.domain,
+        inLanguage: "en-IN",
+        publisher: { "@id": ID.org },
+      },
+      ...clinics.map(clinicGraphNode),
+      physicianGraphNode("ruchi"),
+      physicianGraphNode("parmod"),
     ],
   };
 }

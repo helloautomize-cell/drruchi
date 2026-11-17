@@ -13,8 +13,10 @@ import { QA, Eb } from "@/components/bits";
 import { caseByFile } from "@/content/results";
 import { homeFaqs } from "@/content/faqs";
 import { clinics } from "@/content/clinics";
-import { JsonLd, clinicNode, physicianNode, faqPage, videoObject } from "@/lib/schema";
+import { JsonLd, faqPage, videoObject } from "@/lib/schema";
 import { site } from "@/content/site";
+import { ratings } from "@/data/ratings";
+import { googleReviews } from "@/data/google-reviews";
 
 export const metadata: Metadata = {
   title: { absolute: "Dental Clinic in Gurgaon | AIIMS & PGIMER Dentists | Dental Krafts" },
@@ -96,9 +98,6 @@ const MOSAIC: { cls: string; src: string; alt: string; cap: string }[] = [
 
 const HOME_LD = [
   faqPage(homeFaqs),
-  ...clinics.map(clinicNode),
-  physicianNode("ruchi"),
-  physicianNode("parmod"),
   ...REELS.map(videoObject),
   ...VID_STORIES.map(videoObject),
 ];
@@ -117,9 +116,16 @@ export default function Home() {
               <BookLink className="btn btn-p">Book a visit <Icon name="arrow-right" cls="ic ic-sm" /></BookLink>
               <a className="btn btn-s" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" />WhatsApp us</a>
             </div>
-            <p className="dk5-rt rise" style={{ "--rd": "640ms" } as CSSProperties}>
-              <span className="stars" role="img" aria-label="5 out of 5"><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /></span>
-              <b className="tnum">5.0</b> on Practo · 1,000+ patient stories
+            <p className="dk5-rt rise gr-rt" style={{ "--rd": "640ms" } as CSSProperties}>
+              <span className="gr-rt-i">
+                <span className="stars" role="img" aria-label="Rated 5 out of 5"><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /></span>
+                <b className="tnum">{ratings.practo.value}</b> on Practo&nbsp;·&nbsp;
+              </span>
+              <span className="gr-rt-i">
+                <Icon name="google" cls="ic ic-sm" />
+                <b className="tnum">{ratings.google.shortValue}</b> on Google&nbsp;·&nbsp;
+              </span>
+              <span className="gr-rt-i">{ratings.google.totalLabel}</span>
             </p>
           </div>
           <HeroSwap />
@@ -131,7 +137,8 @@ export default function Home() {
         <div className="wrap dk5-pg" data-r="stagger">
           <div><span className="n tnum" data-count>17+</span><span className="k">years of experience</span><small>Dr Ruchi since 2007, Dr Parmod since 2008</small></div>
           <div><span className="n">AIIMS <em>&amp;</em> PGIMER</span><span className="k">where they trained</span><small>MDS, Rank 1 AIIMS entrance · silver medal PGIMER</small></div>
-          <div><span className="n tnum" data-count>5.0</span><span className="k">on Practo</span><small>1,000+ patient stories · 4.9 on Justdial</small></div>
+          <div><span className="n tnum"><span data-count>5.0</span><span className="stars gr-pgs" role="img" aria-label="Rated 5 out of 5"><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /></span></span><span className="k">on Practo</span><small>1,000+ patient stories</small></div>
+          <div><span className="n tnum"><span data-count>{ratings.google.shortValue}</span><span className="stars gr-pgs" role="img" aria-label="Rated 4.9 out of 5"><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><span className="gr-sp"><Icon name="star" cls="ic ic-sm" /><Icon name="star" cls="ic ic-sm fill" /></span></span></span><span className="k">on Google</span><small>{ratings.google.countLabel} · {ratings.asOf}</small></div>
           <div><span className="n tnum">2</span><span className="k">clinics in Gurgaon</span><small>Sector 53 Golf Course Road · Sector 57 Sushant Lok 2</small></div>
         </div>
         <div className="wrap dk5-press"><span>As featured in</span><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/awards/press-ani-logo.webp" width={400} height={227} alt="ANI" /><b>The Tribune</b></div>
@@ -260,7 +267,8 @@ export default function Home() {
         <div className="wrap"><div className="sh">
           <Eb>Patient stories</Eb>
           <h2 className="d h2" data-split>In their own <em>words</em>.</h2>
-          <div className="scores tnum" data-r="stagger">
+          <div className="scores tnum gr-three" data-r="stagger">
+            <div><span className="n" data-count>{ratings.google.shortValue}</span><small>Google · {ratings.google.countLabel} · {ratings.asOf}</small></div>
             <div><span className="n" data-count>5.0</span><small>Practo · 1,000+ patient stories · Oct 2026</small></div>
             <div><span className="n" data-count>4.9</span><small>Justdial · 1,240+ ratings · Oct 2026</small></div>
           </div>
@@ -286,6 +294,71 @@ export default function Home() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 8.5 · Google reviews */}
+      <section className="sec" id="google-reviews" aria-label="Google reviews">
+        <div className="wrap"><div className="sh">
+          <Eb>Google reviews</Eb>
+          <h2 className="d h2" data-split>What Gurgaon says on <em>Google</em>.</h2>
+          <p className="gr-badge" data-r data-delay="180"><Icon name="google" cls="ic" /><span>Reviews on Google</span></p>
+        </div></div>
+        <div className="wrap gr-clinics" data-r="stagger">
+          <div className="gr-cl">
+            <p className="gr-cl-n">Sector 53 · South Point Mall</p>
+            <p className="gr-cl-s tnum" data-count>5.0</p>
+            <span className="stars" role="img" aria-label="Rated 5 out of 5"><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /></span>
+            <p className="gr-cl-c">616 reviews</p>
+            <a className="tl gr-cl-l" href={ratings.google.clinics.sector53.url} target="_blank" rel="noopener">Read all reviews on Google <Icon name="arrow-right" cls="ic ic-sm" /></a>
+          </div>
+          <div className="gr-cl">
+            <p className="gr-cl-n">Sector 57 · Bestech Central Square</p>
+            <p className="gr-cl-s tnum" data-count>4.9</p>
+            <span className="stars" role="img" aria-label="Rated 4.9 out of 5"><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><span className="gr-sp"><Icon name="star" cls="ic ic-sm" /><Icon name="star" cls="ic ic-sm fill" /></span></span>
+            <p className="gr-cl-c">434 reviews</p>
+            <a className="tl gr-cl-l" href={ratings.google.clinics.sector57.url} target="_blank" rel="noopener">Read all reviews on Google <Icon name="arrow-right" cls="ic ic-sm" /></a>
+          </div>
+        </div>
+        <section className="crs gr-crs" data-carousel role="region" aria-roledescription="carousel" aria-label="Google reviews">
+          <ul className="track" data-track data-lenis-prevent tabIndex={0} data-r="stagger">
+            {googleReviews.map((r, i) => (
+              <li className="gr-li" key={`${r.name}-${r.date}`}>
+                <figure className="gr-card">
+                  <input className="gr-x" type="checkbox" id={`grx-${i}`} aria-label={`Read the full review from ${r.name}`} />
+                  <div className="gr-top">
+                    <span className="stars" role="img" aria-label="Rated 5 out of 5"><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /><Icon name="star" cls="ic ic-sm fill" /></span>
+                    <Icon name="google" cls="ic ic-sm" />
+                  </div>
+                  <blockquote className="gr-q">“{r.quote}”</blockquote>
+                  {r.quote.length > 200 && <label className="gr-more" htmlFor={`grx-${i}`}>Read more</label>}
+                  <figcaption className="gr-cap">
+                    <span className="gr-who"><b>{r.name}</b> · {r.clinic} · {r.date}</span>
+                    {r.doctors.length > 0 && (
+                      <span className="gr-tags">
+                        {r.doctors.map((d) => <span className="gr-tag" key={d}>{d === "ruchi" ? "Dr Ruchi Goel" : "Dr Parmod Gulia"}</span>)}
+                      </span>
+                    )}
+                  </figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
+          <div className="wrap ctl">
+            <span className="ctr" data-counter>01 <span>/ {String(googleReviews.length).padStart(2, "0")}</span></span>
+            <span className="bar" data-progress><i /></span>
+            <div className="qnav">
+              <button type="button" data-prev aria-label="Previous reviews"><Icon name="arrow-left" cls="ic" /></button>
+              <button type="button" data-next aria-label="Next reviews"><Icon name="arrow-right" cls="ic" /></button>
+            </div>
+          </div>
+        </section>
+        <div className="wrap gr-foot" data-r>
+          <div className="row gr-btns">
+            <a className="btn btn-s" href={ratings.google.clinics.sector53.url} target="_blank" rel="noopener">Read all Sector 53 reviews</a>
+            <a className="btn btn-s" href={ratings.google.clinics.sector57.url} target="_blank" rel="noopener">Read all Sector 57 reviews</a>
+          </div>
+          <p className="note">Reviews copied from our Google Business Profiles, {ratings.asOf}, lightly shortened.</p>
         </div>
       </section>
 

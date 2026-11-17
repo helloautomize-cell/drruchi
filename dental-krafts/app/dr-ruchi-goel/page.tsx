@@ -11,7 +11,7 @@ import { clinics } from "@/content/clinics";
 import { reviewById } from "@/content/reviews";
 import { caseByFile } from "@/content/results";
 import { site } from "@/content/site";
-import { JsonLd, physicianNode, faqPage, breadcrumb } from "@/lib/schema";
+import { JsonLd, faqPage, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "Dr Ruchi Goel | Prosthodontist, AIIMS | Dental Krafts" },
@@ -30,7 +30,6 @@ const CASES = ["ba-13-smile-makeover", "ba-24-full-mouth-rehabilitation", "ba-03
   .map(caseByFile).filter((c): c is NonNullable<typeof c> => Boolean(c && c.consent !== false));
 
 const LD = [
-  physicianNode("ruchi"),
   faqPage(d.faqs),
   breadcrumb([["Home", "/"], ["Our dentists", "/our-dentists"], ["Dr Ruchi Goel", "/dr-ruchi-goel"]]),
 ];
