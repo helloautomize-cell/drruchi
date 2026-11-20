@@ -67,9 +67,9 @@ export default function DrParmodGulia() {
           <Eb>About Dr Parmod</Eb>
           <h2 className="d h2" style={{ margin: "22px 0 30px" }}>Calm, careful dentistry for <em>children</em>, and their parents.</h2>
           <div className="prose">
-            <p>Dr Parmod Gulia is a pediatric and preventive dentist: a specialist in dental care for babies, children, teens and children with special needs. He trained at PGIMER Chandigarh, where his MDS earned a silver medal.</p>
-            <p>His visits are deliberately unhurried, first appointments are about getting a child comfortable in the chair, not rushing into treatment. When it is the kindest option, treatment can be done under general anaesthesia in a hospital setting.</p>
-            <p>He also does root canal treatments and restorative work for parents, so the whole family can often be seen in a single visit.</p>
+            <p>I am Dr Parmod Gulia, a pediatric and preventive dentist: a specialist in dental care for babies, children, teens and children with special needs. I trained at PGIMER Chandigarh, where my MDS earned a silver medal.</p>
+            <p>My visits are deliberately unhurried: first appointments are about getting a child comfortable in the chair, not rushing into treatment. When it is the kindest option, treatment can be done under general anaesthesia in a hospital setting.</p>
+            <p>I also do root canal treatments and restorative work for parents, so the whole family can often be seen in a single visit.</p>
           </div>
           <div className="def"><b>What is a pediatric dentist?</b><p>A dentist with three more years of specialist training in treating children: behaviour guidance, early cavities, dental injuries and care under sedation or general anaesthesia when needed. In India it's an MDS in Paedodontics.</p></div>
         </div>
@@ -164,7 +164,7 @@ export default function DrParmodGulia() {
       </div></section>
 
       <section className="sec"><div className="wrap" style={{ maxWidth: 860 }}>
-        <PatientAnswers items={answersReviewedBy("parmod")} heading="Patient answers reviewed by Dr Parmod Gulia" id="pa-parmod" />
+        <PatientAnswers items={answersReviewedBy("parmod")} heading="Patient answers by Dr Parmod Gulia" id="pa-parmod" />
       </div></section>
 
       <JsonLd data={LD} />

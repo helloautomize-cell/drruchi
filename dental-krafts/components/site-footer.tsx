@@ -73,7 +73,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="wrap"><p className="sig" data-split aria-hidden="true">Dental <em>Krafts</em></p></div>
-      <div className="wrap fb"><span>Dr Ruchi Goel, Reg. A-7387 · Dr Parmod Gulia, Reg. A-12323 · Delhi State Dental Council</span><span>© 2026 Dental Krafts · <Link href="/privacy-policy">Privacy</Link> · <Link href="/terms-conditions">Terms</Link> · <Link href="/editorial-policy">Editorial policy</Link> · <Link href="/medical-disclaimer">Medical disclaimer</Link></span></div>
+      <div className="wrap fb"><span>Dr Ruchi Goel, Reg. A-7387 · Dr Parmod Gulia, Reg. A-12323 · Delhi State Dental Council</span><span>© 2026 Dental Krafts · <Link href="/privacy-policy">Privacy</Link> · <Link href="/terms-conditions">Terms</Link> · <Link href="/editorial-policy">Editorial policy</Link> · <Link href="/medical-disclaimer">Medical disclaimer</Link> · Powered by <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">Automize Media Labs</a></span></div>
     </footer>
   );
 }

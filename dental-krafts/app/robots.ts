@@ -2,24 +2,45 @@ import type { MetadataRoute } from "next";
 import { site } from "@/content/site";
 
 const AI_BOTS = [
+  "Googlebot",
+  "Googlebot-Image",
+  "Googlebot-Video",
+  "Google-Extended",
+  "Bingbot",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckDuckBot",
+  "DuckAssistBot",
+  "YandexBot",
   "GPTBot",
   "OAI-SearchBot",
   "ChatGPT-User",
-  "PerplexityBot",
-  "Perplexity-User",
   "ClaudeBot",
   "Claude-SearchBot",
   "Claude-User",
-  "Google-Extended",
-  "Applebot-Extended",
+  "anthropic-ai",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Meta-ExternalAgent",
+  "Meta-ExternalFetcher",
+  "Amazonbot",
+  "MistralAI-User",
+  "cohere-ai",
+  "YouBot",
   "CCBot",
+  "DiffBot",
+  "Bytespider",
+  "facebookexternalhit",
+  "WhatsApp",
+  "LinkedInBot",
+  "Twitterbot",
 ];
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/" },
-      { userAgent: AI_BOTS, allow: "/" },
+      { userAgent: "*", allow: "/", disallow: ["/api/"] },
+      { userAgent: AI_BOTS, allow: "/", disallow: ["/api/"] },
     ],
     sitemap: `${site.domain}/sitemap.xml`,
   };

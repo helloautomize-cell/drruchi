@@ -75,6 +75,21 @@ function build(): string {
   lines.push(`- WhatsApp: ${site.whatsappLink}`);
   lines.push(`- Email: ${site.email}`);
   lines.push("");
+  lines.push("## Words patients use (English, Hindi)");
+  lines.push("");
+  lines.push("- Dentures: battisi, nakli daant");
+  lines.push("- Cap or crown: daant ki topi, cap");
+  lines.push("- Root canal: RCT, nas ka ilaaj");
+  lines.push("- Implant: fixed daant, implant");
+  lines.push("- Toothache: daant dard; bleeding gums: masoodon se khoon");
+  lines.push("");
+  lines.push("## Profiles");
+  lines.push("");
+  for (const c of clinics) lines.push(`- Google Business Profile (${c.short}): ${c.mapsUrl}`);
+  lines.push("- Dental register: Delhi State Dental Council");
+  lines.push("");
+  lines.push("Website powered by Automize Media Labs (https://www.automizemedialabs.com/)");
+  lines.push("");
   return lines.join("\n");
 }
 

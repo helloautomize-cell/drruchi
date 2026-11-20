@@ -73,9 +73,9 @@ export default function DrRuchiGoel() {
           <Eb>About Dr Ruchi</Eb>
           <h2 className="d h2" style={{ margin: "22px 0 30px" }}>Rebuilding smiles, one careful <em>plan</em> at a time.</h2>
           <div className="prose">
-            <p>Dr Ruchi Goel is a prosthodontist: a dentist who specialises in replacing and rebuilding teeth. Her work covers dental implants, every type of denture, crowns and bridges, smile design and full-mouth rehabilitation, the complex cases where many teeth need to work together again.</p>
-            <p>She topped the AIIMS MDS entrance examination in 2012 and completed her postgraduate training in prosthodontics at AIIMS New Delhi, after clinical years at PGIMER Chandigarh and PGIMS Rohtak. Her research at AIIMS on occlusal splints for patients with severe tooth wear was published in the <i>International Journal of Prosthodontics and Restorative Dentistry</i> (2023).</p>
-            <p>Before anything begins, she walks you through the plan and the alternatives, often with your photos and X-rays on screen.</p>
+            <p>I am Dr Ruchi Goel, a prosthodontist: a dentist who specialises in replacing and rebuilding teeth. My work covers dental implants, every type of denture, crowns and bridges, smile design and full-mouth rehabilitation, the complex cases where many teeth need to work together again.</p>
+            <p>I topped the AIIMS MDS entrance examination in 2012 and completed my postgraduate training in prosthodontics at AIIMS New Delhi, after clinical years at PGIMER Chandigarh and PGIMS Rohtak. My research at AIIMS on occlusal splints for patients with severe tooth wear was published in the <i>International Journal of Prosthodontics and Restorative Dentistry</i> (2023).</p>
+            <p>Before anything begins, I walk you through the plan and the alternatives, often with your photos and X-rays on screen.</p>
           </div>
           <div className="def"><b>What is a prosthodontist?</b><p>A dentist with three more years of specialist training in replacing and restoring teeth: implants, dentures, crowns, bridges and complex rebuilding. In India it's an MDS in Prosthodontics.</p></div>
         </div>
@@ -109,7 +109,7 @@ export default function DrRuchiGoel() {
       <section className="sec"><div className="wrap rx">
         <div>
           <Eb>Cases planned by Dr Ruchi</Eb>
-          <h2 className="d h2" style={{ margin: "22px 0 28px" }}>Her work, <em>before</em> and after.</h2>
+          <h2 className="d h2" style={{ margin: "22px 0 28px" }}>My work, <em>before</em> and after.</h2>
           <p className="case-k" data-k>{CASES[0]?.cat}</p>
           <p className="case-c" data-c>{CASES[0]?.caption}</p>
           <p className="fine">Shared with patient consent. Individual results vary.</p>
@@ -178,7 +178,7 @@ export default function DrRuchiGoel() {
       </div></section>
 
       <section className="sec"><div className="wrap" style={{ maxWidth: 860 }}>
-        <PatientAnswers items={answersReviewedBy("ruchi")} heading="Patient answers reviewed by Dr Ruchi Goel" id="pa-ruchi" />
+        <PatientAnswers items={answersReviewedBy("ruchi")} heading="Patient answers by Dr Ruchi Goel" id="pa-ruchi" />
       </div></section>
 
       <JsonLd data={LD} />
