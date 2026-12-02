@@ -7,13 +7,19 @@ export type AnswerTopic =
   | "missing-teeth"
   | "saving-teeth"
   | "pain-emergencies"
+  | "tooth-wear"
   | "checkups-gums"
+  | "medical-conditions"
   | "smile-straightening"
   | "children";
 
 export type Answer = {
   slug: string;
   topic: AnswerTopic;
+  /** Icon from the sprite shown beside this answer in lists. Defaults to the topic icon. */
+  icon?: string;
+  /** Publish date (ISO). Defaults to ANSWERS_PUBLISHED. */
+  published?: string;
   /** H1, phrased as the patient's question. */
   title: string;
   /** <title>, 60 characters or fewer. */
@@ -38,13 +44,15 @@ export type Answer = {
 };
 
 export const ANSWER_TOPICS: { slug: AnswerTopic; name: string; icon: string; line: string }[] = [
-  { slug: "choosing", name: "Choosing a dentist and our clinics", icon: "user-heart", line: "Who the dentists are, where the clinics are, and which kind of dentist you need." },
+  { slug: "choosing", name: "Choosing a dentist and our clinics", icon: "user-heart", line: "Who the dentists are, where the clinics are, which kind of dentist you need, and planning, paying for and feeling calm about treatment." },
   { slug: "missing-teeth", name: "Missing teeth", icon: "tooth-implant", line: "Implants, bridges, dentures and fixed teeth for a full jaw." },
   { slug: "saving-teeth", name: "Saving a tooth", icon: "tooth-root", line: "Fillings, root canals and crowns, and when a tooth can be saved." },
   { slug: "pain-emergencies", name: "Pain and emergencies", icon: "tooth-alert", line: "Toothache, swelling, and broken or knocked-out teeth." },
-  { slug: "checkups-gums", name: "Check-ups, cleaning and gums", icon: "dental-mirror", line: "Routine check-ups, scaling, bleeding gums and wisdom teeth." },
+  { slug: "tooth-wear", name: "Sensitivity, grinding and tooth wear", icon: "cracked-tooth", line: "Sensitive teeth, night grinding, daytime clenching and thin or worn enamel." },
+  { slug: "checkups-gums", name: "Check-ups, cleaning and gums", icon: "dental-mirror", line: "Routine check-ups, X-rays, home care, bleeding gums, mouth ulcers and wisdom teeth." },
+  { slug: "medical-conditions", name: "Dental care with medical conditions", icon: "heart", line: "Pregnancy, diabetes, blood pressure, regular medicines and dental care for older parents." },
   { slug: "smile-straightening", name: "Smile and straightening", icon: "smile", line: "Smile makeovers, veneers, whitening, aligners and braces." },
-  { slug: "children", name: "Children's teeth", icon: "child", line: "First visits, milk teeth, prevention and children with special needs." },
+  { slug: "children", name: "Children's teeth", icon: "child", line: "First visits, milk teeth, prevention, habits, sport and children with special needs." },
 ];
 
 // Block helpers keep the content files short.
