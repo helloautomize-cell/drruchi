@@ -6,7 +6,7 @@ import { ratings } from "@/data/ratings";
 import { treatments, type Treatment } from "@/content/treatments";
 import { GUIDE_CATEGORIES, GUIDE_AUTHORS, guidesByDate, type Guide, type DoctorKey } from "@/content/guides";
 import type { Post } from "@/content/posts";
-import { ANSWERS, ANSWER_TOPICS, ANSWERS_PUBLISHED, ANSWERS_REVIEWED, type Answer } from "@/content/answers";
+import { ANSWERS, ANSWER_TOPICS, answerPublished, answerReviewed, type Answer } from "@/content/answers";
 import type { Case } from "@/content/results";
 
 /** Stable @id anchors so the whole graph links up across pages. */
@@ -531,9 +531,9 @@ export function answerGraph(a: Answer) {
         author: { "@id": ID.org },
         publisher: { "@id": ID.org },
         reviewedBy: { "@id": doc },
-        datePublished: ANSWERS_PUBLISHED,
-        dateModified: ANSWERS_REVIEWED,
-        lastReviewed: ANSWERS_REVIEWED,
+        datePublished: answerPublished(a),
+        dateModified: answerReviewed(a),
+        lastReviewed: answerReviewed(a),
         isPartOf: { "@id": ID.website },
         breadcrumb: { "@id": `${url}#breadcrumb` },
         inLanguage: "en-IN",

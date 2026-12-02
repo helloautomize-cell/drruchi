@@ -4,7 +4,7 @@ import { treatments } from "@/content/treatments";
 import { posts } from "@/content/posts";
 import { GUIDES, GUIDE_CATEGORIES, guidesByDate } from "@/content/guides";
 import { LAST_REVIEWED } from "@/lib/schema";
-import { ANSWERS, ANSWERS_REVIEWED } from "@/content/answers";
+import { ANSWERS, answerReviewed } from "@/content/answers";
 
 const STATIC = [
   "/our-dentists",
@@ -75,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...ANSWERS.map((a) => ({
       url: `${site.domain}/answers/${a.slug}`,
-      lastModified: new Date(ANSWERS_REVIEWED),
+      lastModified: new Date(answerReviewed(a)),
       changeFrequency: "yearly" as const,
       priority: 0.6,
     })),

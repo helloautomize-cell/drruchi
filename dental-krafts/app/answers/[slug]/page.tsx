@@ -6,7 +6,7 @@ import { Icon } from "@/components/icons";
 import { GuideBlocks, BookBand, Inline, fmtLong } from "@/components/guides";
 import { GuideToc, ShareButtons } from "@/components/guides-client";
 import { GUIDE_AUTHORS } from "@/content/guides";
-import { ANSWERS, ANSWER_TOPICS, ANSWERS_PUBLISHED, ANSWERS_REVIEWED, getAnswer } from "@/content/answers";
+import { ANSWERS, ANSWER_TOPICS, answerPublished, answerReviewed, answerIcon, getAnswer } from "@/content/answers";
 import { site } from "@/content/site";
 import { JsonLd, answerGraph } from "@/lib/schema";
 
@@ -32,6 +32,8 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
 
   const topic = ANSWER_TOPICS.find((t) => t.slug === a.topic)!;
   const rev = GUIDE_AUTHORS[a.reviewer];
+  const published = answerPublished(a);
+  const reviewed = answerReviewed(a);
   const url = `${site.domain}/answers/${a.slug}`;
   const related = a.related.map(getAnswer).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const sameTopic = ANSWERS.filter((x) => x.topic === a.topic && x.slug !== a.slug && !a.related.includes(x.slug)).slice(0, 3);
@@ -62,7 +64,7 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
               <div className="gd-faces"><Image src={rev.img} alt="" width={48} height={48} /></div>
               <p>Prepared by the Dental Krafts team<br />Medically reviewed and approved by <Link href={rev.url}>{rev.name}</Link>, {rev.role}</p>
             </div>
-            <p className="gd-meta"><span>Published <time dateTime={ANSWERS_PUBLISHED}>{fmtLong(ANSWERS_PUBLISHED)}</time></span><span>Reviewed <time dateTime={ANSWERS_REVIEWED}>{fmtLong(ANSWERS_REVIEWED)}</time></span><span>{mins} min read</span></p>
+            <p className="gd-meta"><span>Published <time dateTime={published}>{fmtLong(published)}</time></span><span>Reviewed <time dateTime={reviewed}>{fmtLong(reviewed)}</time></span><span>{mins} min read</span></p>
             <details className="gd-mtoc"><summary>On this page <Icon name="chevron-down" cls="ic ic-sm" /></summary><ol>{toc.map((l) => <li key={l.id}><a href={`#${l.id}`}>{l.label}</a></li>)}</ol></details>
           </div>
         </div>
@@ -98,7 +100,7 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
             <h2 id={`rq-${a.slug}`} className="gd-bh2 gd-small-h">Related questions</h2>
             <ul className="gd-rel ans-rel">
               {[...related, ...sameTopic].map((r) => (
-                <li key={r.slug}><Icon name={ANSWER_TOPICS.find((t) => t.slug === r.topic)!.icon} cls="ic ic-sm" /><Link href={`/answers/${r.slug}`}>{r.title}</Link></li>
+                <li key={r.slug}><Icon name={answerIcon(r)} cls="ic ic-sm" /><Link href={`/answers/${r.slug}`}>{r.title}</Link></li>
               ))}
             </ul>
           </section>
