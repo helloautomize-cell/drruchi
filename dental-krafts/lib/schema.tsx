@@ -295,7 +295,7 @@ export function treatmentsCollection() {
 
 /* --------------------------------- media --------------------------------- */
 
-export type ReelLike = { file: string; title: string; poster?: string; who?: string; desc?: string };
+export type ReelLike = { file: string; title: string; poster?: string; who?: string; desc?: string; transcript?: string[] };
 
 const DUR: Record<string, string> = {
   "reel-01.mp4": "PT60S", "reel-02.mp4": "PT41S", "reel-03.mp4": "PT43S", "reel-04.mp4": "PT62S",
@@ -316,6 +316,7 @@ export function videoObject(r: ReelLike) {
     uploadDate: UPLOAD[r.file] ?? LAST_REVIEWED,
     duration: DUR[r.file] ?? "PT60S",
     contentUrl: abs(`/videos/${r.file}`),
+    ...(r.transcript?.length ? { transcript: r.transcript.join(" ") } : {}),
     inLanguage: "en-IN",
     publisher: { "@id": ID.org },
   };

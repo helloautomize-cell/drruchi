@@ -5,6 +5,7 @@ import type { CSSProperties } from "react";
 import { Icon } from "@/components/icons";
 import { OpenStatus } from "@/components/open-status";
 import { Reel5 } from "@/components/media";
+import { patientVideos } from "@/content/patient-videos";
 import { HeroSwap } from "@/components/hero-swap";
 import { VisitWaterfall } from "@/components/visit-waterfall";
 import { BaShowcase } from "@/components/ba-slider";
@@ -43,10 +44,9 @@ const REELS = [
 ];
 
 const VID_STORIES = [
+  ...patientVideos,
   { file: "reel-07.mp4", title: "Rekha Seth", poster: "/videos/reel-07.webp", who: "Her treatment · 0:28" },
   { file: "reel-08.mp4", title: "\u201CWe've been consulting him for years\u201D", poster: "/videos/reel-08.webp", who: "A family patient of Dr Parmod · 0:36" },
-  { file: "reel-09.mp4", title: "A patient talks about his treatment", poster: "/videos/reel-09.webp", who: "Patient of Dr Ruchi Goel · 2:21", desc: "A patient of Dental Krafts, Gurgaon, talks on camera about his treatment with Dr Ruchi Goel." },
-  { file: "reel-10.mp4", title: "A patient on her experience at the clinic", poster: "/videos/reel-10.webp", who: "Patient of Dr Ruchi Goel · 2:03", desc: "A patient of Dental Krafts, Gurgaon, describes her treatment with Dr Ruchi Goel and her experience at the clinic." },
 ];
 
 const STORIES = [

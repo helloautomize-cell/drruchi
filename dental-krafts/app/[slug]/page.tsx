@@ -12,9 +12,11 @@ import { treatmentImages } from "@/content/treatment-images";
 import { doctorById } from "@/content/doctors";
 import { clinics } from "@/content/clinics";
 import { caseByFile } from "@/content/results";
+import { videosForSlug } from "@/content/patient-videos";
+import { ReelCard } from "@/components/media";
 import { reviewById } from "@/content/reviews";
 import { site } from "@/content/site";
-import { JsonLd, medicalProcedure, medicalWebPage, faqPage, breadcrumb, imageObject } from "@/lib/schema";
+import { JsonLd, medicalProcedure, medicalWebPage, faqPage, breadcrumb, imageObject, videoObject } from "@/lib/schema";
 import { waUrl } from "@/lib/whatsapp";
 import { emLast } from "@/lib/inner";
 import { PatientAnswers } from "@/components/patient-answers";
@@ -55,6 +57,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
     <figure className="gsim"><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src={imgs[i].src} width={1200} height={800} alt={imgs[i].alt} /><figcaption>{imgs[i].alt}</figcaption></figure>
   ) : null;
   const results = t.resultFiles.map(caseByFile).filter((c): c is NonNullable<typeof c> => Boolean(c && c.consent !== false));
+  const vids = videosForSlug(t.slug);
   const revs = t.reviewIds.map(reviewById).filter(Boolean);
   const rel = (v?.related ?? t.related).map(treatmentBySlug).filter(Boolean).slice(0, 4);
 
@@ -77,6 +80,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
     faqPage(faqs),
     breadcrumb([["Home", "/"], ["Treatments", "/treatments"], [t.name, `/${t.slug}`]]),
     ...results.map(imageObject),
+    ...vids.map(videoObject),
   ];
 
   return (
@@ -166,6 +170,23 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
               <p className="fine" style={{ marginTop: 14 }}>Shared with patient consent. Individual results vary. <Link className="tl" href="/gallery">All results</Link></p>
             </section>
           )}
+          {vids.map((pv) => (
+            <section className="gs" key={pv.file}>
+              <Eb>Patient story</Eb>
+              <h2 className="d h2">{pv.title}</h2>
+              <p>{pv.summary}</p>
+              <div style={{ display: "grid", gridTemplateColumns: "minmax(0,240px) minmax(0,1fr)", gap: 28, alignItems: "start", marginTop: 18 }} className="pv-grid">
+                <ReelCard reel={{ file: pv.file, title: pv.title, poster: pv.poster, who: pv.who }} />
+                {pv.transcript && (
+                  <div>
+                    <p className="fine" style={{ marginTop: 0 }}><b>What the patient says</b> (English translation, lightly edited)</p>
+                    {pv.transcript.map((line, i) => <p key={i} style={{ fontSize: 16 }}>{line}</p>)}
+                  </div>
+                )}
+              </div>
+              <p className="fine" style={{ marginTop: 14 }}>Shared with patient consent. Name withheld. Individual results vary.</p>
+            </section>
+          ))}
           {revs.length > 0 && (
             <section className="gs">
               <blockquote className="bq">“{revs[0].quote}”<cite><b>{revs[0].name}</b> · {revs[0].treatment} · verified on Practo</cite></blockquote>
