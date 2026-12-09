@@ -13,7 +13,7 @@ import { caseByFile } from "@/content/results";
 import { site } from "@/content/site";
 import { PatientAnswers } from "@/components/patient-answers";
 import { answersReviewedBy } from "@/content/answers";
-import { JsonLd, faqPage, breadcrumb } from "@/lib/schema";
+import { JsonLd, faqPage, breadcrumb, videoObject, imageObject } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "Dr Ruchi Goel, Prosthodontist in Gurgaon | Dental Krafts" },
@@ -26,14 +26,18 @@ const d = doctorById("ruchi");
 const REELS = [
   { file: "reel-03.mp4", title: "Are you ignoring this early sign?", poster: "/images/reels/reel-03-dr-ruchi-explains-sq.webp" },
   { file: "reel-04.mp4", title: "Dental myths, busted", poster: "/images/reels/reel-04-dr-ruchi-explains-sq.webp" },
+  { file: "reel-09.mp4", title: "A patient talks about his treatment", poster: "/images/reels/reel-09-patient-sq.webp", desc: "A patient of Dental Krafts, Gurgaon, talks on camera about his treatment with Dr Ruchi Goel." },
+  { file: "reel-10.mp4", title: "A patient on her experience at the clinic", poster: "/images/reels/reel-10-patient-sq.webp", desc: "A patient of Dental Krafts, Gurgaon, describes her treatment with Dr Ruchi Goel and her experience at the clinic." },
 ];
 
-const CASES = ["ba-13-smile-makeover", "ba-24-full-mouth-rehabilitation", "ba-03-back-teeth-implant"]
+const CASES = ["ba-36-front-teeth-crowns", "ba-37-missing-teeth-implants", "ba-38-cleaning-and-realignment", "ba-34-heavy-tartar-cleaning", "ba-13-smile-makeover", "ba-24-full-mouth-rehabilitation", "ba-03-back-teeth-implant"]
   .map(caseByFile).filter((c): c is NonNullable<typeof c> => Boolean(c && c.consent !== false));
 
 const LD = [
   faqPage(d.faqs),
   breadcrumb([["Home", "/"], ["Our dentists", "/our-dentists"], ["Dr Ruchi Goel", "/dr-ruchi-goel"]]),
+  ...REELS.filter((r) => r.file === "reel-09.mp4" || r.file === "reel-10.mp4").map(videoObject),
+  ...CASES.map(imageObject),
 ];
 
 export default function DrRuchiGoel() {

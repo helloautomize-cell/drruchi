@@ -57,7 +57,6 @@ export default function PatientStories() {
           <ReelCard reel={{ file: "reel-08-patient-testimonial-male.mp4", title: "A patient shares his experience", who: "Video story · 1 min" }} />
           <ReelCard reel={{ file: "reel-09.mp4", title: "A patient talks about his treatment", poster: "/videos/reel-09.webp", who: "Video story · 2 min" }} />
           <ReelCard reel={{ file: "reel-10.mp4", title: "A patient on her experience at the clinic", poster: "/videos/reel-10.webp", who: "Video story · 2 min" }} />
-          <ReelCard reel={{ file: "reel-11.mp4", title: "A patient after her treatment", poster: "/videos/reel-11.webp", who: "Video story · 1 min" }} />
           {YT.map((y) => (
             <a className="reel" key={y.id} href={`https://www.youtube.com/watch?v=${y.id}`} target="_blank" rel="noopener">
               <Image sizes="(max-width: 768px) 100vw, 760px" src={`https://i.ytimg.com/vi/${y.id}/hqdefault.jpg`} width={480} height={360} alt="" loading="lazy" />

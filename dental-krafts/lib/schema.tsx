@@ -300,10 +300,10 @@ export type ReelLike = { file: string; title: string; poster?: string; who?: str
 const DUR: Record<string, string> = {
   "reel-01.mp4": "PT60S", "reel-02.mp4": "PT41S", "reel-03.mp4": "PT43S", "reel-04.mp4": "PT62S",
   "reel-05.mp4": "PT54S", "reel-06.mp4": "PT60S", "reel-07.mp4": "PT28S", "reel-08.mp4": "PT36S",
-  "reel-09.mp4": "PT2M21S", "reel-10.mp4": "PT2M3S", "reel-11.mp4": "PT53S",
+  "reel-09.mp4": "PT2M21S", "reel-10.mp4": "PT2M3S",
 };
 
-const UPLOAD: Record<string, string> = { "reel-09.mp4": "2026-12-09", "reel-10.mp4": "2026-12-09", "reel-11.mp4": "2026-12-09" };
+const UPLOAD: Record<string, string> = { "reel-09.mp4": "2026-12-09", "reel-10.mp4": "2026-12-09" };
 
 export function videoObject(r: ReelLike) {
   const poster = r.poster ?? `/images/reels/${r.file.replace(/\.mp4$/, "")}.webp`;

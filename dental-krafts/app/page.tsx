@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const HOME_CASES = [
   "ba-13-smile-makeover", "ba-12-smile-makeover", "ba-16-crowns", "ba-24-full-mouth-rehabilitation",
   "ba-01-direct-veneers", "ba-07-gap-filling", "ba-03-back-teeth-implant", "ba-14-dentures",
-  "ba-18-deep-cleaning-stain-removal", "ba-36-front-teeth-crowns", "ba-38-smile-makeover", "ba-34-heavy-tartar-cleaning",
+  "ba-18-deep-cleaning-stain-removal", "ba-36-front-teeth-crowns", "ba-38-cleaning-and-realignment", "ba-34-heavy-tartar-cleaning",
 ].map(caseByFile).filter((c): c is NonNullable<typeof c> => Boolean(c && c.consent !== false));
 
 const RUCHI = { img: "/images/ai/dr-ruchi-portrait.webp" };
@@ -45,9 +45,8 @@ const REELS = [
 const VID_STORIES = [
   { file: "reel-07.mp4", title: "Rekha Seth", poster: "/videos/reel-07.webp", who: "Her treatment · 0:28" },
   { file: "reel-08.mp4", title: "\u201CWe've been consulting him for years\u201D", poster: "/videos/reel-08.webp", who: "A family patient of Dr Parmod · 0:36" },
-  { file: "reel-09.mp4", title: "A patient talks about his treatment", poster: "/videos/reel-09.webp", who: "Patient story · 2:21", desc: "A patient of Dental Krafts, Gurgaon, talks on camera about his treatment at the clinic." },
-  { file: "reel-10.mp4", title: "A patient on her experience at the clinic", poster: "/videos/reel-10.webp", who: "Patient story · 2:03", desc: "A patient of Dental Krafts, Gurgaon, describes her treatment and her experience at the clinic." },
-  { file: "reel-11.mp4", title: "A patient after her treatment", poster: "/videos/reel-11.webp", who: "Patient story · 0:52", desc: "A short video of a Dental Krafts patient after her treatment in Gurgaon." },
+  { file: "reel-09.mp4", title: "A patient talks about his treatment", poster: "/videos/reel-09.webp", who: "Patient of Dr Ruchi Goel · 2:21", desc: "A patient of Dental Krafts, Gurgaon, talks on camera about his treatment with Dr Ruchi Goel." },
+  { file: "reel-10.mp4", title: "A patient on her experience at the clinic", poster: "/videos/reel-10.webp", who: "Patient of Dr Ruchi Goel · 2:03", desc: "A patient of Dental Krafts, Gurgaon, describes her treatment with Dr Ruchi Goel and her experience at the clinic." },
 ];
 
 const STORIES = [
