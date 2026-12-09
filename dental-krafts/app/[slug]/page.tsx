@@ -180,7 +180,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
                 {pv.transcript && (
                   <div>
                     <p className="fine" style={{ marginTop: 0 }}><b>What the patient says</b> (English translation, lightly edited)</p>
-                    {pv.transcript.map((line, i) => <p key={i} style={{ fontSize: 16 }}>{line}</p>)}
+                    {pv.transcript.map((line, i) => <p key={i} style={{ fontSize: 16, margin: "0 0 12px" }}>{line}</p>)}
                   </div>
                 )}
               </div>
