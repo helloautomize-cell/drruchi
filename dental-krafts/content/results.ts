@@ -50,6 +50,11 @@ export const cases: Case[] = [
   { file: "ba-31-dental", cat: "Repairs", caption: "Worn edges rebuilt with tooth-coloured materials." },
   { file: "ba-32-dental", cat: "Repairs", caption: "Chipped teeth restored in one visit." },
   { file: "ba-33-dental", cat: "Repairs", caption: "Uneven front teeth evened out." },
+  { file: "ba-34-heavy-tartar-cleaning", cat: "Whitening and cleaning", caption: "Heavy tartar and dark stains on the lower front teeth removed with scaling and cleaning." },
+  { file: "ba-35-stain-removal-cleaning", cat: "Whitening and cleaning", caption: "Stains on the lower front teeth removed with a professional clean." },
+  { file: "ba-36-front-teeth-crowns", cat: "Crowns and bridges", caption: "Broken, discoloured upper front teeth rebuilt with tooth-coloured crowns." },
+  { file: "ba-37-missing-teeth-replaced", cat: "Dentures", caption: "Missing upper and lower teeth replaced for a full, even smile." },
+  { file: "ba-38-smile-makeover", cat: "Veneers and gaps", caption: "Stained teeth brightened and the gap between the upper front teeth closed." },
 ];
 
 export const visibleCases = cases.filter((c) => c.consent !== false);

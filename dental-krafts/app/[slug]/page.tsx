@@ -14,7 +14,7 @@ import { clinics } from "@/content/clinics";
 import { caseByFile } from "@/content/results";
 import { reviewById } from "@/content/reviews";
 import { site } from "@/content/site";
-import { JsonLd, medicalProcedure, medicalWebPage, faqPage, breadcrumb } from "@/lib/schema";
+import { JsonLd, medicalProcedure, medicalWebPage, faqPage, breadcrumb, imageObject } from "@/lib/schema";
 import { waUrl } from "@/lib/whatsapp";
 import { emLast } from "@/lib/inner";
 import { PatientAnswers } from "@/components/patient-answers";
@@ -76,6 +76,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
     medicalWebPage(tm),
     faqPage(faqs),
     breadcrumb([["Home", "/"], ["Treatments", "/treatments"], [t.name, `/${t.slug}`]]),
+    ...results.map(imageObject),
   ];
 
   return (
