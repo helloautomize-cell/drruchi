@@ -35,13 +35,20 @@ export const patientVideos: PatientVideo[] = [
   },
   {
     file: "reel-10.mp4",
-    title: "A patient on her experience at the clinic",
+    title: "Nervous about an implant, comfortable now",
     poster: "/videos/reel-10.webp",
     posterSq: "/images/reels/reel-10-patient-sq.webp",
     who: "Patient of Dr Ruchi Goel · 2:03",
-    desc: "A patient of Dental Krafts, Gurgaon, describes her treatment with Dr Ruchi Goel and her experience at the clinic.",
-    summary: "",
-    slugs: [],
+    desc: "A patient who lost a tooth talks about having a dental implant with Dr Ruchi Goel at Dental Krafts, Gurgaon, and the follow-up care after treatment.",
+    summary: "She lost a tooth and came in for an implant, unsure it was possible because her front teeth were also in poor shape. She had the implant, the bad breath that made her uneasy around people is gone, and the clinic kept in touch after treatment.",
+    transcript: [
+      "I lost one tooth and came for an implant. I knew my front teeth, upper and lower, were in very bad shape, and I didn't know whether I could have an implant or not.",
+      "I asked the doctor whether the tooth would have to be taken out instead. She said she would try to do the implant.",
+      "Because my front teeth were so bad, I had bad breath. I didn't know how to talk to people and kept using mouth freshener. Now there is no smell and I don't feel uncomfortable. I feel very comfortable now.",
+      "I was scared before the treatment, but it was not painful at all.",
+      "I never had to come back and complain that something was wrong after I left. The clinic would message me to ask how I was. If there is any problem, they are ready to take my call. Thank you so much.",
+    ],
+    slugs: ["dental-implants"],
   },
 ];
 
