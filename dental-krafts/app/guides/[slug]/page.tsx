@@ -3,7 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/icons";
-import { GuideBlocks, GuideCard, TreatmentCard, BookBand, Inline, fmtLong, gdDims } from "@/components/guides";
+import { GuideBlocks, GuideCard, TreatmentCard, BookBand, Inline, fmtLong, gdDims, GuideIcon } from "@/components/guides";
 import { GuideToc, ShareButtons } from "@/components/guides-client";
 import { GUIDES, GUIDE_CATEGORIES, GUIDE_AUTHORS, getGuide } from "@/content/guides";
 import { site } from "@/content/site";
@@ -45,7 +45,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     { id: "faq", label: "Common questions" },
     { id: "sources", label: "Sources" },
   ];
-  const others = GUIDES.filter((x) => x.slug !== g.slug);
+  // Same-category guides first, newest first; lists are capped so pages stay short as the library grows.
+  const others = [...GUIDES].filter((x) => x.slug !== g.slug)
+    .sort((a, b) => Number(b.category === g.category) - Number(a.category === g.category) || b.published.localeCompare(a.published));
+  const readNext = others.slice(0, 6);
+  const keep = others.slice(0, 3);
   const [w, h] = gdDims(g.image);
   const [tw, th] = gdDims(g.treatment.img);
 
@@ -70,7 +74,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <p className="gd-meta"><span>Updated <time dateTime={g.modified}>{fmtLong(g.modified)}</time></span><span>{g.readMins} min read</span></p>
             <details className="gd-mtoc"><summary>In this guide <Icon name="chevron-down" cls="ic ic-sm" /></summary><ol>{toc.map((l) => <li key={l.id}><a href={`#${l.id}`}>{l.label}</a></li>)}</ol></details>
           </div>
-          <figure className="gd-ahero-ph"><Image src={g.image} alt={g.imageAlt} width={w} height={h} sizes="(max-width: 980px) 100vw, 46vw" priority style={{ objectPosition: g.imagePos }} /></figure>
+          <figure className="gd-ahero-ph">{g.icon ? <GuideIcon name={g.icon} size="lg" /> : <Image src={g.image} alt={g.imageAlt} width={w} height={h} sizes="(max-width: 980px) 100vw, 46vw" priority style={{ objectPosition: g.imagePos }} />}</figure>
         </div>
       </div></section>
 
@@ -86,7 +90,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <PatientAnswers items={answersFor(`/guides/${g.slug}`)} />
           <h2 className="gd-bh2 gd-small-h">Read next</h2>
           <ul className="gd-rel">
-            {others.map((o) => <li key={o.slug}><Link href={`/guides/${o.slug}`}>{o.title}</Link></li>)}
+            {readNext.map((o) => <li key={o.slug}><Link href={`/guides/${o.slug}`}>{o.title}</Link></li>)}
             <li><Link href={g.treatment.href}>{g.treatment.name} at Dental Krafts</Link></li>
           </ul>
           <aside className="gd-take" id="takeaways" aria-labelledby={`tk-${g.slug}`}>
@@ -110,7 +114,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </div>
         <aside className="gd-rail" aria-label="Related">
           <div className="gd-rail-card gd-rail-t">
-            <Image src={g.treatment.img} alt="" width={tw} height={th} sizes="(max-width: 980px) 100vw, 300px" loading="lazy" />
+            {g.treatment.icon ? <GuideIcon name={g.treatment.icon} /> : <Image src={g.treatment.img} alt="" width={tw} height={th} sizes="(max-width: 980px) 100vw, 300px" loading="lazy" />}
             <div><p className="gd-kick">Related treatment</p><p className="gd-rail-h">{g.treatment.name}</p><p className="gd-rail-x">{g.treatment.line}</p>
               <Link className="btn btn-p btn-sm" href="/contact-us">Book a consultation</Link>
               <Link className="tl" href={g.treatment.href}>About {g.treatment.name} <Icon name="arrow-right" cls="ic ic-sm" /></Link></div>
@@ -128,7 +132,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <section className="gd-keep" aria-labelledby={`kr-${g.slug}`}><div className="wrap">
         <div className="gd-keep-h"><h2 className="d gd-h2" id={`kr-${g.slug}`}>Keep <em>reading</em></h2><Link className="tl" href="/guides">All patient guides <Icon name="arrow-right" cls="ic ic-sm" /></Link></div>
         <div className="gd-keep-g">
-          {others.map((o) => <GuideCard key={o.slug} g={o} sizes="(min-width:981px) 30vw, 100vw" />)}
+          {keep.map((o) => <GuideCard key={o.slug} g={o} sizes="(min-width:981px) 30vw, 100vw" />)}
           <TreatmentCard g={g} />
         </div>
       </div></section>

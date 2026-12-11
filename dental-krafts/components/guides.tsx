@@ -27,6 +27,16 @@ const MONTHS_S = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep",
 export const fmtLong = (iso: string) => { const [y, m, d] = iso.split("-").map(Number); return `${d} ${MONTHS_L[m - 1]} ${y}`; };
 export const fmtShort = (iso: string) => { const [y, m, d] = iso.split("-").map(Number); return `${d} ${MONTHS_S[m - 1]} ${y}`; };
 
+/** Icon panel shown in place of a photo for guides that use an icon. Reuses the answers badge style. */
+export function GuideIcon({ name, size = "md" }: { name: string; size?: "md" | "lg" }) {
+  const scale = size === "lg" ? 3 : 2.2;
+  return (
+    <span className="gd-icon-ph" aria-hidden="true" style={{ display: "flex", alignItems: "center", justifyContent: "center", width: "100%", height: "100%", minHeight: size === "lg" ? 320 : 180, aspectRatio: "4 / 3", background: "linear-gradient(135deg, #fbf4ec 0%, #f3ece3 100%)" }}>
+      <span className="ans-badge" style={{ transform: `scale(${scale})` }}><Icon name={name} cls="ic" /></span>
+    </span>
+  );
+}
+
 export const catName = (slug: string) => GUIDE_CATEGORIES.find((c) => c.slug === slug)?.name ?? slug;
 
 /** Tiny inline markup renderer: **bold** and [label](/path). No markdown library. */
@@ -55,7 +65,7 @@ export function GuideCard({ g, feat = false, hidden = false, h: H = "h3", sizes 
   return (
     <article className={`gd-card${feat ? " gd-feat" : ""}`} data-cat={g.category} data-q={q} hidden={hidden || undefined}>
       <Link className="gd-card-ph" href={`/guides/${g.slug}`} tabIndex={-1} aria-hidden="true">
-        <Image src={g.image} width={w} height={ht} alt={g.imageAlt} sizes={sizes} style={{ objectPosition: g.imagePos }} loading={feat ? "eager" : "lazy"} />
+        {g.icon ? <GuideIcon name={g.icon} size={feat ? "lg" : "md"} /> : <Image src={g.image} width={w} height={ht} alt={g.imageAlt} sizes={sizes} style={{ objectPosition: g.imagePos }} loading={feat ? "eager" : "lazy"} />}
       </Link>
       <div className="gd-card-bd">
         <p className="gd-kick">{feat && <span className="gd-new">New</span>}{catName(g.category)}</p>
@@ -76,7 +86,7 @@ export function TreatmentCard({ g }: { g: Guide }) {
   return (
     <article className="gd-card gd-tcard">
       <Link className="gd-card-ph" href={g.treatment.href} tabIndex={-1} aria-hidden="true">
-        <Image src={g.treatment.img} width={w} height={ht} alt="" sizes="(min-width:981px) 30vw, 100vw" loading="lazy" />
+        {g.treatment.icon ? <GuideIcon name={g.treatment.icon} /> : <Image src={g.treatment.img} width={w} height={ht} alt="" sizes="(min-width:981px) 30vw, 100vw" loading="lazy" />}
       </Link>
       <div className="gd-card-bd">
         <p className="gd-kick">Related treatment</p>

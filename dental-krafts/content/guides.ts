@@ -14,8 +14,10 @@ export type Guide = {
   slug: string; category: string; title: string; seoTitle: string; dek: string; excerpt: string;
   author: DoctorKey; reviewer: DoctorKey; published: string; modified: string; readMins: number; wordCount: number;
   image: string; imageAlt: string; imagePos: string;
+  /** Optional sprite icon shown in place of the photo. */
+  icon?: string;
   about: { type: string; name: string; sameAs: string[] };
-  treatment: { name: string; href: string; img: string; line: string };
+  treatment: { name: string; href: string; img: string; icon?: string; line: string };
   quick: string; body: GuideBlock[]; takeaways: string[];
   faq: { q: string; a: string }[]; sources: { title: string; url: string; site: string }[];
 };
