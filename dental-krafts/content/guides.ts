@@ -22,6 +22,9 @@ export type Guide = {
   faq: { q: string; a: string }[]; sources: { title: string; url: string; site: string }[];
 };
 
+import { DECEMBER_GUIDES_1 } from "./guides-december-1";
+import { DECEMBER_GUIDES_2 } from "./guides-december-2";
+
 export const SITE = "https://www.dentalkrafts.com";
 
 export const GUIDE_CATEGORIES = [
@@ -510,7 +513,9 @@ export const GUIDES: Guide[] = [
       }
     ],
     "wordCount": 1103
-  }
+  },
+  ...DECEMBER_GUIDES_1,
+  ...DECEMBER_GUIDES_2,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
