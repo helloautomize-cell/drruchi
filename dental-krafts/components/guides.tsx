@@ -28,10 +28,13 @@ export const fmtLong = (iso: string) => { const [y, m, d] = iso.split("-").map(N
 export const fmtShort = (iso: string) => { const [y, m, d] = iso.split("-").map(Number); return `${d} ${MONTHS_S[m - 1]} ${y}`; };
 
 /** Icon panel shown in place of a photo for guides that use an icon. Reuses the answers badge style. */
-export function GuideIcon({ name, size = "md" }: { name: string; size?: "md" | "lg" }) {
-  const scale = size === "lg" ? 3 : 2.2;
+export function GuideIcon({ name, size = "md" }: { name: string; size?: "sm" | "md" | "lg" }) {
+  const scale = size === "lg" ? 3 : size === "sm" ? 1.6 : 2.2;
+  const box = size === "sm"
+    ? { height: 120, maxHeight: 120, borderRadius: 18 }
+    : { height: "100%", minHeight: size === "lg" ? 320 : 180, aspectRatio: "4 / 3" };
   return (
-    <span className="gd-icon-ph" aria-hidden="true" style={{ display: "flex", alignItems: "center", justifyContent: "center", width: "100%", height: "100%", minHeight: size === "lg" ? 320 : 180, aspectRatio: "4 / 3", background: "linear-gradient(135deg, #fbf4ec 0%, #f3ece3 100%)" }}>
+    <span className="gd-icon-ph" aria-hidden="true" style={{ display: "flex", alignItems: "center", justifyContent: "center", width: "100%", flex: "none", ...box, background: "linear-gradient(135deg, #fbf4ec 0%, #f3ece3 100%)" }}>
       <span className="ans-badge" style={{ transform: `scale(${scale})` }}><Icon name={name} cls="ic" /></span>
     </span>
   );

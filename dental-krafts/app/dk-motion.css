@@ -104,3 +104,10 @@ header.hd::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;ba
   header.hd.hide{transform:none}
   header.hd::before{transition:none}
 }
+
+/* 11. Blog contents list: keep it in normal flow so long lists never run over the article below */
+.toc:has(+ .prose){position:static!important;height:auto!important;max-height:none!important;overflow:visible!important;margin-bottom:40px}
+.toc:has(+ .prose) a{display:block;height:auto!important}
+
+/* 12. Guide rail: icon panel stays compact instead of stretching to the card height */
+.gd-rail-t .gd-icon-ph{height:120px!important;min-height:0!important;aspect-ratio:auto!important}
