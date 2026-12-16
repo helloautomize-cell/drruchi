@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./icons";
 import { OpenStatus } from "./open-status";
@@ -64,6 +65,23 @@ export function DesktopDock() {
           <p className="dkd-note">Closed on Wednesdays.</p>
         </div>
       )}
+      <div className="dkd-item">
+        <span className="dkd-tip" id="dkd-tip-book" role="tooltip">
+          Book a visit
+        </span>
+        <Link
+          href="/#book"
+          className="dkd-b book"
+          aria-label="Book a visit"
+          aria-describedby="dkd-tip-book"
+          onClick={() => track("book_click")}
+        >
+          <svg className="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <rect x="3.5" y="5" width="17" height="16" rx="3" />
+            <path d="M8 3v4M16 3v4M3.5 10h17M8 15h2.5M13.5 15H16" />
+          </svg>
+        </Link>
+      </div>
       <div className="dkd-item">
         <span className="dkd-tip" id="dkd-tip-wa" role="tooltip">
           Chat on WhatsApp

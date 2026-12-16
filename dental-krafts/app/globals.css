@@ -1565,6 +1565,8 @@ a.mt-pc:hover{transform:translateY(-4px)}
 .dkd-b .ic{width:26px;height:26px}
 .dkd-b.wa{color:var(--wa)}
 .dkd-b.wa:hover{background:var(--wa);color:var(--white)}
+.dkd-b.book{color:var(--orange)}
+.dkd-b.book:hover{background:var(--orange);color:var(--white)}
 .dkd-b.call{color:var(--ink)}
 .dkd-b.call:hover{background:var(--ink);color:var(--white)}
 .dkd a:focus-visible,.dkd button:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
