@@ -24,6 +24,10 @@ export type Guide = {
 
 import { DECEMBER_GUIDES_1 } from "./guides-december-1";
 import { DECEMBER_GUIDES_2 } from "./guides-december-2";
+import { DECEMBER_GUIDES_3 } from "./guides-december-3";
+import { DECEMBER_GUIDES_4 } from "./guides-december-4";
+import { DECEMBER_GUIDES_5 } from "./guides-december-5";
+import { DECEMBER_GUIDES_6 } from "./guides-december-6";
 
 export const SITE = "https://www.dentalkrafts.com";
 
@@ -516,6 +520,10 @@ export const GUIDES: Guide[] = [
   },
   ...DECEMBER_GUIDES_1,
   ...DECEMBER_GUIDES_2,
+  ...DECEMBER_GUIDES_3,
+  ...DECEMBER_GUIDES_4,
+  ...DECEMBER_GUIDES_5,
+  ...DECEMBER_GUIDES_6,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
