@@ -3,6 +3,7 @@ import { Fraunces, Figtree } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import "./dk-motion.css";
+import "./testimonials.css";
 import { Sprites } from "@/components/sprites";
 import { Motion } from "@/components/motion";
 import { SiteHeader } from "@/components/site-header";

@@ -7,6 +7,8 @@ import { clinics } from "@/content/clinics";
 import { site } from "@/content/site";
 import { JsonLd, ID, LAST_REVIEWED, faqPage, breadcrumb } from "@/lib/schema";
 import { waUrl } from "@/lib/whatsapp";
+import { TmFeature } from "@/components/testimonials";
+import { testimonialsFor } from "@/content/testimonials";
 
 const META_TITLE = "Dental Tourism in India | Dental Care | Dental Krafts";
 const META_DESC = "Visiting Delhi NCR? Get your X-rays reviewed before you travel, a written plan and specialist care from AIIMS and PGIMER-trained dentists at two clinics in Gurgaon.";
@@ -194,6 +196,11 @@ export default function MedicalTourism() {
             </article>
           ))}
         </div>
+      </div></section>
+
+      {/* 5b · Patient film */}
+      <section className="sec tint-peach"><div className="wrap tm-wide-feat">
+        <TmFeature items={testimonialsFor("medical-tourism")} title="Flew in for care." em="Here's what he said." />
       </div></section>
 
       {/* 6 · Trust */}

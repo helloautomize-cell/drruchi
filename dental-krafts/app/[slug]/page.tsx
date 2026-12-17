@@ -20,6 +20,8 @@ import { emLast } from "@/lib/inner";
 import { PatientAnswers } from "@/components/patient-answers";
 import { answersFor } from "@/content/answers";
 import { postsForTreatment } from "@/content/posts";
+import { TmFeature } from "@/components/testimonials";
+import { testimonialsFor } from "@/content/testimonials";
 
 export const ensureStatic = "navigation";
 
@@ -65,6 +67,7 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
     ...(t.steps.length ? [["t-steps", "Step by step"] as [string, string]] : []),
     ["t-plan", "Before anything starts"],
     ...(results.length ? [["t-res", "Results"] as [string, string]] : []),
+    ...(testimonialsFor(t.slug).length ? [["t-film", "Patient film"] as [string, string]] : []),
     ["t-care", "Aftercare"],
     ["t-faq", "Questions"],
   ];
@@ -168,6 +171,11 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
           {revs.length > 0 && (
             <section className="gs">
               <blockquote className="bq">“{revs[0].quote}”<cite><b>{revs[0].name}</b> · {revs[0].treatment} · verified on Practo</cite></blockquote>
+            </section>
+          )}
+          {testimonialsFor(t.slug).length > 0 && (
+            <section className="gs" id="t-film">
+              <TmFeature items={testimonialsFor(t.slug)} />
             </section>
           )}
           <section className="gs" id="t-care">
