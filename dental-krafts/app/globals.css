@@ -1696,3 +1696,30 @@ button.dk5-reel,button.dk5-svid{border:0;padding:0;font:inherit;color:inherit;te
 .ans-pa{margin:clamp(28px,4vw,48px) 0 0}
 .ans-pa h2{margin-bottom:14px}
 @media (max-width:640px){.ans-who,.ans-urgent,.ans-author{padding:16px}.ans-cards{grid-template-columns:minmax(0,1fr)}}
+
+/* ── Premium CTA kit (Dec 2026): orange fill sweep + arrow chip launch, WhatsApp live pulse, lifted dock ── */
+@keyframes cta-launch { 0% { transform: translateX(0); opacity: 1; } 42% { transform: translateX(170%); opacity: 1; } 43% { transform: translateX(-170%); opacity: 0; } 44% { opacity: 1; } 100% { transform: translateX(0); opacity: 1; } }
+@keyframes wa-pulse { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 9px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+body .btn { position: relative; overflow: hidden; isolation: isolate; }
+body .btn-p::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--orange-ink); transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+body .btn-p:hover::before { transform: scaleX(1); }
+body .btn-p:hover { box-shadow: 0 18px 36px -16px rgba(179,77,12,.65); }
+body .btn-s::before, body .btn-w::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+body .btn-s:hover, body .btn-w:hover { color: var(--white); }
+body .btn-s:hover::before, body .btn-w:hover::before { transform: scaleX(1); }
+body .btn-s:hover .bic, body .btn-w:hover .bic { background: var(--orange-ink); }
+/* arrow chip: existing .bic chips, plus bare arrow icons turned into chips */
+body .btn > svg.ic:has(use[href="#i-arrow-right"]) { width: 30px; height: 30px; padding: 8px; box-sizing: border-box; border-radius: 50%; background: rgba(255,255,255,.16); margin-right: -14px; flex: none; }
+body .btn-s > svg.ic:has(use[href="#i-arrow-right"]), body .btn-w > svg.ic:has(use[href="#i-arrow-right"]) { background: var(--ink); color: var(--white); }
+body .btn .bic, body .btn > svg.ic:has(use[href="#i-arrow-right"]) { overflow: hidden; transform: rotate(-45deg); transition: transform .35s cubic-bezier(.2,.8,.2,1), background .3s; }
+body .btn .bic svg, body .btn > svg.ic:has(use[href="#i-arrow-right"]) use { transform-box: fill-box; transform-origin: center; }
+body .btn:hover .bic, body .btn:hover > svg.ic:has(use[href="#i-arrow-right"]) { transform: rotate(-45deg) scale(1.1); }
+body .btn:hover .bic svg, body .btn:hover > svg.ic:has(use[href="#i-arrow-right"]) use { animation: cta-launch .6s cubic-bezier(.65,0,.35,1); }
+/* WhatsApp buttons: live dot */
+body .btn-wa::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #7CF0A6; flex: none; margin-left: 2px; animation: wa-pulse 1.8s infinite; }
+body .btn-wa:hover { box-shadow: 0 18px 36px -16px rgba(31,122,77,.7); }
+@media (prefers-reduced-motion: reduce) {
+  body .btn:hover .bic svg, body .btn:hover > svg.ic use { animation: none; }
+  body .btn-wa::after { animation: none; }
+  body .btn-p::before, body .btn-s::before, body .btn-w::before { transition: none; }
+}

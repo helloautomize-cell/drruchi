@@ -86,7 +86,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <h2 className="d" style={{ fontSize: "clamp(26px,3vw,40px)" }}>Rather ask <em>a dentist?</em></h2>
             <p>A consultation answers your own questions, with a written plan.</p>
           </div>
-          <div className="cta"><Link className="btn btn-w" href="/contact-us">Book a visit <span className="bic"><Icon name="arrow-right" cls="ic ic-sm" /></span></Link></div>
+          <div className="cta" style={{ display: "flex", gap: 10, flexWrap: "wrap" }}><a className="btn btn-wa" href={site.whatsappLink} target="_blank" rel="noopener"><Icon name="whatsapp" cls="ic ic-sm" /> Ask on WhatsApp</a><Link className="btn btn-w" href="/contact-us">Book a visit <span className="bic"><Icon name="arrow-right" cls="ic ic-sm" /></span></Link></div>
         </div>
 
         {related.length > 0 && (
