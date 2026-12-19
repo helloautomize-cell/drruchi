@@ -23,6 +23,7 @@ export type Guide = {
 };
 
 import { DECEMBER_GUIDES_1 } from "./guides-december-1";
+import { DECEMBER_GUIDES_1B } from "./guides-december-1b";
 import { DECEMBER_GUIDES_2 } from "./guides-december-2";
 import { DECEMBER_GUIDES_3 } from "./guides-december-3";
 import { DECEMBER_GUIDES_4 } from "./guides-december-4";
@@ -519,6 +520,7 @@ export const GUIDES: Guide[] = [
     "wordCount": 1103
   },
   ...DECEMBER_GUIDES_1,
+  ...DECEMBER_GUIDES_1B,
   ...DECEMBER_GUIDES_2,
   ...DECEMBER_GUIDES_3,
   ...DECEMBER_GUIDES_4,
