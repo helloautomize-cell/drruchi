@@ -97,7 +97,7 @@ export const GUIDES: Guide[] = [
     "slug": "child-first-dental-visit",
     "category": "kids-teeth",
     "title": "When Should Your Child First See a Dentist?",
-    "seoTitle": "When Should Your Child First See a Dentist? | Dental Krafts",
+    "seoTitle": "When Should Your Child First See a Dentist? | Dentalkrafts",
     "dek": "By the first birthday, or once the first tooth shows. A pediatric dentist explains why the visit is so early and what actually happens in the chair.",
     "excerpt": "By the first birthday, or once the first tooth shows. Here is why the visit is so early, and what actually happens.",
     "author": "parmod",
@@ -162,7 +162,7 @@ export const GUIDES: Guide[] = [
       {
         "type": "figure",
         "src": "/images/guides/kids-operatory.webp",
-        "caption": "A children's treatment room at Dental Krafts, painted so the first visit feels like play.",
+        "caption": "A children's treatment room at Dentalkrafts, painted so the first visit feels like play.",
         "alt": "Children's dental treatment room with a colourful wall mural"
       },
       {
@@ -302,7 +302,7 @@ export const GUIDES: Guide[] = [
     "slug": "dental-implant-vs-bridge",
     "category": "implants-and-missing-teeth",
     "title": "Dental Implant or Bridge: Which Is Right for a Missing Tooth?",
-    "seoTitle": "Implant vs Bridge: Which Is Right for You? | Dental Krafts",
+    "seoTitle": "Implant vs Bridge: Which Is Right for You? | Dentalkrafts",
     "dek": "An implant replaces the root as well as the tooth. A bridge borrows support from the teeth on either side. Here is how a prosthodontist weighs the two.",
     "excerpt": "An implant replaces the root as well as the tooth; a bridge leans on its neighbours. How a prosthodontist decides.",
     "author": "ruchi",
@@ -451,7 +451,7 @@ export const GUIDES: Guide[] = [
       {
         "type": "h2",
         "id": "how-we-decide",
-        "text": "How we decide at Dental Krafts"
+        "text": "How we decide at Dentalkrafts"
       },
       {
         "type": "p",
