@@ -19,7 +19,7 @@ export function SiteFooter() {
     <footer>
       <div className="wrap fg">
         <div>
-          <img src="/images/brand/dk-logo-colour.svg" alt="Dental Krafts" width={130} height={56} style={{ height: 56, width: "auto" }} />
+          <img src="/images/brand/dk-logo-colour.svg" alt="Dentalkrafts" width={130} height={56} style={{ height: 56, width: "auto" }} />
           <p style={{ color: "var(--ink-2)", fontSize: 15, maxWidth: "34ch", margin: "18px 0 20px" }}>Specialist dental care in Gurgaon, from dentists trained at AIIMS and PGIMER.</p>
           <Link className="btn btn-p btn-sm" href="/contact-us">Book a visit</Link>
           <div className="soc">
@@ -29,7 +29,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div><h4>Treatments</h4><ul>{TREAT_LINKS.map(([l, h]) => <li key={h}><Link href={h}>{l}</Link></li>)}</ul></div>
-        <div><h4>Dental Krafts</h4><ul>
+        <div><h4>Dentalkrafts</h4><ul>
           <li><Link href="/our-dentists">Our dentists</Link></li>
           <li><Link href="/gallery">Results</Link></li>
           <li><Link href="/#videos">Videos</Link></li>
@@ -73,7 +73,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="wrap"><p className="sig" data-split aria-hidden="true">Dental <em>Krafts</em></p></div>
-      <div className="wrap fb"><span>Dr Ruchi Goel, Reg. A-7387 · Dr Parmod Gulia, Reg. A-12323 · Delhi State Dental Council</span><span>© 2026 Dental Krafts · <Link href="/privacy-policy">Privacy</Link> · <Link href="/terms-conditions">Terms</Link> · <Link href="/editorial-policy">Editorial policy</Link> · <Link href="/medical-disclaimer">Medical disclaimer</Link> · Powered by <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">Automize Media Labs</a></span></div>
+      <div className="wrap fb"><span>Dr Ruchi Goel, Reg. A-7387 · Dr Parmod Gulia, Reg. A-12323 · Delhi State Dental Council</span><span>© 2026 Dentalkrafts · <Link href="/privacy-policy">Privacy</Link> · <Link href="/terms-conditions">Terms</Link> · <Link href="/editorial-policy">Editorial policy</Link> · <Link href="/medical-disclaimer">Medical disclaimer</Link> · Powered by <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">Automize Media Labs</a></span></div>
     </footer>
   );
 }

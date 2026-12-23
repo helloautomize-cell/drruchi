@@ -9,9 +9,9 @@ import { JsonLd, imageObject, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Before & After Dental Results | Dental Krafts Gurgaon" },
+  title: { absolute: "Before & After Dental Results | Dentalkrafts Gurgaon" },
   description:
-    "Real before-and-after results from Dental Krafts patients, implants, crowns, dentures, full-mouth rehabilitation, veneers and whitening. Shared with consent.",
+    "Real before-and-after results from Dentalkrafts patients, implants, crowns, dentures, full-mouth rehabilitation, veneers and whitening. Shared with consent.",
   alternates: { canonical: "/gallery" },
 };
 
@@ -24,7 +24,7 @@ export default function Gallery() {
           <div>
             <span className="eyebrow"><Icon name="smile" cls="ic ic-sm" /> Real patients · real results</span>
             <h1 className="d">Results from <em>our own</em> chairs.</h1>
-            <p className="sub">Real Dental Krafts patients, shared with their consent. Tap any case to compare before and after.</p>
+            <p className="sub">Real Dentalkrafts patients, shared with their consent. Tap any case to compare before and after.</p>
             <div className="cta">
               <Link className="btn btn-w" href="/contact-us">Book a consultation <span className="bic"><Icon name="arrow-right" cls="ic ic-sm" /></span></Link>
             </div>

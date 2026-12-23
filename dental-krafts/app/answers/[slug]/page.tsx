@@ -62,7 +62,7 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
             <h1 className="d gd-ah1" id={`t-${a.slug}`}>{a.title}</h1>
             <div className="gd-byline">
               <div className="gd-faces"><Image src={rev.img} alt="" width={48} height={48} /></div>
-              <p>Prepared by the Dental Krafts team<br />Medically reviewed and approved by <Link href={rev.url}>{rev.name}</Link>, {rev.role}</p>
+              <p>Prepared by the Dentalkrafts team<br />Medically reviewed and approved by <Link href={rev.url}>{rev.name}</Link>, {rev.role}</p>
             </div>
             <p className="gd-meta"><span>Published <time dateTime={published}>{fmtLong(published)}</time></span><span>Reviewed <time dateTime={reviewed}>{fmtLong(reviewed)}</time></span><span>{mins} min read</span></p>
             <details className="gd-mtoc"><summary>On this page <Icon name="chevron-down" cls="ic ic-sm" /></summary><ol>{toc.map((l) => <li key={l.id}><a href={`#${l.id}`}>{l.label}</a></li>)}</ol></details>
@@ -107,7 +107,7 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
           <aside className="ans-author" aria-label="About this page">
             <Image src={rev.img} alt={rev.name} width={56} height={56} loading="lazy" />
             <div>
-              <p><b>About this page.</b> Prepared by the Dental Krafts team and medically reviewed and approved by <Link href={rev.url}>{rev.name}</Link>, {rev.cred}, {rev.reg}. Read our <Link href="/editorial-policy">editorial policy</Link>.</p>
+              <p><b>About this page.</b> Prepared by the Dentalkrafts team and medically reviewed and approved by <Link href={rev.url}>{rev.name}</Link>, {rev.cred}, {rev.reg}. Read our <Link href="/editorial-policy">editorial policy</Link>.</p>
             </div>
           </aside>
           <section className="gd-src" id="sources" aria-labelledby={`sq-${a.slug}`}>

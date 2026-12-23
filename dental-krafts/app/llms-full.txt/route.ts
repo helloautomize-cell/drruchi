@@ -11,7 +11,7 @@ const U = (p: string) => `${site.domain}${p}`;
 
 function build(): string {
   const L: string[] = [];
-  L.push("# Dental Krafts, full site index");
+  L.push("# Dentalkrafts, full site index");
   L.push("");
   L.push(
     "> Specialist dental clinic in Gurgaon (Gurugram), India. Two clinics, Sector 53 (South Point Mall, Golf Course Road) and Sector 57 (Bestech Central Square Mall, Sushant Lok 2), run by two specialists: Dr Ruchi Goel (prosthodontist, MDS AIIMS New Delhi) and Dr Parmod Gulia (pediatric dentist, MDS PGIMER Chandigarh). The site is in English with Japanese and Korean summaries for international patients."
@@ -39,7 +39,7 @@ function build(): string {
   L.push("## Clinics");
   L.push("");
   for (const c of clinics) {
-    L.push(`### Dental Krafts, ${c.name}`);
+    L.push(`### Dentalkrafts, ${c.name}`);
     L.push(`URL: ${U(c.slug)}`);
     L.push(`Address: ${c.address}`);
     L.push(`Phone: ${c.phone}`);
@@ -97,7 +97,7 @@ function build(): string {
   for (const g of guidesByDate()) L.push(`  - [${g.title}](${U(`/guides/${g.slug}`)}), ${g.excerpt}`);
   L.push(`- [International patients](${U("/medical-tourism")})`);
   L.push(`- [日本語](${U("/japanese")}) · [한국어](${U("/korean")})`);
-  L.push(`- [About Dental Krafts](${U("/about-us")})`);
+  L.push(`- [About Dentalkrafts](${U("/about-us")})`);
   L.push("");
 
   L.push("## Patient answers (full text)");

@@ -1,4 +1,4 @@
-/* Dental Krafts motion layer v4. Works with dk-motion.js.
+/* Dentalkrafts motion layer v4. Works with dk-motion.js.
    Hidden "before" states apply only under html.js-m, which the head script adds when motion is allowed,
    so the page is complete without JS and under prefers-reduced-motion. */
 

@@ -8,7 +8,7 @@ import { posts } from "@/content/posts";
 import { doctorById } from "@/content/doctors";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dental Blog: Questions Answered | Dental Krafts" },
+  title: { absolute: "Dental Blog: Questions Answered | Dentalkrafts" },
   description:
     "Plain-English dental articles written and reviewed by Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER), implants, kids' teeth and more.",
   alternates: { canonical: "/blog" },
@@ -31,7 +31,7 @@ export default function Blog() {
         <div className="crumb"><Link href="/">Home</Link> / Blog</div>
         <div className="g">
           <div>
-            <span className="eyebrow"><Icon name="quote" cls="ic ic-sm" /> The Dental Krafts blog</span>
+            <span className="eyebrow"><Icon name="quote" cls="ic ic-sm" /> The Dentalkrafts blog</span>
             <h1 className="d">Dental questions, <em>answered.</em></h1>
             <p className="sub">Plain-English articles written and reviewed by Dr Ruchi Goel and Dr Parmod Gulia.</p>
           </div>

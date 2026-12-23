@@ -40,7 +40,7 @@ export const clinics: Clinic[] = [
     closeMin: 1200,
     hoursLabel: "10 am – 8 pm",
     closedDay: 3,
-    listingName: "Dental Krafts, Sector 53 (South Point Mall)",
+    listingName: "Dentalkrafts, Sector 53 (South Point Mall)",
     mapsUrl: "https://maps.app.goo.gl/p8Reh2dkz6BjWugJA",
     mapEmbedSrc:
       "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s14824324156040072020",
@@ -56,7 +56,7 @@ export const clinics: Clinic[] = [
       ["Golf Course Ext Rd", "20"],
     ],
     image: "/images/clinic/clinic-reception-2.webp",
-    imageAlt: "Dental Krafts Sector 53 storefront with gold signage, South Point Mall",
+    imageAlt: "Dentalkrafts Sector 53 storefront with gold signage, South Point Mall",
     practoStories: 67,
   },
   {
@@ -74,7 +74,7 @@ export const clinics: Clinic[] = [
     closeMin: 1230,
     hoursLabel: "10 am – 8:30 pm",
     closedDay: 3,
-    listingName: "Dental Krafts, Sector 57 (Bestech Central Square)",
+    listingName: "Dentalkrafts, Sector 57 (Bestech Central Square)",
     mapsUrl: "https://maps.app.goo.gl/8fb4yLBerubmNbMD6",
     mapEmbedSrc:
       "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s511340412253274476",
@@ -93,7 +93,7 @@ export const clinics: Clinic[] = [
       ["DLF Phase 4", "15"],
     ],
     image: "/images/clinic/clinic-mint.webp",
-    imageAlt: "A mint-green treatment room at Dental Krafts Sector 57",
+    imageAlt: "A mint-green treatment room at Dentalkrafts Sector 57",
     practoStories: 933,
   },
 ];

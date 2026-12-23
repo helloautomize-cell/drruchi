@@ -26,7 +26,7 @@ export function ClinicMap({ clinic }: { clinic: Clinic }) {
       {load ? (
         <iframe
           src={clinic.mapEmbedSrc}
-          title={`Map to Dental Krafts, ${clinic.short}`}
+          title={`Map to Dentalkrafts, ${clinic.short}`}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           allowFullScreen

@@ -9,9 +9,9 @@ import { site } from "@/content/site";
 import { JsonLd, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Book a Visit | Dental Krafts Gurgaon | Sector 53 & 57" },
+  title: { absolute: "Book a Visit | Dentalkrafts Gurgaon | Sector 53 & 57" },
   description:
-    "Book a consultation at Dental Krafts, Gurgaon. Clinics in Sector 53 (South Point Mall) and Sector 57 (Bestech Central Square). Call or WhatsApp.",
+    "Book a consultation at Dentalkrafts, Gurgaon. Clinics in Sector 53 (South Point Mall) and Sector 57 (Bestech Central Square). Call or WhatsApp.",
   alternates: { canonical: "/contact-us" },
 };
 
@@ -32,7 +32,7 @@ export default function ContactUs() {
               <a className="chip" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> WhatsApp us</a>
             </div>
           </div>
-          <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/clinic/reception-lounge-wide.webp" width={1128} height={624} alt="The Dental Krafts reception lounge" fetchPriority="high" /></div>
+          <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/clinic/reception-lounge-wide.webp" width={1128} height={624} alt="The Dentalkrafts reception lounge" fetchPriority="high" /></div>
         </div>
       </div></section>
 

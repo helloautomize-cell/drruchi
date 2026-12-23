@@ -10,9 +10,9 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
-  title: { absolute: "Patient Reviews | Dental Krafts Gurgaon | 5.0 on Practo" },
+  title: { absolute: "Patient Reviews | Dentalkrafts Gurgaon | 5.0 on Practo" },
   description:
-    "1,000+ patient stories on Practo, rated 5.0. Real reviews of implants, root canals, kids' dentistry and more at Dental Krafts, Gurgaon.",
+    "1,000+ patient stories on Practo, rated 5.0. Real reviews of implants, root canals, kids' dentistry and more at Dentalkrafts, Gurgaon.",
   alternates: { canonical: "/patient-stories" },
 };
 
@@ -37,7 +37,7 @@ export default function PatientStories() {
               <a className="btn btn-wa" href={site.practo} target="_blank" rel="noopener"><Icon name="star" cls="ic ic-sm" /> Read on Practo</a>
             </div>
           </div>
-          <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/reels/reel-07-patient-rekha-seth.webp" width={540} height={960} alt="Rekha Seth, a Dental Krafts patient" /></div>
+          <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/reels/reel-07-patient-rekha-seth.webp" width={540} height={960} alt="Rekha Seth, a Dentalkrafts patient" /></div>
         </div>
       </div></section>
 

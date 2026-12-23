@@ -16,7 +16,7 @@ import { answersReviewedBy } from "@/content/answers";
 import { JsonLd, faqPage, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dr Ruchi Goel, Prosthodontist in Gurgaon | Dental Krafts" },
+  title: { absolute: "Dr Ruchi Goel, Prosthodontist in Gurgaon | Dentalkrafts" },
   description: "Dr Ruchi Goel, prosthodontist in Gurgaon: MDS Prosthodontics (AIIMS New Delhi), AIIMS MDS entrance topper. Implants, dentures, crowns and full-mouth rehab.",
   alternates: { canonical: "/dr-ruchi-goel" },
 };

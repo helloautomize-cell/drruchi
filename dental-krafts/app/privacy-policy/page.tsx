@@ -4,9 +4,9 @@ import { Icon } from "@/components/icons";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Privacy Policy | Dental Krafts Gurgaon" },
+  title: { absolute: "Privacy Policy | Dentalkrafts Gurgaon" },
   description:
-    "Learn what information Dental Krafts collects through its website and clinics, how it is used, and how to contact us about your privacy.",
+    "Learn what information Dentalkrafts collects through its website and clinics, how it is used, and how to contact us about your privacy.",
   alternates: { canonical: "/privacy-policy" },
 };
 
@@ -19,7 +19,7 @@ export default function PrivacyPolicy() {
           <div>
             <span className="eyebrow"><Icon name="shield-check" cls="ic ic-sm" /> Legal</span>
             <h1 className="d">Privacy <em>Policy</em></h1>
-            <p className="sub">Dental Krafts respects your privacy. This policy explains the information we collect through this website and at our clinics, why we use it, and how you can contact us about it.</p>
+            <p className="sub">Dentalkrafts respects your privacy. This policy explains the information we collect through this website and at our clinics, why we use it, and how you can contact us about it.</p>
           </div>
         </div>
       </div></section>
@@ -27,7 +27,7 @@ export default function PrivacyPolicy() {
       <section className="sp"><div className="wrap">
         <div className="prose" style={{ maxWidth: "76ch" }}>
           <h2>1. Information we collect</h2>
-          <p>When you interact with Dental Krafts, we may collect the following types of information:</p>
+          <p>When you interact with Dentalkrafts, we may collect the following types of information:</p>
           <ul>
             <li><b>Website enquiry information:</b> when you send an appointment request through WhatsApp, the details you provide (name, phone number, preferred day and enquiry) reach the practice&rsquo;s WhatsApp number.</li>
             <li><b>Clinic information:</b> this may include contact details, relevant medical or dental history, and other information needed to provide care.</li>
@@ -77,7 +77,7 @@ export default function PrivacyPolicy() {
             <li><b>Phone:</b> +91 98104 48720</li>
             <li><b>Email:</b> {site.email}</li>
           </ul>
-          <p>Thank you for choosing Dental Krafts.</p>
+          <p>Thank you for choosing Dentalkrafts.</p>
         </div>
       </div></section>
     </>

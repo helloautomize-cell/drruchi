@@ -15,8 +15,8 @@ import { answersReviewedBy } from "@/content/answers";
 import { JsonLd, faqPage, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dr Parmod Gulia | Pediatric Dentist, PGIMER | Dental Krafts" },
-  description: "Dr Parmod Gulia, BDS, MDS (Paedodontics & Preventive Dentistry), PGIMER Chandigarh, silver medal. Children's dentistry and root canals at Dental Krafts, Gurgaon.",
+  title: { absolute: "Dr Parmod Gulia | Pediatric Dentist, PGIMER | Dentalkrafts" },
+  description: "Dr Parmod Gulia, BDS, MDS (Paedodontics & Preventive Dentistry), PGIMER Chandigarh, silver medal. Children's dentistry and root canals at Dentalkrafts, Gurgaon.",
   alternates: { canonical: "/dr-parmod-gulia" },
 };
 

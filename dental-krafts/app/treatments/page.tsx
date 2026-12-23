@@ -8,9 +8,9 @@ import { site } from "@/content/site";
 import { JsonLd, treatmentsCollection, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dental Treatments in Gurgaon | Dental Krafts" },
+  title: { absolute: "Dental Treatments in Gurgaon | Dentalkrafts" },
   description:
-    `All ${treatments.length} dental treatments at Dental Krafts, Gurgaon, implants, root canals, kids' dentistry, braces, whitening and more. Specialist care, explained first.`,
+    `All ${treatments.length} dental treatments at Dentalkrafts, Gurgaon, implants, root canals, kids' dentistry, braces, whitening and more. Specialist care, explained first.`,
   alternates: { canonical: "/treatments" },
 };
 
@@ -120,7 +120,7 @@ export default function TreatmentsHub() {
           <section className={`tr-cat${i % 2 ? " tr-alt" : ""}`} id={g.id} key={g.id}>
             <div className="wrap">
               <div className="tr-ch" data-r>
-                <figure><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src={TI(g.feature)} width={1600} height={900} alt={`${g.name} at Dental Krafts`} /></figure>
+                <figure><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src={TI(g.feature)} width={1600} height={900} alt={`${g.name} at Dentalkrafts`} /></figure>
                 <div>
                   <p className="tr-no">{String(i + 1).padStart(2, "0")} / {String(GROUPS.length).padStart(2, "0")}</p>
                   <h2 className="d">{g.name}</h2>
@@ -134,7 +134,7 @@ export default function TreatmentsHub() {
                   if (!t) return null;
                   return (
                     <Link className="tr-tk" key={slug} href={`/${slug}`}>
-                      <span className="tr-ph2"><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src={TI(img)} width={1600} height={900} alt={`${t.name} at Dental Krafts`} /></span>
+                      <span className="tr-ph2"><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src={TI(img)} width={1600} height={900} alt={`${t.name} at Dentalkrafts`} /></span>
                       <span className="tr-tx">
                         <b className="tr-t3">{t.name}</b>
                         <span>{t.sub}</span>

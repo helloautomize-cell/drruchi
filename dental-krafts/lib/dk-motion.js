@@ -1,4 +1,4 @@
-/* Dental Krafts motion layer v4. Vanilla JS, no dependencies except optional Lenis (window.Lenis).
+/* Dentalkrafts motion layer v4. Vanilla JS, no dependencies except optional Lenis (window.Lenis).
    Call DKM.init(root) once per page (in Next.js: from a client component on each route change, and DKM.destroy() on unmount).
    Attributes it understands:
      data-split            headline: words rise out of masks

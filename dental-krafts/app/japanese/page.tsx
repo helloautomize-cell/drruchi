@@ -48,7 +48,7 @@ export default function Japanese() {
       <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
         <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 14 }}>
           {["/images/clinic/reception-modern.webp", "/images/clinic/clinic-kids-colourful.webp", "/images/clinic/clinic-mallfront.webp"].map((src) => (
-            <div className="ph" key={src} style={{ aspectRatio: "4/3", borderRadius: 18 }}><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" src={src} width={1200} height={800} alt="Dental Krafts clinic" /></div>
+            <div className="ph" key={src} style={{ aspectRatio: "4/3", borderRadius: 18 }}><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" src={src} width={1200} height={800} alt="Dentalkrafts clinic" /></div>
           ))}
         </div>
       </div></section>

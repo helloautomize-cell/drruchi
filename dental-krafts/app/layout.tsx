@@ -24,8 +24,8 @@ const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree", displa
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: "Dental Clinic in Gurgaon | AIIMS & PGIMER Dentists | Dental Krafts",
-    template: "%s | Dental Krafts",
+    default: "Dental Clinic in Gurgaon | AIIMS & PGIMER Dentists | Dentalkrafts",
+    template: "%s | Dentalkrafts",
   },
   description:
     "Implants, root canals, kids' dentistry and smile design by Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER). Clinics in Sector 53 & 57, Gurgaon.",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
-  openGraph: { images: [OG_IMAGE], siteName: "Dental Krafts", locale: "en_IN", type: "website" },
+  openGraph: { images: [OG_IMAGE], siteName: "Dentalkrafts", locale: "en_IN", type: "website" },
   twitter: { card: "summary_large_image" },
 };
 

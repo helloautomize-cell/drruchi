@@ -12,8 +12,8 @@ import { site } from "@/content/site";
 import { JsonLd, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dentist in Sector 57, Sushant Lok 2 | Dental Krafts" },
-  description: "Dental Krafts Sector 57, UG-12, 1st Floor, Bestech Central Square Mall, opp. Hong Kong Bazaar. Open 10 am–8:30 pm, closed Wed. Call +91 95992 52018.",
+  title: { absolute: "Dentist in Sector 57, Sushant Lok 2 | Dentalkrafts" },
+  description: "Dentalkrafts Sector 57, UG-12, 1st Floor, Bestech Central Square Mall, opp. Hong Kong Bazaar. Open 10 am–8:30 pm, closed Wed. Call +91 95992 52018.",
   alternates: { canonical: "/dental-clinic-sector-57-gurgaon" },
 };
 
@@ -49,7 +49,7 @@ export default function Sector57() {
         <div>
           <nav className="crumb" aria-label="Breadcrumb"><Link href="/">Home</Link><i>/</i><span>Clinics</span><i>/</i><span>Sector 57</span></nav>
           <Eb>Bestech Central Square · Sushant Lok 2</Eb>
-          <h1 className="d h1m">Dental Krafts, <em>Sector 57</em></h1>
+          <h1 className="d h1m">Dentalkrafts, <em>Sector 57</em></h1>
           <p className="sub">In Bestech Central Square Mall, opposite Hong Kong Bazaar. Our family clinic, with a dedicated children's treatment room.</p>
         </div>
         <aside className="info">

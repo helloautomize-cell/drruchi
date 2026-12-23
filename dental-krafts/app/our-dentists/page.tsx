@@ -36,7 +36,7 @@ export default function OurDentists() {
           <div>
             <span className="eyebrow"><Icon name="family" cls="ic ic-sm" /> Our dentists</span>
             <h1 className="d">Meet your <em>dentists</em></h1>
-            <p className="sub">Dental Krafts was started by two specialists who trained at India's top medical institutes and wanted a practice where the person who plans your treatment is the person who does it.</p>
+            <p className="sub">Dentalkrafts was started by two specialists who trained at India's top medical institutes and wanted a practice where the person who plans your treatment is the person who does it.</p>
             <div className="cta">
               <Link className="btn btn-w" href="/contact-us">Book with Dr Ruchi or Dr Parmod <span className="bic"><Icon name="arrow-right" cls="ic ic-sm" /></span></Link>
             </div>

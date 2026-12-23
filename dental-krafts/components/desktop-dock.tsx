@@ -46,7 +46,7 @@ export function DesktopDock() {
   return (
     <div ref={ref} className={`dkd${show ? " show" : ""}`}>
       {card && (
-        <div className="dkd-card" id="dkd-call" role="dialog" aria-label="Call Dental Krafts">
+        <div className="dkd-card" id="dkd-call" role="dialog" aria-label="Call Dentalkrafts">
           {clinics.map((c) => (
             <a
               key={c.id}
@@ -107,7 +107,7 @@ export function DesktopDock() {
         <button
           type="button"
           className="dkd-b call"
-          aria-label="Call Dental Krafts"
+          aria-label="Call Dentalkrafts"
           aria-describedby="dkd-tip-call"
           aria-expanded={card}
           aria-controls="dkd-call"

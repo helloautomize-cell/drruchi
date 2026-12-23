@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) notFound();
   const desc = p.excerpt.replace(/[“”]/g, '"').slice(0, 155);
   return {
-    title: `${p.title} | Dental Krafts`.length <= 60 ? p.title : { absolute: p.title },
+    title: `${p.title} | Dentalkrafts`.length <= 60 ? p.title : { absolute: p.title },
     description: desc,
     alternates: { canonical: `/blog/${p.slug}` },
   };

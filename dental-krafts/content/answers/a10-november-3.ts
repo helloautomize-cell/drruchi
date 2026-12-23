@@ -9,7 +9,7 @@ export const A10: Answer[] = [
     published: "2026-11-21",
     title: "Why does my mouth feel dry even when I drink water?",
     seoTitle: "Why Is My Mouth Always Dry? Causes and Dental Risks",
-    description: "Dry mouth even after drinking water: common causes like medicines, how it raises cavity risk, safe self-care, and who to see. From Dental Krafts.",
+    description: "Dry mouth even after drinking water: common causes like medicines, how it raises cavity risk, safe self-care, and who to see. From Dentalkrafts.",
     who: "Someone whose mouth feels dry all the time, even with plenty of water, and wants to know why and what it does to the teeth.",
     quick: "A mouth that is always dry, called xerostomia, is most often caused by medicines, mouth breathing, dehydration or conditions such as diabetes. It raises the risk of cavities, gum problems and fungal infection because saliva protects teeth. Sipping water, sugar-free gum and fluoride help. Persistent dry mouth needs a dentist or doctor to find the cause.",
     reviewer: "parmod",
@@ -38,7 +38,7 @@ export const A10: Answer[] = [
         "Sjögren's syndrome and other autoimmune conditions",
         "Tobacco, alcohol and high caffeine intake",
       ),
-      p("In our practice at Dental Krafts, the most common pattern is an adult in their fifties or sixties on two or three daily medicines who notices dryness at night. People with diabetes often notice dryness when blood sugar runs high."),
+      p("In our practice at Dentalkrafts, the most common pattern is an adult in their fifties or sixties on two or three daily medicines who notices dryness at night. People with diabetes often notice dryness when blood sugar runs high."),
       h2("can-a-dry-mouth-cause-cavities", "Can a dry mouth cause cavities?"),
       p("Yes. Without enough saliva, acid stays on teeth longer and food is not washed away. People with dry mouth often get cavities along the gumline and on root surfaces, even with good brushing. The gums and mouth lining can also become sore. See [gum disease treatment](/gum-disease) for related gum care."),
       table("Can a dry mouth cause cavities", ["Effect of dry mouth", "What you may notice"], [
@@ -75,7 +75,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Parmod Gulia"),
       note("Dry mouth is easy to overlook, but it can cause decay faster than almost anything else in adults. I always ask about medicines when I see new cavities near the gums. Small steps, such as fluoride and water by the bed, protect teeth well."),
       h2("see-our-dentists", "See our dentists"),
-      p("If dry mouth is bothering you or you are getting new cavities, a check-up can help protect your teeth. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 53 clinic](/dental-clinic-sector-53-gurgaon)."),
+      p("If dry mouth is bothering you or you are getting new cavities, a check-up can help protect your teeth. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 53 clinic](/dental-clinic-sector-53-gurgaon)."),
     ],
     faq: [
       { q: "Can dry mouth increase cavities?", a: "Yes, dry mouth significantly raises the risk of cavities. Saliva normally washes away food and neutralises acid. Without it, decay develops faster, especially near the gums and on root surfaces. Extra fluoride and fewer sugary snacks help protect teeth." },
@@ -137,7 +137,7 @@ export const A10: Answer[] = [
         "High caffeine intake",
         "Some medicines, including certain antidepressants",
       ),
-      p("Stress is a common trigger, but not the only one. In our practice at Dental Krafts, we see this most often in IT professionals and students around exam time. Clenching and grinding together can wear teeth over time, which is discussed under [full-mouth rehabilitation for worn teeth](/full-mouth-rehabilitation)."),
+      p("Stress is a common trigger, but not the only one. In our practice at Dentalkrafts, we see this most often in IT professionals and students around exam time. Clenching and grinding together can wear teeth over time, which is discussed under [full-mouth rehabilitation for worn teeth](/full-mouth-rehabilitation)."),
       h2("is-daytime-clenching-the-same-as-night-grinding", "Is daytime clenching the same as night grinding?"),
       p("No. Night grinding (sleep bruxism) happens during sleep and is managed mainly with a night guard. Daytime clenching happens while awake and is managed mainly with habit awareness. Many people do both."),
       table("Is daytime clenching the same as night grinding", ["Feature", "Daytime clenching", "Night grinding"], [
@@ -171,7 +171,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Ruchi Goel"),
       note("When I show patients the white line on their cheek, they are often surprised. Once they start noticing, they catch themselves clenching many times a day. Awareness is the first and most effective step. A simple hourly reminder helps more than most people expect."),
       h2("see-our-dentists", "See our dentists"),
-      p("If your jaw aches by evening or your teeth are wearing, an examination can show what is happening. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 57 clinic](/dental-clinic-sector-57-gurgaon)."),
+      p("If your jaw aches by evening or your teeth are wearing, an examination can show what is happening. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 57 clinic](/dental-clinic-sector-57-gurgaon)."),
     ],
     faq: [
       { q: "Can stress make me clench my teeth?", a: "Yes, stress is a common trigger for daytime clenching. Concentration, screen work, caffeine and some medicines also contribute. Managing stress, taking breaks and using habit reminders can reduce clenching for many people." },
@@ -254,7 +254,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Ruchi Goel"),
       note("Patients with worn teeth often come asking for veneers. I prefer to find out why the wear happened first. If the acid or grinding continues, even the finest restoration will suffer. Once the cause is managed, repair lasts far longer."),
       h2("see-our-dentists", "See our dentists"),
-      p("If your teeth look thinner or see-through at the edges, an examination can find the cause before more enamel is lost. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Read about Dr Ruchi Goel](/dr-ruchi-goel)."),
+      p("If your teeth look thinner or see-through at the edges, an examination can find the cause before more enamel is lost. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Read about Dr Ruchi Goel](/dr-ruchi-goel)."),
     ],
     faq: [
       { q: "Can tooth enamel grow back?", a: "No, enamel cannot grow back once it is lost. Fluoride can strengthen softened enamel and help repair very early mineral loss. Lost tooth structure can be restored by a dentist with bonding, onlays or crowns if needed." },
@@ -296,7 +296,7 @@ export const A10: Answer[] = [
       ),
       h2("what-causes-repeated-cavities-in-adults", "What causes repeated cavities in adults?"),
       p("Cavities form when bacteria in plaque turn sugar into acid. The acid dissolves enamel. Saliva and fluoride repair some of this, but if acid attacks are frequent, repair cannot keep up."),
-      p("Common reasons we see at Dental Krafts in adults who brush well:"),
+      p("Common reasons we see at Dentalkrafts in adults who brush well:"),
       ul(
         "Sweet chai or coffee sipped several times a day",
         "Biscuits, namkeen and snacks between meals",
@@ -352,7 +352,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Parmod Gulia"),
       note("Patients who keep getting cavities often feel they are doing everything right. When we look at their day, the answer is usually the sweet tea, the afternoon biscuit or a toothpaste without fluoride. Small changes in daily habits make a large difference over a year."),
       h2("see-our-dentists", "See our dentists"),
-      p("If new cavities keep appearing, a risk assessment can help you find out why. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Meet our dentists](/our-dentists)."),
+      p("If new cavities keep appearing, a risk assessment can help you find out why. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Meet our dentists](/our-dentists)."),
     ],
     faq: [
       { q: "Can I get cavities even if I brush twice a day?", a: "Yes, brushing twice a day helps but does not clean between teeth, and does not stop frequent sugar from causing acid attacks. Fluoride toothpaste, cleaning between teeth, and keeping sugar to mealtimes are needed alongside brushing." },
@@ -429,7 +429,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Ruchi Goel"),
       note("Patients sometimes ask me to replace a crown simply because it is old. If it fits well and the tooth is healthy, I leave it alone. Each replacement removes a little more tooth. The aim is to keep the tooth healthy for as long as possible."),
       h2("see-our-dentists", "See our dentists"),
-      p("If an old crown is trapping food or tastes unpleasant, a check can show whether it needs attention. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Read about Dr Ruchi Goel](/dr-ruchi-goel)."),
+      p("If an old crown is trapping food or tastes unpleasant, a check can show whether it needs attention. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Read about Dr Ruchi Goel](/dr-ruchi-goel)."),
     ],
     faq: [
       { q: "How long should a dental crown last?", a: "Most crowns last at least ten years, and many last 15 years or more. Lifespan depends on the material, the tooth, your bite, grinding and how well you clean. A crown does not need replacing just because of its age." },
@@ -453,7 +453,7 @@ export const A10: Answer[] = [
     published: "2026-11-26",
     title: "My denture has started rubbing and causing a sore. What should I do?",
     seoTitle: "Denture Sore Spot: Causes and What to Do Next",
-    description: "Denture rubbing your gums or causing a sore? Why fit changes, what not to do at home, and when a denture sore needs a dentist. From Dental Krafts.",
+    description: "Denture rubbing your gums or causing a sore? Why fit changes, what not to do at home, and when a denture sore needs a dentist. From Dentalkrafts.",
     who: "Someone whose denture has started rubbing or causing a sore, or a family member helping them.",
     quick: "A denture sore spot usually means the denture is pressing on one area because of a change in fit, a rough edge or food trapped underneath. Leave the denture out as much as possible, rinse with warm salt water and see a dentist for adjustment within a few days. Do not file or bend the denture yourself. A sore lasting over two to three weeks must be examined.",
     reviewer: "ruchi",
@@ -519,7 +519,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Ruchi Goel"),
       note("Many older patients put up with a rubbing denture for months, adding more adhesive each week. A small adjustment or a reline often solves the problem in one or two visits. Please come in early. A sore that is left can make eating difficult and affect nutrition."),
       h2("see-our-dentists", "See our dentists"),
-      p("If your denture is rubbing or has become loose, an adjustment visit can often help quickly. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 53 clinic](/dental-clinic-sector-53-gurgaon)."),
+      p("If your denture is rubbing or has become loose, an adjustment visit can often help quickly. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), sees patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 53 clinic](/dental-clinic-sector-53-gurgaon)."),
     ],
     faq: [
       { q: "Should I stop wearing my denture if it causes a sore?", a: "Leave the denture out as much as possible until you see the dentist, so the sore can heal. If you need it to eat or for appearance, wear it for short periods only. Book an adjustment within a few days." },
@@ -600,7 +600,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Parmod Gulia"),
       note("The commonest thing I hear is \"I stopped flossing because it made my gums bleed.\" I explain that the bleeding is the gums telling us they need cleaning. Within two weeks of gentle daily cleaning, most patients see the difference themselves."),
       h2("see-our-dentists", "See our dentists"),
-      p("If your gums keep bleeding, a cleaning and a short demonstration of interdental cleaning can make a large difference. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 57 clinic](/dental-clinic-sector-57-gurgaon)."),
+      p("If your gums keep bleeding, a cleaning and a short demonstration of interdental cleaning can make a large difference. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 57 clinic](/dental-clinic-sector-57-gurgaon)."),
     ],
     faq: [
       { q: "Is it normal for gums to bleed when I start flossing?", a: "Yes, it is common when you start flossing, because the gums are already inflamed from plaque. Keep cleaning gently every day, even if it bleeds at first. Bleeding usually reduces within one to two weeks. If it continues, see a dentist." },
@@ -675,7 +675,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Ruchi Goel"),
       note("Patients often skip their blood pressure tablet on the day of dental treatment, thinking it is safer. It is the opposite. A well-controlled patient who has taken their medicine is the safest patient to treat. Please take your medicines as usual and bring your list."),
       h2("see-our-dentists", "See our dentists"),
-      p("If you have high blood pressure and need dental treatment, bring your readings and medicine list and we will plan safely. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), and Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), see patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Meet our dentists](/our-dentists)."),
+      p("If you have high blood pressure and need dental treatment, bring your readings and medicine list and we will plan safely. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), and Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), see patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Meet our dentists](/our-dentists)."),
     ],
     faq: [
       { q: "Can I get a tooth extracted if I have high blood pressure?", a: "Yes, most people with controlled high blood pressure can have extractions safely. Take your medicines as usual and tell the dentist about your condition. If your reading is very high on the day, the dentist may postpone and advise you to see your doctor." },
@@ -766,7 +766,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Parmod Gulia"),
       note("Patients often think food trapping is just a habit of their teeth. In my experience, it usually has a cause that can be found. The sooner we look, the more likely it is a small fix rather than a larger repair."),
       h2("see-our-dentists", "See our dentists"),
-      p("If food keeps catching in the same place, a short examination can usually find why. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 53 clinic](/dental-clinic-sector-53-gurgaon)."),
+      p("If food keeps catching in the same place, a short examination can usually find why. Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), and Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), see patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Visit our Sector 53 clinic](/dental-clinic-sector-53-gurgaon)."),
     ],
     faq: [
       { q: "Is food getting stuck between teeth a sign of a cavity?", a: "It can be. A cavity between teeth can open the contact and let food trap. Other causes include worn fillings, crowns, gum recession and shifting teeth. A dentist can check with floss and an X-ray." },
@@ -852,7 +852,7 @@ export const A10: Answer[] = [
       h2("doctors-note", "A note from Dr Ruchi Goel"),
       note("I never mind when a patient tells me they want a second opinion. Large dental plans affect health, time and money. A patient who understands their plan makes better decisions. My aim is to explain the diagnosis clearly, so the patient can choose with confidence."),
       h2("see-our-dentists", "See our dentists"),
-      p("If you want an independent review of a dental treatment plan, bring your X-rays and plan to a consultation. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), and Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), see patients at Dental Krafts, Sector 53 and Sector 57, Gurugram. [Meet our dentists](/our-dentists)."),
+      p("If you want an independent review of a dental treatment plan, bring your X-rays and plan to a consultation. Dr Ruchi Goel, prosthodontist (MDS, AIIMS New Delhi), and Dr Parmod Gulia, paediatric dentist (MDS, PGIMER Chandigarh), see patients at Dentalkrafts, Sector 53 and Sector 57, Gurugram. [Meet our dentists](/our-dentists)."),
     ],
     faq: [
       { q: "Is it rude to ask for a second dental opinion?", a: "No, asking for a second opinion is normal and reasonable, especially for large or costly treatment. Good dentists understand this. You can politely ask for copies of your X-rays and treatment plan to take with you." },

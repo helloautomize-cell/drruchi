@@ -9,8 +9,8 @@ import { JsonLd, answersHubGraph } from "@/lib/schema";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: { absolute: "Patient Answers: Dental Questions | Dental Krafts" },
-  description: "Short, plain answers to the dental questions patients ask most, reviewed by Dr. Ruchi Goel and Dr. Parmod Gulia, Dental Krafts, Sector 53 and 57, Gurugram.",
+  title: { absolute: "Patient Answers: Dental Questions | Dentalkrafts" },
+  description: "Short, plain answers to the dental questions patients ask most, reviewed by Dr. Ruchi Goel and Dr. Parmod Gulia, Dentalkrafts, Sector 53 and 57, Gurugram.",
   alternates: { canonical: "/answers" },
 };
 
@@ -26,7 +26,7 @@ export default function AnswersHub() {
         <div className="gd-ahero-g"><div className="gd-ahero-t">
           <Eb>Patient answers</Eb>
           <h1 className="d gd-ah1">Answers to the questions patients ask us</h1>
-          <p className="lead gd-dek">{ANSWERS.length} short pages, each starting with a direct answer, reviewed by Dr. Ruchi Goel, prosthodontist, and Dr. Parmod Gulia, paediatric dentist, at Dental Krafts, Gurugram.</p>
+          <p className="lead gd-dek">{ANSWERS.length} short pages, each starting with a direct answer, reviewed by Dr. Ruchi Goel, prosthodontist, and Dr. Parmod Gulia, paediatric dentist, at Dentalkrafts, Gurugram.</p>
           <ul className="ans-jump">{groups.map((g) => <li key={g.slug}><a href={`#${g.slug}`}><Icon name={g.icon} cls="ic ic-sm" />{g.name}</a></li>)}</ul>
         </div></div>
       </div></section>
