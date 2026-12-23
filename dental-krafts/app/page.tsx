@@ -10,6 +10,7 @@ import { VisitWaterfall } from "@/components/visit-waterfall";
 import { BaShowcase } from "@/components/ba-slider";
 import { BookingV5, BookLink } from "@/components/booking-form";
 import { QA, Eb } from "@/components/bits";
+import { PatientPhotos } from "@/components/patient-photos";
 import { caseByFile } from "@/content/results";
 import { homeFaqs } from "@/content/faqs";
 import { clinics } from "@/content/clinics";
@@ -295,6 +296,7 @@ export default function Home() {
             </div>
           </div>
         </div>
+        <div className="wrap"><PatientPhotos /></div>
       </section>
 
       {/* 8.5 · Google reviews */}

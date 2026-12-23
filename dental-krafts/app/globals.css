@@ -1723,3 +1723,18 @@ body .btn-wa:hover { box-shadow: 0 18px 36px -16px rgba(31,122,77,.7); }
   body .btn-wa::after { animation: none; }
   body .btn-p::before, body .btn-s::before, body .btn-w::before { transition: none; }
 }
+
+/* Patient photo strip (23 Dec 2026) */
+.pts{display:grid;grid-template-columns:.889fr 1.333fr .8fr;gap:14px;align-items:start;margin-top:34px}
+.pts .pt{margin:0}
+.pts .ph{border-radius:var(--r-lg)}
+.pts .p1 .ph{aspect-ratio:8/9}
+.pts .p2 .ph{aspect-ratio:4/3}
+.pts .p3 .ph{aspect-ratio:4/5}
+.pts .ph img{object-position:50% 70%}
+.pts-cap{grid-column:1/-1;margin:2px 0 0;font-size:13.5px;color:var(--ink-2)}
+@media (max-width:640px){
+  .pts{grid-template-columns:1fr 1fr;gap:10px}
+  .pts .p2{grid-column:1/-1;order:-1}
+  .pts .p1 .ph,.pts .p3 .ph{aspect-ratio:4/5}
+}
