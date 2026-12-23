@@ -151,8 +151,8 @@ export default function PatientStories() {
           <a className="tm-more" href={site.youtube} target="_blank" rel="noopener" style={{ justifySelf: "end" }}>Our YouTube <Icon name="arrow-up-right" cls="ic ic-sm" /></a>
         </div>
         <div className="reels">
-          <ReelCard reel={{ file: "reel-07-patient-rekha-seth.mp4", title: "Rekha Seth on her treatment", who: "Video story · 1 min" }} />
-          <ReelCard reel={{ file: "reel-08-patient-testimonial-male.mp4", title: "A patient shares his experience", who: "Video story · 1 min" }} />
+          <ReelCard reel={{ file: "reel-07.mp4", poster: "/images/reels/reel-07-patient-rekha-seth.webp", title: "Rekha Seth on her treatment", who: "Video story · 0:28" }} />
+          <ReelCard reel={{ file: "reel-08.mp4", poster: "/images/reels/reel-08-patient-testimonial-male.webp", title: "A patient shares his experience", who: "Video story · 0:36" }} />
           {YT.map((y) => (
             <a className="reel" key={y.id} href={`https://www.youtube.com/watch?v=${y.id}`} target="_blank" rel="noopener">
               <Image sizes="(max-width: 768px) 100vw, 760px" src={`https://i.ytimg.com/vi/${y.id}/hqdefault.jpg`} width={480} height={360} alt="" loading="lazy" />
