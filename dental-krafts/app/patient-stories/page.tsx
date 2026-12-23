@@ -60,8 +60,8 @@ export default function PatientStories() {
       <section className="sp p"><div className="wrap">
         <div className="head"><div><span className="eyebrow">Video stories</span><h2 className="d h2">Watch them <em>say it.</em></h2></div><a className="link" href={site.youtube} target="_blank" rel="noopener">Our YouTube <Icon name="arrow-up-right" cls="ic ic-sm" /></a></div>
         <div className="reels">
-          <ReelCard reel={{ file: "reel-07-patient-rekha-seth.mp4", title: "Rekha Seth on her treatment", who: "Video story · 1 min" }} />
-          <ReelCard reel={{ file: "reel-08-patient-testimonial-male.mp4", title: "A patient shares his experience", who: "Video story · 1 min" }} />
+          <ReelCard reel={{ file: "reel-07.mp4", poster: "/images/reels/reel-07-patient-rekha-seth.webp", title: "Rekha Seth on her treatment", who: "Video story · 0:28" }} />
+          <ReelCard reel={{ file: "reel-08.mp4", poster: "/images/reels/reel-08-patient-testimonial-male.webp", title: "A patient shares his experience", who: "Video story · 0:36" }} />
           <ReelCard reel={{ file: "reel-09-patient-story.mp4", title: "A patient from the US on his dental treatment", who: "Video story · 1 min" }} />
           <ReelCard reel={{ file: "reel-10-patient-story.mp4", title: "A patient on having his dental bridge redone", who: "Video story · 1 min" }} />
           <ReelCard reel={{ file: "reel-11-patient-story.mp4", title: "A patient shares her visit", who: "Video story · 1 min", poster: "/images/reels/reel-11-patient-story-cover.webp" }} />
