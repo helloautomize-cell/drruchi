@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 import { ReelCard } from "@/components/media";
 import { CtaBand } from "@/components/bits";
+import { PatientPhotos } from "@/components/patient-photos";
 import { StoriesFilter } from "@/components/stories-filter";
 import { reviews } from "@/content/reviews";
 import { site } from "@/content/site";
@@ -49,12 +50,21 @@ export default function PatientStories() {
         </div>
       </div></section>
 
+      {/* Patient photos */}
+      <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
+        <div className="head"><div><span className="eyebrow">At the clinic</span><h2 className="d h2">Our patients, <em>with Dr Ruchi.</em></h2></div></div>
+        <PatientPhotos />
+      </div></section>
+
       {/* Videos */}
       <section className="sp p"><div className="wrap">
         <div className="head"><div><span className="eyebrow">Video stories</span><h2 className="d h2">Watch them <em>say it.</em></h2></div><a className="link" href={site.youtube} target="_blank" rel="noopener">Our YouTube <Icon name="arrow-up-right" cls="ic ic-sm" /></a></div>
         <div className="reels">
           <ReelCard reel={{ file: "reel-07-patient-rekha-seth.mp4", title: "Rekha Seth on her treatment", who: "Video story · 1 min" }} />
           <ReelCard reel={{ file: "reel-08-patient-testimonial-male.mp4", title: "A patient shares his experience", who: "Video story · 1 min" }} />
+          <ReelCard reel={{ file: "reel-09-patient-story.mp4", title: "A patient on his time with us", who: "Video story · 1 min" }} />
+          <ReelCard reel={{ file: "reel-10-patient-story.mp4", title: "A patient talks about his visit", who: "Video story · 1 min" }} />
+          <ReelCard reel={{ file: "reel-11-patient-story.mp4", title: "A patient shares her visit", who: "Video story · 1 min" }} />
           {YT.map((y) => (
             <a className="reel" key={y.id} href={`https://www.youtube.com/watch?v=${y.id}`} target="_blank" rel="noopener">
               <Image sizes="(max-width: 768px) 100vw, 760px" src={`https://i.ytimg.com/vi/${y.id}/hqdefault.jpg`} width={480} height={360} alt="" loading="lazy" />
