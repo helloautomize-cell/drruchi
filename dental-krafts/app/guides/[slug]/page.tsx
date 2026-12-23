@@ -91,7 +91,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <h2 className="gd-bh2 gd-small-h">Read next</h2>
           <ul className="gd-rel">
             {readNext.map((o) => <li key={o.slug}><Link href={`/guides/${o.slug}`}>{o.title}</Link></li>)}
-            <li><Link href={g.treatment.href}>{g.treatment.name} at Dental Krafts</Link></li>
+            <li><Link href={g.treatment.href}>{g.treatment.name} at Dentalkrafts</Link></li>
           </ul>
           <aside className="gd-take" id="takeaways" aria-labelledby={`tk-${g.slug}`}>
             <h2 id={`tk-${g.slug}`} className="gd-take-h">Key takeaways</h2>

@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: { absolute: "Editorial Policy | Dental Krafts Gurgaon" },
+  title: { absolute: "Editorial Policy | Dentalkrafts Gurgaon" },
   description:
-    "How Dental Krafts writes and reviews its dental guides and articles, who writes them, who checks them, and the sources we use.",
+    "How Dentalkrafts writes and reviews its dental guides and articles, who writes them, who checks them, and the sources we use.",
   alternates: { canonical: "/editorial-policy" },
 };
 

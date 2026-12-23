@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: { absolute: "Medical Disclaimer | Dental Krafts Gurgaon" },
+  title: { absolute: "Medical Disclaimer | Dentalkrafts Gurgaon" },
   description:
-    "The content on the Dental Krafts website is general information, not personal medical advice. Please see a dentist for your own condition.",
+    "The content on the Dentalkrafts website is general information, not personal medical advice. Please see a dentist for your own condition.",
   alternates: { canonical: "/medical-disclaimer" },
 };
 

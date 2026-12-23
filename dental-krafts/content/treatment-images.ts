@@ -4,7 +4,7 @@ const T = (f: string, alt: string) => ({ src: `/images/treatments/${f}.webp`, al
 
 export const treatmentImages: Record<string, { src: string; alt: string }[]> = {
   "root-canal-treatment": [
-    T("rct_root-canal-treatment-banner", "Root canal treatment at Dental Krafts, Gurgaon"),
+    T("rct_root-canal-treatment-banner", "Root canal treatment at Dentalkrafts, Gurgaon"),
     T("rct_root-canal-treatment-gurgaon", "Root canal treatment in Gurgaon"),
     T("rct_signs-you-need-a-root", "Signs you may need a root canal"),
     T("rct_causes-of-root-canal", "What causes the need for a root canal"),
@@ -14,7 +14,7 @@ export const treatmentImages: Record<string, { src: string; alt: string }[]> = {
     T("rool-canal-treatment", "Root canal treatment"),
   ],
   "dental-implants": [
-    T("dental-implants-banner", "Dental implants at Dental Krafts, Gurgaon"),
+    T("dental-implants-banner", "Dental implants at Dentalkrafts, Gurgaon"),
     T("dental-implants-gurgaon", "Dental implants in Gurgaon"),
     T("types-of-dental-implants", "Types of dental implants"),
     T("why-is-dental-implant", "Why a dental implant replaces a missing tooth best"),
@@ -32,7 +32,7 @@ export const treatmentImages: Record<string, { src: string; alt: string }[]> = {
     T("replace-missing-teeth", "Replacing missing teeth"),
   ],
   "dental-crowns": [
-    T("dental-crowns-banner", "Dental crowns at Dental Krafts, Gurgaon"),
+    T("dental-crowns-banner", "Dental crowns at Dentalkrafts, Gurgaon"),
     T("dental-crowns-in-gurgaon", "Dental crowns in Gurgaon"),
     T("types-of-dental-crowns", "Types of dental crowns"),
     T("need-a-dental-crown", "When you need a dental crown"),
@@ -42,12 +42,12 @@ export const treatmentImages: Record<string, { src: string; alt: string }[]> = {
     T("dental-crowns", "Ceramic dental crowns"),
   ],
   "smile-makeover": [
-    T("smile-makeover-banner", "Smile makeover at Dental Krafts, Gurgaon"),
+    T("smile-makeover-banner", "Smile makeover at Dentalkrafts, Gurgaon"),
     T("smile-makeover-in-gurgaon", "Smile makeover in Gurgaon"),
     T("real-need", "Planning what your smile really needs"),
   ],
   "cosmetic-dentistry": [
-    T("cosmetic-dentist-banner", "Cosmetic dentistry at Dental Krafts, Gurgaon"),
+    T("cosmetic-dentist-banner", "Cosmetic dentistry at Dentalkrafts, Gurgaon"),
     T("cosmetic-dentist-in-gurgaon", "A cosmetic dentist in Gurgaon"),
     T("cosmetic-dentistry", "Cosmetic dentistry treatments"),
   ],
@@ -56,25 +56,25 @@ export const treatmentImages: Record<string, { src: string; alt: string }[]> = {
     T("cosmetic-dentistry", "Cosmetic dentistry treatments"),
   ],
   invisalign: [
-    T("invisalign-banner", "Invisalign clear aligners at Dental Krafts"),
+    T("invisalign-banner", "Invisalign clear aligners at Dentalkrafts"),
     T("what-problems-can-invisalign", "The problems clear aligners can fix"),
     T("invisalign-or-toothache", "Clear aligners versus leaving crooked teeth"),
     T("best-invisible-aligners", "Invisible aligners for teens and adults"),
   ],
   "teeth-braces": [
-    T("teeth-braces-banner", "Teeth braces at Dental Krafts, Gurgaon"),
+    T("teeth-braces-banner", "Teeth braces at Dentalkrafts, Gurgaon"),
     T("teeth-braces-in-gurgaon", "Teeth braces in Gurgaon"),
-    T("why-choose-our-braces", "Why choose braces at Dental Krafts"),
+    T("why-choose-our-braces", "Why choose braces at Dentalkrafts"),
   ],
   "teeth-whitening": [
-    T("teeth-whitening-banner", "Teeth whitening at Dental Krafts, Gurgaon"),
+    T("teeth-whitening-banner", "Teeth whitening at Dentalkrafts, Gurgaon"),
     T("teeth-whitening-in-gurgaon", "Teeth whitening in Gurgaon"),
     T("teeth-whitening-options", "Professional teeth whitening options"),
     T("in-office-vs-at-home-teeth", "In-office versus at-home whitening"),
     T("why-do-teeth-get", "Why teeth get stained"),
   ],
   "pediatric-dentist": [
-    T("kids-dentist-banner", "A kids' dentist at Dental Krafts, Gurgaon"),
+    T("kids-dentist-banner", "A kids' dentist at Dentalkrafts, Gurgaon"),
     T("kids-dentist-in-gurgaon", "A kids' dentist in Gurgaon"),
     T("paediatric-dentist-banner", "A specialist paediatric dentist"),
     T("expert-in-pediatric", "An expert in pediatric dentistry"),
@@ -89,7 +89,7 @@ export const treatmentImages: Record<string, { src: string; alt: string }[]> = {
     T("teeth-cleaning", "Professional teeth cleaning"),
   ],
   "general-dentistry": [
-    T("why-dental-krafts", "Why families choose Dental Krafts"),
-    T("connect-with-dental-krafts", "Connect with Dental Krafts"),
+    T("why-dental-krafts", "Why families choose Dentalkrafts"),
+    T("connect-with-dental-krafts", "Connect with Dentalkrafts"),
   ],
 };

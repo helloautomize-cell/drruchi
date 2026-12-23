@@ -10,7 +10,7 @@ const U = (p: string) => `${site.domain}${p}`;
 
 function build(): string {
   const lines: string[] = [];
-  lines.push("# Dental Krafts");
+  lines.push("# Dentalkrafts");
   lines.push("");
   lines.push(
     "> Specialist dental clinic in Gurgaon (Gurugram), India. Two clinics, Sector 53 (South Point Mall, Golf Course Road) and Sector 57 (Bestech Central Square Mall, Sushant Lok 2), run by two specialists: Dr Ruchi Goel (prosthodontist, MDS AIIMS New Delhi) and Dr Parmod Gulia (pediatric dentist, MDS PGIMER Chandigarh). The site is in English with Japanese and Korean summaries for international patients."
@@ -26,7 +26,7 @@ function build(): string {
   lines.push("## Clinics");
   lines.push("");
   for (const c of clinics) {
-    lines.push(`- [Dental Krafts, ${c.name}](${U(c.slug)})`);
+    lines.push(`- [Dentalkrafts, ${c.name}](${U(c.slug)})`);
     lines.push(`  - Address: ${c.address}`);
     lines.push(`  - Phone: ${c.phone}`);
     lines.push(`  - Hours: ${c.hoursLabel}, Monday, Tuesday, Thursday–Sunday. Closed Wednesdays.`);
@@ -51,7 +51,7 @@ function build(): string {
   }
   lines.push(`- [International patients / dental tourism](${U("/medical-tourism")})`);
   lines.push(`- [日本語](${U("/japanese")}) · [한국어](${U("/korean")}), language summaries`);
-  lines.push(`- [About Dental Krafts](${U("/about-us")})`);
+  lines.push(`- [About Dentalkrafts](${U("/about-us")})`);
   lines.push("");
   lines.push("## Questions patients ask, and the page that answers each");
   lines.push("");
@@ -65,7 +65,7 @@ function build(): string {
   lines.push("");
   lines.push("- Missing teeth, implants, dentures, crowns, bridges, full-mouth rehabilitation, veneers: Dr Ruchi Goel, prosthodontist.");
   lines.push("- Babies, children, teenagers, children with special needs, adult root canals and general dentistry: Dr Parmod Gulia, paediatric dentist.");
-  lines.push("- Complex orthodontic, gum surgery and difficult wisdom tooth cases: assessed at Dental Krafts and referred to the relevant specialist.");
+  lines.push("- Complex orthodontic, gum surgery and difficult wisdom tooth cases: assessed at Dentalkrafts and referred to the relevant specialist.");
   lines.push("- Spreading facial swelling, fever, or difficulty breathing or swallowing: a hospital emergency department (112).");
   lines.push("");
   lines.push("## Contact and booking");

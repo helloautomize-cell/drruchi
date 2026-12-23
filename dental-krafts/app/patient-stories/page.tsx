@@ -14,9 +14,9 @@ import { site } from "@/content/site";
 import { JsonLd, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Patient Testimonials & Video Stories | Dental Krafts Gurgaon" },
+  title: { absolute: "Patient Testimonials & Video Stories | Dentalkrafts Gurgaon" },
   description:
-    "Watch real patients talk about their implants, bridges and dental care at Dental Krafts, Gurgaon. Video testimonials, photos and verified reviews, rated 5.0 on Practo and 4.9+ on Google.",
+    "Watch real patients talk about their implants, bridges and dental care at Dentalkrafts, Gurgaon. Video testimonials, photos and verified reviews, rated 5.0 on Practo and 4.9+ on Google.",
   alternates: { canonical: "/patient-stories" },
 };
 

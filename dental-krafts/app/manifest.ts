@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Dental Krafts, Dentists in Gurgaon",
-    short_name: "Dental Krafts",
+    name: "Dentalkrafts, Dentists in Gurgaon",
+    short_name: "Dentalkrafts",
     description: "Specialist dental clinic in Gurgaon. Two clinics in Sector 53 and Sector 57, run by Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER).",
     start_url: "/",
     display: "standalone",

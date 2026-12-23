@@ -66,7 +66,7 @@ export const testimonials: Testimonial[] = [
     headline: "Very gentle, very thorough, outstanding quality.",
     quote: "Very gentle, very thorough, and very good quality. I recommend many medical tourists do this, because the quality here is outstanding.",
     story:
-      "He travelled from the United States to India for dental care, chose Dental Krafts after reading about the dentists' training online, and recommends it to other medical tourists.",
+      "He travelled from the United States to India for dental care, chose Dentalkrafts after reading about the dentists' training online, and recommends it to other medical tourists.",
     transcript: [
       "My testimonial: very gentle, very thorough, and it was very good quality, honestly.",
       "I came to India primarily to get very, very good quality dental health care.",
@@ -106,7 +106,7 @@ export const testimonials: Testimonial[] = [
 
 /** Photos patients took with the doctors after their visit (consent given). */
 export const tmPhotos = [
-  { src: "/images/testimonials/photo-family-dr-ruchi.webp", w: 1600, h: 1200, alt: "A family with Dr Ruchi Goel at the Dental Krafts reception", cap: "A family visit, with Dr Ruchi Goel" },
+  { src: "/images/testimonials/photo-family-dr-ruchi.webp", w: 1600, h: 1200, alt: "A family with Dr Ruchi Goel at the Dentalkrafts reception", cap: "A family visit, with Dr Ruchi Goel" },
   { src: "/images/testimonials/photo-imtiyaz-ahmed-dr-ruchi.webp", w: 1050, h: 1400, alt: "Imtiyaz Ahmed with Dr Ruchi Goel after his treatment", cap: "Imtiyaz Ahmed with Dr Ruchi Goel" },
   { src: "/images/testimonials/photo-patient-dr-ruchi-reception.webp", w: 1050, h: 1400, alt: "A patient with Dr Ruchi Goel at the clinic reception", cap: "At the front desk, with Dr Ruchi Goel" },
   { src: "/images/testimonials/photo-imtiyaz-ahmed-dr-ruchi-2.webp", w: 1050, h: 1400, alt: "Imtiyaz Ahmed and Dr Ruchi Goel at the clinic", cap: "Imtiyaz Ahmed, after his second opinion" },

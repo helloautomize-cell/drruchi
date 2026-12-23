@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const cat = GUIDE_CATEGORIES.find((c) => c.slug === category);
   if (!cat) notFound();
   return {
-    title: { absolute: `${cat.name} | Patient Guides | Dental Krafts` },
-    description: `Plain-language dental guides on ${cat.name.toLowerCase()}, written and reviewed by the specialists at Dental Krafts, Gurgaon.`,
+    title: { absolute: `${cat.name} | Patient Guides | Dentalkrafts` },
+    description: `Plain-language dental guides on ${cat.name.toLowerCase()}, written and reviewed by the specialists at Dentalkrafts, Gurgaon.`,
     alternates: { canonical: `/guides/category/${cat.slug}` },
   };
 }

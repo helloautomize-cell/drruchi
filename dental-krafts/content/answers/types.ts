@@ -66,7 +66,7 @@ export const table = (caption: string, cols: string[], rows: string[][]): GuideB
 
 /** Emergency wording used on pain and swelling pages. */
 export const URGENT =
-  "Go to a hospital emergency department now, or call 112, if facial swelling is spreading, you have a fever with swelling, or you find it hard to breathe, swallow or open your mouth. The same applies after a head or jaw injury. For other dental problems during clinic hours, call Dental Krafts: Sector 53 on +91 98104 48720 or Sector 57 on +91 95992 52018. Both clinics are closed on Wednesdays.";
+  "Go to a hospital emergency department now, or call 112, if facial swelling is spreading, you have a fever with swelling, or you find it hard to breathe, swallow or open your mouth. The same applies after a head or jaw injury. For other dental problems during clinic hours, call Dentalkrafts: Sector 53 on +91 98104 48720 or Sector 57 on +91 95992 52018. Both clinics are closed on Wednesdays.";
 
 /** Shared sources. */
 export const SRC = {

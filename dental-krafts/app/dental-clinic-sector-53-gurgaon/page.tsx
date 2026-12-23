@@ -12,8 +12,8 @@ import { site } from "@/content/site";
 import { JsonLd, breadcrumb } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dentist in Sector 53, Golf Course Road | Dental Krafts" },
-  description: "Dental Krafts Sector 53, DSP-211, 2nd Floor, South Point Mall, Golf Course Road. AIIMS & PGIMER dentists. Open 10 am–8 pm, closed Wed. Call +91 98104 48720.",
+  title: { absolute: "Dentist in Sector 53, Golf Course Road | Dentalkrafts" },
+  description: "Dentalkrafts Sector 53, DSP-211, 2nd Floor, South Point Mall, Golf Course Road. AIIMS & PGIMER dentists. Open 10 am–8 pm, closed Wed. Call +91 98104 48720.",
   alternates: { canonical: "/dental-clinic-sector-53-gurgaon" },
 };
 
@@ -49,7 +49,7 @@ export default function Sector53() {
         <div>
           <nav className="crumb" aria-label="Breadcrumb"><Link href="/">Home</Link><i>/</i><span>Clinics</span><i>/</i><span>Sector 53</span></nav>
           <Eb>South Point Mall · DLF Phase 5</Eb>
-          <h1 className="d h1m">Dental Krafts, <em>Sector 53</em></h1>
+          <h1 className="d h1m">Dentalkrafts, <em>Sector 53</em></h1>
           <p className="sub">On the 2nd floor of South Point Mall, DLF Phase 5. Specialist dental care, five minutes off Golf Course Road.</p>
         </div>
         <aside className="info">

@@ -186,7 +186,7 @@ export function BookingV5() {
   return (
     <div className="dk5-bk" data-r>
       <aside className="dk5-side">
-        <figure><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/clinic/reception-modern.webp" width={1200} height={1499} alt="The Dental Krafts reception" /></figure>
+        <figure><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/clinic/reception-modern.webp" width={1200} height={1499} alt="The Dentalkrafts reception" /></figure>
         <div className="dk5-inf">
           <p className="k">Prefer to talk?</p>
           {clinics.map((c) => (
@@ -222,7 +222,7 @@ export function BookingV5() {
             </fieldset>
             <input className="hp" tabIndex={-1} autoComplete="off" aria-hidden="true" value={hp} onChange={(e) => setHp(e.target.value)} />
             <div className="dk5-go">
-              <p className="fine">By sending this, you agree Dental Krafts may contact you about your enquiry. See our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
+              <p className="fine">By sending this, you agree Dentalkrafts may contact you about your enquiry. See our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
               <p className="err" role="alert">{err}</p>
               <div className="dk5-bt">
                 <button className="btn btn-wa" type="submit"><Icon name="whatsapp" cls="ic ic-sm" /> Send on WhatsApp</button>
@@ -348,7 +348,7 @@ export function BookingForm({ presetClinic, presetDoctor, presetConcern }: { pre
           <input className="hp" tabIndex={-1} autoComplete="off" aria-hidden="true" value={hp} onChange={(e) => setHp(e.target.value)} />
           <p className="err" role="alert" aria-live="polite">{err}</p>
           <div className="foot">
-            <p>By sending this, you agree Dental Krafts may contact you about your enquiry. See our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
+            <p>By sending this, you agree Dentalkrafts may contact you about your enquiry. See our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
             <div className="row" style={{ margin: 0 }}>
               <button className="btn btn-wa" type="submit"><Icon name="whatsapp" cls="ic ic-sm" /> Send on WhatsApp</button>
             </div>

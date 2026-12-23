@@ -4,9 +4,9 @@ import { Icon } from "@/components/icons";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Terms and Conditions | Dental Krafts Gurgaon" },
+  title: { absolute: "Terms and Conditions | Dentalkrafts Gurgaon" },
   description:
-    "Review Dental Krafts' Terms and Conditions for our services, appointment policies, payment details, and responsibilities. Contact us for more information.",
+    "Review Dentalkrafts' Terms and Conditions for our services, appointment policies, payment details, and responsibilities. Contact us for more information.",
   alternates: { canonical: "/terms-conditions" },
 };
 
@@ -19,7 +19,7 @@ export default function TermsConditions() {
           <div>
             <span className="eyebrow"><Icon name="receipt" cls="ic ic-sm" /> Legal</span>
             <h1 className="d">Terms and <em>Conditions</em></h1>
-            <p className="sub">Welcome to Dental Krafts. By using our services, you agree to these terms and conditions. If you have any questions or concerns, feel free to reach out to us.</p>
+            <p className="sub">Welcome to Dentalkrafts. By using our services, you agree to these terms and conditions. If you have any questions or concerns, feel free to reach out to us.</p>
           </div>
         </div>
       </div></section>
@@ -27,7 +27,7 @@ export default function TermsConditions() {
       <section className="sp"><div className="wrap">
         <div className="prose" style={{ maxWidth: "76ch" }}>
           <h2>1. Our services</h2>
-          <p>At Dental Krafts, we offer a variety of dental services, from routine check-ups to specialised treatments. Our goal is to provide care that's tailored to your needs.</p>
+          <p>At Dentalkrafts, we offer a variety of dental services, from routine check-ups to specialised treatments. Our goal is to provide care that's tailored to your needs.</p>
 
           <h2>2. Appointments</h2>
           <ul>
@@ -55,11 +55,11 @@ export default function TermsConditions() {
           <h2>6. Liability</h2>
           <ul>
             <li><b>Results:</b> while we aim to provide the best care, we can't guarantee specific outcomes or results from any treatment.</li>
-            <li><b>Limitations:</b> Dental Krafts isn't responsible for any indirect or unexpected damages that might arise from using our services or information provided.</li>
+            <li><b>Limitations:</b> Dentalkrafts isn't responsible for any indirect or unexpected damages that might arise from using our services or information provided.</li>
           </ul>
 
           <h2>7. Intellectual property</h2>
-          <p>All content on our website, including text, images, and logos, belongs to Dental Krafts or its licensors and is protected by copyright and trademark laws. Unauthorized use of this content is prohibited.</p>
+          <p>All content on our website, including text, images, and logos, belongs to Dentalkrafts or its licensors and is protected by copyright and trademark laws. Unauthorized use of this content is prohibited.</p>
 
           <h2>8. Contact us</h2>
           <p>If you have any questions or need further information, please contact us:</p>

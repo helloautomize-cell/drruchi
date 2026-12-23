@@ -19,7 +19,7 @@ import { ratings } from "@/data/ratings";
 import { googleReviews } from "@/data/google-reviews";
 
 export const metadata: Metadata = {
-  title: { absolute: "Dental Clinic in Gurgaon, Sector 53 & 57 | Dental Krafts" },
+  title: { absolute: "Dental Clinic in Gurgaon, Sector 53 & 57 | Dentalkrafts" },
   description: "Dentists in Gurgaon at Sector 53 (Golf Course Road) and Sector 57 (Sushant Lok 2). Implants, root canals and kids' dentistry. Rated 5.0 on Practo.",
   alternates: { canonical: "/", languages: { "en-IN": "/", ja: "/japanese", ko: "/korean", "x-default": "/" } },
 };
@@ -62,7 +62,7 @@ const AWARDS = [
   ["awards/national-achievers-2025-gulshan-grover-1.webp", "Honoured at the National Achievers Award 2025 by Gulshan Grover"],
   ["awards/national-achievers-2025-backdrop.webp", "National Achievers Award 2025"],
   ["awards/national-achievers-2025-gulshan-grover-2.webp", "On stage at the National Achievers Award 2025, Delhi"],
-  ["awards/with-singer-king.webp", "With the singer King at Dental Krafts"],
+  ["awards/with-singer-king.webp", "With the singer King at Dentalkrafts"],
   ["awards/with-jj-communication.webp", "With JJ Communication"],
   ["awards/national-achievers-2025-mahima-chaudhry.webp", "Honoured at the National Achievers Award 2025 by Mahima Chaudhry"],
   ["awards/national-achievers-2025-vindu-dara-singh.webp", "With Vindu Dara Singh at the National Achievers Award 2025"],
@@ -87,13 +87,13 @@ const TCARDS: { t: string; p: string; img: string; alt: string; who: "ruchi" | "
 ];
 
 const MOSAIC: { cls: string; src: string; alt: string; cap: string }[] = [
-  { cls: "a", src: "/images/clinic/clinic-kids-colourful.webp", alt: "A colourful treatment room at Dental Krafts", cap: "Inside the clinic" },
+  { cls: "a", src: "/images/clinic/clinic-kids-colourful.webp", alt: "A colourful treatment room at Dentalkrafts", cap: "Inside the clinic" },
   { cls: "b", src: "/images/clinic/clinic-kids-cheerful.webp", alt: "The children's treatment room with a painted mural", cap: "The children's room" },
-  { cls: "c", src: "/images/clinic/clinic-mint.webp", alt: "A mint-green treatment room at Dental Krafts", cap: "Treatment room" },
-  { cls: "d", src: "/images/clinic/clinic-mallfront.webp", alt: "Dental Krafts storefront at South Point Mall", cap: "South Point Mall, Golf Course Road" },
-  { cls: "e", src: "/images/clinic/clinic-reception-2.webp", alt: "The Dental Krafts reception lounge", cap: "Reception" },
-  { cls: "f", src: "/images/clinic/reception-modern.webp", alt: "The Dental Krafts front desk", cap: "Front desk" },
-  { cls: "g", src: "/images/clinic/clinic-reception-gold.webp", alt: "The gold-accented Dental Krafts reception", cap: "Reception, Sector 53" },
+  { cls: "c", src: "/images/clinic/clinic-mint.webp", alt: "A mint-green treatment room at Dentalkrafts", cap: "Treatment room" },
+  { cls: "d", src: "/images/clinic/clinic-mallfront.webp", alt: "Dentalkrafts storefront at South Point Mall", cap: "South Point Mall, Golf Course Road" },
+  { cls: "e", src: "/images/clinic/clinic-reception-2.webp", alt: "The Dentalkrafts reception lounge", cap: "Reception" },
+  { cls: "f", src: "/images/clinic/reception-modern.webp", alt: "The Dentalkrafts front desk", cap: "Front desk" },
+  { cls: "g", src: "/images/clinic/clinic-reception-gold.webp", alt: "The gold-accented Dentalkrafts reception", cap: "Reception, Sector 53" },
 ];
 
 const HOME_LD = [
@@ -106,7 +106,7 @@ export default function Home() {
   return (
     <>
       {/* 1 · Hero */}
-      <section className="dk5-hero" aria-label="Dental Krafts">
+      <section className="dk5-hero" aria-label="Dentalkrafts">
         <div className="wrap dk5-g">
           <Eb r>AIIMS New Delhi · PGIMER Chandigarh</Eb>
           <div className="dk5-txt">
@@ -153,7 +153,7 @@ export default function Home() {
         </div>
         <div className="dk5-docs">
           <article className="dk5-doc" data-r>
-            <figure className="ph" data-unveil><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/v5/doc-ruchi-clinic.webp" width={1536} height={1024} alt="Dr Ruchi Goel at the Dental Krafts clinic" /></figure>
+            <figure className="ph" data-unveil><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/v5/doc-ruchi-clinic.webp" width={1536} height={1024} alt="Dr Ruchi Goel at the Dentalkrafts clinic" /></figure>
             <p className="role">Prosthodontist</p>
             <h3 className="d nm">Dr Ruchi Goel</h3>
             <p className="cred">BDS · MDS Prosthodontics, AIIMS New Delhi</p>
@@ -170,7 +170,7 @@ export default function Home() {
             </div>
           </article>
           <article className="dk5-doc" data-r>
-            <figure className="ph" data-unveil><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/v5/doc-parmod-clinic.webp" width={1536} height={1024} alt="Dr Parmod Gulia at the Dental Krafts clinic" /></figure>
+            <figure className="ph" data-unveil><Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/v5/doc-parmod-clinic.webp" width={1536} height={1024} alt="Dr Parmod Gulia at the Dentalkrafts clinic" /></figure>
             <p className="role">Pediatric &amp; preventive dentist</p>
             <h3 className="d nm">Dr Parmod Gulia</h3>
             <p className="cred">BDS · MDS Pedodontics, PGIMER Chandigarh</p>
@@ -188,7 +188,7 @@ export default function Home() {
           </article>
         </div>
         <div className="dk5-together" data-r>
-          <Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/v5/doctors-together-new.webp" width={800} height={533} alt="Dr Parmod Gulia and Dr Ruchi Goel at Dental Krafts" />
+          <Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" decoding="async" src="/images/v5/doctors-together-new.webp" width={800} height={533} alt="Dr Parmod Gulia and Dr Ruchi Goel at Dentalkrafts" />
           <p><b>Not sure who to see?</b> Book with either. If you need the other specialist, they'll join you in the same visit.</p>
           <a className="btn btn-wa btn-sm" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" />Ask on WhatsApp</a>
         </div>
@@ -237,7 +237,7 @@ export default function Home() {
       {/* 6 · Inside the clinic */}
       <section className="sec" id="inside"><div className="wrap">
         <div className="sh">
-          <Eb>Inside Dental Krafts</Eb>
+          <Eb>Inside Dentalkrafts</Eb>
           <h2 className="d h2" data-split>Two clinics you'll be glad to <em>walk into</em>.</h2>
           <p className="lead" data-r data-delay="180">Bright rooms, a children's room with its own mural, and instruments sterilised and sealed for every patient. Both clinics are in malls with lifts and parking.</p>
         </div>
@@ -257,7 +257,7 @@ export default function Home() {
         </div>
         <VisitWaterfall steps={STEPS} />
         <div className="promise" data-r>
-          <Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" src="/images/clinic/reception-lounge.webp" width={1128} height={758} alt="The Dental Krafts reception" />
+          <Image sizes="(max-width: 768px) 100vw, 760px" loading="lazy" src="/images/clinic/reception-lounge.webp" width={1128} height={758} alt="The Dentalkrafts reception" />
           <blockquote>“They only suggested what was truly needed and explained every option before treatment.”<cite>Dewesh Kumar, aligners and implants · Verified on Practo</cite></blockquote>
         </div>
       </div></section>

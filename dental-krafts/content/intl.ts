@@ -18,7 +18,7 @@ export const intlPages: IntlPage[] = [
   {
     lang: "ja",
     htmlLang: "ja",
-    metaTitle: "グルグラム（グルガオン）の歯科医院｜Dental Krafts デンタルクラフツ",
+    metaTitle: "グルグラム（グルガオン）の歯科医院｜Dentalkrafts デンタルクラフツ",
     metaDesc:
       "グルグラム（グルガオン）セクター53・セクター57の歯科医院。AIIMS・PGIMER出身のRuchi Goel医師とParmod Gulia医師が、予防歯科からインプラント・小児歯科まで対応します。",
     eyebrow: "セクター53・セクター57",
@@ -149,7 +149,7 @@ export const intlPages: IntlPage[] = [
   {
     lang: "ko",
     htmlLang: "ko",
-    metaTitle: "구르가온(구루그람) 치과｜Dental Krafts 덴탈크래프츠",
+    metaTitle: "구르가온(구루그람) 치과｜Dentalkrafts 덴탈크래프츠",
     metaDesc:
       "인도 구르가온 섹터 53·섹터 57의 치과. AIIMS·PGIMER 출신의 Ruchi Goel 원장과 Parmod Gulia 원장이 예방 진료부터 임플란트, 소아치과까지 진료합니다.",
     eyebrow: "섹터 53 · 섹터 57",

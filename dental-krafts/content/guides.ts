@@ -23,11 +23,16 @@ export type Guide = {
 };
 
 import { DECEMBER_GUIDES_1 } from "./guides-december-1";
+import { DECEMBER_GUIDES_1B } from "./guides-december-1b";
 import { DECEMBER_GUIDES_2 } from "./guides-december-2";
 import { DECEMBER_GUIDES_3 } from "./guides-december-3";
 import { DECEMBER_GUIDES_4 } from "./guides-december-4";
 import { DECEMBER_GUIDES_5 } from "./guides-december-5";
 import { DECEMBER_GUIDES_6 } from "./guides-december-6";
+import { DECEMBER_GUIDES_7 } from "./guides-december-7";
+import { DECEMBER_GUIDES_8 } from "./guides-december-8";
+import { DECEMBER_GUIDES_9 } from "./guides-december-9";
+import { DECEMBER_GUIDES_10 } from "./guides-december-10";
 
 export const SITE = "https://www.dentalkrafts.com";
 
@@ -96,7 +101,7 @@ export const GUIDES: Guide[] = [
     "slug": "child-first-dental-visit",
     "category": "kids-teeth",
     "title": "When Should Your Child First See a Dentist?",
-    "seoTitle": "When Should Your Child First See a Dentist? | Dental Krafts",
+    "seoTitle": "When Should Your Child First See a Dentist? | Dentalkrafts",
     "dek": "By the first birthday, or once the first tooth shows. A pediatric dentist explains why the visit is so early and what actually happens in the chair.",
     "excerpt": "By the first birthday, or once the first tooth shows. Here is why the visit is so early, and what actually happens.",
     "author": "parmod",
@@ -161,7 +166,7 @@ export const GUIDES: Guide[] = [
       {
         "type": "figure",
         "src": "/images/guides/kids-operatory.webp",
-        "caption": "A children's treatment room at Dental Krafts, painted so the first visit feels like play.",
+        "caption": "A children's treatment room at Dentalkrafts, painted so the first visit feels like play.",
         "alt": "Children's dental treatment room with a colourful wall mural"
       },
       {
@@ -301,7 +306,7 @@ export const GUIDES: Guide[] = [
     "slug": "dental-implant-vs-bridge",
     "category": "implants-and-missing-teeth",
     "title": "Dental Implant or Bridge: Which Is Right for a Missing Tooth?",
-    "seoTitle": "Implant vs Bridge: Which Is Right for You? | Dental Krafts",
+    "seoTitle": "Implant vs Bridge: Which Is Right for You? | Dentalkrafts",
     "dek": "An implant replaces the root as well as the tooth. A bridge borrows support from the teeth on either side. Here is how a prosthodontist weighs the two.",
     "excerpt": "An implant replaces the root as well as the tooth; a bridge leans on its neighbours. How a prosthodontist decides.",
     "author": "ruchi",
@@ -450,7 +455,7 @@ export const GUIDES: Guide[] = [
       {
         "type": "h2",
         "id": "how-we-decide",
-        "text": "How we decide at Dental Krafts"
+        "text": "How we decide at Dentalkrafts"
       },
       {
         "type": "p",
@@ -519,11 +524,16 @@ export const GUIDES: Guide[] = [
     "wordCount": 1103
   },
   ...DECEMBER_GUIDES_1,
+  ...DECEMBER_GUIDES_1B,
   ...DECEMBER_GUIDES_2,
   ...DECEMBER_GUIDES_3,
   ...DECEMBER_GUIDES_4,
   ...DECEMBER_GUIDES_5,
   ...DECEMBER_GUIDES_6,
+  ...DECEMBER_GUIDES_7,
+  ...DECEMBER_GUIDES_8,
+  ...DECEMBER_GUIDES_9,
+  ...DECEMBER_GUIDES_10,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);

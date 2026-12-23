@@ -5,9 +5,9 @@ import { Icon } from "@/components/icons";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "About Dental Krafts | Specialist Dental Practice in Gurgaon" },
+  title: { absolute: "About Dentalkrafts | Specialist Dental Practice in Gurgaon" },
   description:
-    "Dental Krafts was founded by two specialists, Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER). Our story, our values and two clinics in Gurgaon.",
+    "Dentalkrafts was founded by two specialists, Dr Ruchi Goel (AIIMS) and Dr Parmod Gulia (PGIMER). Our story, our values and two clinics in Gurgaon.",
   alternates: { canonical: "/about-us" },
 };
 
@@ -42,7 +42,7 @@ export default function AboutUs() {
         <div className="crumb"><Link href="/">Home</Link> / About us</div>
         <div className="g">
           <div>
-            <span className="eyebrow"><Icon name="heart" cls="ic ic-sm" /> About Dental Krafts</span>
+            <span className="eyebrow"><Icon name="heart" cls="ic ic-sm" /> About Dentalkrafts</span>
             <h1 className="d">Two residents, <em>one idea.</em></h1>
             <p className="sub">A practice where specialists see you themselves, where you see your X-rays and your options before anything begins, and where children get a children's dentist.</p>
             <div className="cta">
@@ -60,11 +60,11 @@ export default function AboutUs() {
           <h2 className="d h2">From hospital corridors <em>to Gurgaon.</em></h2>
           <div className="prose">
             <p>Dr Ruchi Goel and Dr Parmod Gulia met as young dentists in the corridors of India's top medical institutes: PGIMER Chandigarh, PGIMS Rohtak and AIIMS New Delhi. They spent years in hospital clinics where the most complex cases came, learning from teachers who explained everything to patients before touching a tooth.</p>
-            <p>They brought that way of working to Gurgaon and started Dental Krafts: a practice where specialists see you themselves, where you see your X-rays and your options before anything begins, and where children get a children's dentist.</p>
-            <p>Today Dental Krafts has two clinics, on Golf Course Road and in Sushant Lok 2. More than 1,000 patients have written about us on Practo, and many families have been coming for over a decade.</p>
+            <p>They brought that way of working to Gurgaon and started Dentalkrafts: a practice where specialists see you themselves, where you see your X-rays and your options before anything begins, and where children get a children's dentist.</p>
+            <p>Today Dentalkrafts has two clinics, on Golf Course Road and in Sushant Lok 2. More than 1,000 patients have written about us on Practo, and many families have been coming for over a decade.</p>
           </div>
         </div>
-        <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/clinic/reception-lounge-wide.webp" width={1128} height={624} alt="The Dental Krafts reception lounge" loading="lazy" /></div>
+        <div className="ph"><Image sizes="(max-width: 768px) 100vw, 760px" src="/images/clinic/reception-lounge-wide.webp" width={1128} height={624} alt="The Dentalkrafts reception lounge" loading="lazy" /></div>
       </div></section>
 
       {/* Values */}
@@ -97,7 +97,7 @@ export default function AboutUs() {
       <section className="sp" style={{ paddingTop: 0 }}><div className="wrap two">
         <div>
           <span className="eyebrow">The practice in numbers</span>
-          <h2 className="d h2">Dental Krafts, <em>at a glance.</em></h2>
+          <h2 className="d h2">Dentalkrafts, <em>at a glance.</em></h2>
         </div>
         <div className="prose">
           <dl className="wk" style={{ margin: 0 }}>

@@ -47,7 +47,7 @@ export function SiteHeader({ active }: { active?: string }) {
         <nav className="lang" aria-label="Language"><a href="/" aria-current="true">EN</a><Link href="/japanese" lang="ja">日本語</Link><Link href="/korean" lang="ko">한국어</Link></nav>
       </div></div>
       <header className={`hd${sc ? " sc" : ""}`}><div className="wrap">
-        <Link className="logo" href="/" aria-label="Dental Krafts home"><img src="/images/brand/dk-logo-colour.svg" alt="Dental Krafts" width={116} height={50} /></Link>
+        <Link className="logo" href="/" aria-label="Dentalkrafts home"><img src="/images/brand/dk-logo-colour.svg" alt="Dentalkrafts" width={116} height={50} /></Link>
         <nav className="nav" aria-label="Main">
           {nav.map(([l, h]) => <Link key={l} href={h}>{l}</Link>)}
         </nav>
