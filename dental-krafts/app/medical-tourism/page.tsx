@@ -3,12 +3,11 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { QA, Eb } from "@/components/bits";
 import { Icon } from "@/components/icons";
+import { ReelCard } from "@/components/media";
 import { clinics } from "@/content/clinics";
 import { site } from "@/content/site";
 import { JsonLd, ID, LAST_REVIEWED, faqPage, breadcrumb } from "@/lib/schema";
 import { waUrl } from "@/lib/whatsapp";
-import { TmFeature } from "@/components/testimonials";
-import { testimonialsFor } from "@/content/testimonials";
 
 const META_TITLE = "Dental Tourism in India | Dental Care | Dentalkrafts";
 const META_DESC = "Visiting Delhi NCR? Get your X-rays reviewed before you travel, a written plan and specialist care from AIIMS and PGIMER-trained dentists at two clinics in Gurgaon.";
@@ -77,7 +76,25 @@ const CLINIC_IMGS: Record<string, { img: string; alt: string }> = {
   sector57: { img: "sector-57-operatory.webp", alt: "Treatment room at Dentalkrafts Sector 57" },
 };
 
+const US_STORY = {
+  file: "reel-09-patient-story.mp4",
+  title: "A patient from the US on his dental treatment",
+  who: "Video story · 1 min",
+};
+
 const LD = [
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: `${US_STORY.title} at Dentalkrafts`,
+    description: "A patient who travelled from the United States to Gurgaon for dental treatment at Dentalkrafts talks about his visit. Shared with his permission.",
+    thumbnailUrl: `${site.domain}/images/reels/reel-09-patient-story.webp`,
+    contentUrl: `${site.domain}/videos/${US_STORY.file}`,
+    uploadDate: "2026-12-23",
+    duration: "PT60S",
+    inLanguage: "en",
+    publisher: { "@id": ID.org },
+  },
   faqPage(FAQS.map(([q, a]) => ({ q, a }))),
   breadcrumb([["Home", "/"], ["Dental tourism", "/medical-tourism"]]),
   {
@@ -143,6 +160,22 @@ export default function MedicalTourism() {
         </div>
       </div></section>
 
+      {/* 2.5 · A visitor's story */}
+      <section className="sec"><div className="wrap">
+        <div className="two mt-vs">
+          <div className="mt-vs-v"><ReelCard reel={US_STORY} /></div>
+          <div>
+            <Eb>A visitor&apos;s story</Eb>
+            <h2 className="d h2" data-split>From the US, <em>in his own words.</em></h2>
+            <p className="lead" data-r data-delay="140">A patient who travelled from the United States for his dental treatment with us talks about his visit. Shared with his permission.</p>
+            <div className="row" style={{ marginTop: 22 }}>
+              <a className="btn btn-wa" href={WA_PLAN}><Icon name="whatsapp" cls="ic ic-sm" /> Plan your visit</a>
+              <Link className="btn btn-s" href="/patient-stories">More patient stories</Link>
+            </div>
+          </div>
+        </div>
+      </div></section>
+
       {/* 3 · Four-step journey */}
       <section className="sec" id="journey"><div className="wrap">
         <div className="sh">
@@ -196,11 +229,6 @@ export default function MedicalTourism() {
             </article>
           ))}
         </div>
-      </div></section>
-
-      {/* 5b · Patient film */}
-      <section className="sec tint-peach"><div className="wrap tm-wide-feat">
-        <TmFeature items={testimonialsFor("medical-tourism")} title="Flew in for care." em="Here's what he said." />
       </div></section>
 
       {/* 6 · Trust */}

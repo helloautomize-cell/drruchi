@@ -1738,3 +1738,8 @@ body .btn-wa:hover { box-shadow: 0 18px 36px -16px rgba(31,122,77,.7); }
   .pts .p2{grid-column:1/-1;order:-1}
   .pts .p1 .ph,.pts .p3 .ph{aspect-ratio:4/5}
 }
+
+/* Medical tourism: visitor video story (23 Dec 2026) */
+.mt-vs{grid-template-columns:minmax(0,340px) minmax(0,1fr)}
+.mt-vs-v{max-width:340px;width:100%}
+@media (max-width:760px){.mt-vs{grid-template-columns:1fr}.mt-vs-v{max-width:320px;margin:0 auto}}

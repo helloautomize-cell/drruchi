@@ -62,7 +62,6 @@ export const testimonials: Testimonial[] = [
     about: "Dental tourist",
     treatment: "Dental care on a visit to India",
     cats: ["general-dentistry"],
-    pages: ["medical-tourism"],
     headline: "Very gentle, very thorough, outstanding quality.",
     quote: "Very gentle, very thorough, and very good quality. I recommend many medical tourists do this, because the quality here is outstanding.",
     story:
