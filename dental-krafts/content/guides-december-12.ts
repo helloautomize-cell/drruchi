@@ -12,7 +12,7 @@ export const DECEMBER_GUIDES_12: Guide[] = [
     "author": "ruchi",
     "reviewer": "parmod",
     "published": "2026-12-02",
-    "modified": "2026-12-02",
+    "modified": "2026-12-25",
     "readMins": 5,
     "image": "/images/ai/og-doctors-duo-1200x630.webp",
     "imageAlt": "dentist going through a printed treatment plan with an adult patient taking notes",
@@ -52,6 +52,10 @@ export const DECEMBER_GUIDES_12: Guide[] = [
       {
         "type": "p",
         "text": "This matters most for implants. Planning an implant means assessing bone volume, bone quality, gum health, the neighbouring teeth, the bite and overall oral health. Each of these can change the plan, and so the cost."
+      },
+      {
+        "type": "p",
+        "text": "Implant cost can also vary if the area needs a **bone graft** to build up bone before or during placement, and with the **implant brand** chosen for your case. Both are discussed and listed in the written plan after the examination."
       },
       {
         "type": "h2",
@@ -211,7 +215,7 @@ export const DECEMBER_GUIDES_12: Guide[] = [
     "slug": "days-needed-india-dental-treatment",
     "category": "international-patients",
     "title": "How Many Days Do I Need in India for Implants, Crowns or a Smile Makeover?",
-    "seoTitle": "How Long to Stay in India for Dental Treatment",
+    "seoTitle": "How Long to Stay in India for Dental Treatment | Dental Krafts",
     "dek": "How long to stay in India for dental treatment: typical days for crowns, veneers, root canals and a smile makeover, and why implants usually need two trips.",
     "excerpt": "How many days to plan in Gurugram for crowns, veneers, a smile makeover or root canal, why implants usually need two trips, and why spare days at the end help.",
     "author": "ruchi",
