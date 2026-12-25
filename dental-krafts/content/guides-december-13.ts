@@ -12,7 +12,7 @@ export const DECEMBER_GUIDES_13: Guide[] = [
     "author": "ruchi",
     "reviewer": "parmod",
     "published": "2026-12-11",
-    "modified": "2026-12-11",
+    "modified": "2026-12-25",
     "readMins": 15,
     "image": "/images/ai/og-doctors-duo-1200x630.webp",
     "imageAlt": "dentist using a model of teeth to explain composite bonding to a young woman in a consultation room",
@@ -295,6 +295,25 @@ export const DECEMBER_GUIDES_13: Guide[] = [
       },
       {
         "type": "h2",
+        "id": "indications-and-limitations-of-composite-bonding",
+        "text": "When is composite bonding indicated, and what are its limits?"
+      },
+      {
+        "type": "p",
+        "text": "Composite restorations are indicated for small chips, small gaps, minor differences in tooth shape or length, and small marks on otherwise healthy teeth. They are less suited to large breaks, teeth weakened by big fillings, heavily crowded or rotated teeth, and changes across many teeth at once. A few points matter before deciding:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Not every gap or chip suits bonding.** Very large gaps, deep breaks or cracks may need braces, aligners, veneers or a crown instead.",
+          "**Bite assessment comes first.** The dentist checks how your upper and lower teeth meet, because heavy contact on resin makes it chip sooner.",
+          "**Bruxism needs extra precautions.** If you grind or clench, the design may be adjusted and a night guard may be advised to protect the bonding.",
+          "**Bonding is repairable.** Small chips or worn areas can usually be added to or re-polished at the chair, without replacing the whole restoration.",
+          "**Shade matching and polishing matter long term.** Careful shade choice and a well-polished surface help the bonding blend in and resist staining for longer."
+        ]
+      },
+      {
+        "type": "h2",
         "id": "what-are-the-risks-and-limitations-of-bonding",
         "text": "What are the risks and limitations of bonding?"
       },
@@ -419,7 +438,8 @@ export const DECEMBER_GUIDES_13: Guide[] = [
       "It often needs little or no tooth preparation, but some cases need light shaping, so \"no drilling\" is not a fair promise.",
       "Bonding stains and chips more easily than porcelain and generally needs touch-ups or replacement over the years.",
       "Whitening, if wanted, is generally done before bonding because resin does not lighten.",
-      "Decay, gum problems and crooked teeth are usually treated first, and some people are better suited to aligners, contouring or veneers."
+      "Decay, gum problems and crooked teeth are usually treated first, and some people are better suited to aligners, contouring or veneers.",
+      "Bite assessment comes first, people who grind need extra precautions, and bonding can usually be repaired rather than replaced."
     ],
     "faq": [
       {

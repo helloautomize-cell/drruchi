@@ -12,7 +12,7 @@ export const DECEMBER_GUIDES_11: Guide[] = [
     "author": "ruchi",
     "reviewer": "parmod",
     "published": "2026-12-01",
-    "modified": "2026-12-01",
+    "modified": "2026-12-25",
     "readMins": 16,
     "image": "/images/ai/og-doctors-duo-1200x630.webp",
     "imageAlt": "dentist reviewing a written treatment plan and X-ray with a visiting patient and companion",
@@ -173,7 +173,7 @@ export const DECEMBER_GUIDES_11: Guide[] = [
           ],
           [
             "Root canal treatment",
-            "Often one visit, two for badly infected teeth, then a crown",
+            "One or more sittings, depending on the infection, then a crown if advised",
             "Usually one stay"
           ],
           [
@@ -183,7 +183,7 @@ export const DECEMBER_GUIDES_11: Guide[] = [
           ],
           [
             "Dental implants",
-            "About five visits over 3 to 6 months",
+            "About five visits, with timing set by bone quality and healing",
             "Usually two trips"
           ],
           [
@@ -208,6 +208,10 @@ export const DECEMBER_GUIDES_11: Guide[] = [
       },
       {
         "type": "p",
+        "text": "Implant treatment time is not a fixed timeline of four months for everyone. How long it takes depends on your bone quality, how you heal and the details of your case, so some patients need longer and the dentist confirms the timing after examining you."
+      },
+      {
+        "type": "p",
         "text": "When all the teeth in a jaw need replacing, the plan is different. Full arch implant rehabilitation may be planned using All-on-4 or All-on-6, depending on the patient's bone, clinical condition and treatment requirement."
       },
       {
@@ -220,7 +224,7 @@ export const DECEMBER_GUIDES_11: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Crowns, bridges and veneers are made to fit your teeth, so there is usually a gap of several days between preparing the teeth and fitting the final work. That gap is the main reason a few days to a week is needed. Root canal treatment (RCT), which removes infected or inflamed pulp from inside a tooth, is often finished in one or two visits at Dentalkrafts, and a crown is often advised afterwards to protect the tooth."
+        "text": "Crowns, bridges and veneers are made to fit your teeth, so there is usually a gap of several days between preparing the teeth and fitting the final work. That gap is the main reason a few days to a week is needed. Root canal treatment (RCT), which removes infected or inflamed pulp from inside a tooth, varies from tooth to tooth. A tooth with little infection may be finished in one visit, while a tooth with more infection can need several sittings to clean and settle before it is sealed, and a crown is often advised afterwards to protect the tooth."
       },
       {
         "type": "p",
