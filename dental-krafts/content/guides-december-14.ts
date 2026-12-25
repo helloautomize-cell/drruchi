@@ -12,7 +12,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
     "author": "ruchi",
     "reviewer": "parmod",
     "published": "2026-12-14",
-    "modified": "2026-12-14",
+    "modified": "2026-12-25",
     "readMins": 5,
     "image": "/images/ai/og-doctors-duo-1200x630.webp",
     "imageAlt": "dentist explaining a diagram of front teeth to a mother and teenage son",
@@ -78,6 +78,10 @@ export const DECEMBER_GUIDES_14: Guide[] = [
       {
         "type": "p",
         "text": "Closing a gap is a choice, not a necessity, if the teeth and gums are healthy. These are the main options."
+      },
+      {
+        "type": "p",
+        "text": "Which technique suits you can only be decided by the dentist after a clear clinical evaluation of your teeth, gums, bite and the cause of the gap. The options below are general information, not a recommendation for any one person."
       },
       {
         "type": "p",
@@ -439,7 +443,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
     "slug": "gummy-smile-causes-treatment",
     "category": "smile-design",
     "title": "Gummy Smile: Causes and Treatment Options",
-    "seoTitle": "Gummy Smile: Causes and Treatment Options",
+    "seoTitle": "Gummy Smile: Causes and Treatment Options | Dental Krafts",
     "dek": "A gummy smile can come from extra gum tissue, short teeth, lip movement or jaw shape. The causes and treatment options, including laser gum contouring.",
     "excerpt": "Why does more gum show when some people smile? The usual causes of a gummy smile, how a dentist works out which applies, and the treatment options for each.",
     "author": "ruchi",
@@ -641,13 +645,13 @@ export const DECEMBER_GUIDES_14: Guide[] = [
     "slug": "one-discoloured-front-tooth",
     "category": "smile-design",
     "title": "One Discoloured Front Tooth: Why It Happens and How It Is Treated",
-    "seoTitle": "One Discoloured Front Tooth: Causes and Treatment",
+    "seoTitle": "One Discoloured Front Tooth: Causes and Treatment | Dental Krafts",
     "dek": "One front tooth darker than the rest can follow an old injury, a root canal or a stain. Why it happens, what a dentist checks and the treatment options.",
     "excerpt": "A single darker front tooth often has a different cause from general yellowing. What might be behind it, what a dentist checks first and the options for treating it.",
     "author": "ruchi",
     "reviewer": "parmod",
     "published": "2026-12-21",
-    "modified": "2026-12-21",
+    "modified": "2026-12-25",
     "readMins": 4,
     "image": "/images/ai/og-doctors-duo-1200x630.webp",
     "imageAlt": "dentist explaining a dental X-ray on a screen to an adult patient",
@@ -667,7 +671,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
       "icon": "sparkles",
       "line": "Bonding, contouring, whitening and veneers planned after an examination, with a written plan first."
     },
-    "quick": "One darker front tooth is often linked to an old injury that affected the pulp, the soft tissue inside the tooth, or to a past root canal treatment, an old filling or a surface stain. A dentist first checks whether the tooth is healthy, sometimes with an X-ray. Depending on the cause, options may include cleaning, whitening, composite bonding, a veneer or a crown.",
+    "quick": "One darker front tooth is often linked to an old injury that affected the pulp, the soft tissue inside the tooth, or to a past root canal treatment, an old filling or a surface stain. A dentist first checks whether the tooth is healthy with a vitality test and an X-ray. Depending on the cause, options may include cleaning, whitening, composite bonding, a veneer or a crown.",
     "body": [
       {
         "type": "lead",
@@ -703,7 +707,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A darkened tooth may have a pulp that is no longer healthy, even without pain. The dentist examines the tooth, may test how it responds and may take an X-ray to look at the root and surrounding bone. If the pulp is infected or no longer alive, root canal treatment may be recommended before any cosmetic work. The [root canal treatment](/root-canal-treatment) page explains that procedure."
+        "text": "A darkened tooth may have a pulp that is no longer healthy, even without pain. A dark tooth needs a proper **vitality test**, which checks whether the pulp inside is still alive, and a **radiographic evaluation** (X-ray) of the root and surrounding bone. These two checks are what guide the choice of treatment. If the pulp is infected or no longer alive, root canal treatment may be recommended before any cosmetic work. The [root canal treatment](/root-canal-treatment) page explains that procedure."
       },
       {
         "type": "p",
@@ -794,7 +798,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
     ],
     "takeaways": [
       "A single darker front tooth often has an inside cause, such as an old injury or a root-treated tooth.",
-      "The tooth's health is checked first, sometimes with an X-ray.",
+      "The tooth needs a vitality test and an X-ray before treatment is chosen.",
       "Options range from cleaning and whitening to bonding, veneers or crowns.",
       "Painful darkened teeth or swelling need prompt assessment."
     ],
@@ -829,7 +833,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
     "slug": "tooth-contouring-reshaping",
     "category": "smile-design",
     "title": "Tooth Contouring and Reshaping for Uneven Teeth",
-    "seoTitle": "Tooth Contouring and Reshaping for Uneven Teeth",
+    "seoTitle": "Tooth Contouring and Reshaping for Uneven Teeth | Dental Krafts",
     "dek": "Tooth contouring removes a tiny amount of enamel to smooth pointed, slightly long or uneven teeth. What it can fix, its limits, risks and alternatives.",
     "excerpt": "Tooth contouring can even out a pointed or slightly long tooth by gently reshaping its enamel. Who it may suit, what it cannot do and how it pairs with bonding.",
     "author": "ruchi",
