@@ -14,6 +14,7 @@ const STATIC = [
   "/dental-clinic-sector-53-gurgaon",
   "/dental-clinic-sector-57-gurgaon",
   "/medical-tourism",
+  "/patient-stories",
   "/about-us",
   "/blog",
   "/guides",
