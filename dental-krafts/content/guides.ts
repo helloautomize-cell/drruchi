@@ -37,6 +37,10 @@ import { DECEMBER_GUIDES_11 } from "./guides-december-11";
 import { DECEMBER_GUIDES_12 } from "./guides-december-12";
 import { DECEMBER_GUIDES_13 } from "./guides-december-13";
 import { DECEMBER_GUIDES_14 } from "./guides-december-14";
+import { DECEMBER_GUIDES_15 } from "./guides-december-15";
+import { DECEMBER_GUIDES_16 } from "./guides-december-16";
+import { DECEMBER_GUIDES_17 } from "./guides-december-17";
+import { DECEMBER_GUIDES_18 } from "./guides-december-18";
 
 export const SITE = "https://www.dentalkrafts.com";
 
@@ -546,6 +550,10 @@ export const GUIDES: Guide[] = [
   ...DECEMBER_GUIDES_12,
   ...DECEMBER_GUIDES_13,
   ...DECEMBER_GUIDES_14,
+  ...DECEMBER_GUIDES_15,
+  ...DECEMBER_GUIDES_16,
+  ...DECEMBER_GUIDES_17,
+  ...DECEMBER_GUIDES_18,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
