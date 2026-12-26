@@ -30,7 +30,7 @@ const GEO: Record<Clinic["id"], { latitude: number; longitude: number }> = {
 /* Google shows no star snippets for a LocalBusiness rating about itself, and
    discourages marking up ratings collected on another site, kept behind one
    flag so a Search Console warning can turn it off without touching markup. */
-const INCLUDE_GOOGLE_RATING_SCHEMA = true;
+const INCLUDE_GOOGLE_RATING_SCHEMA = false;
 
 const OPEN_DAYS = ["Monday", "Tuesday", "Thursday", "Friday", "Saturday", "Sunday"];
 
