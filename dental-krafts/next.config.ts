@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/dr-pramod-gulia", destination: "/dr-parmod-gulia", permanent: true },
+      // aligner systems guide merged into the Invisalign page (26 Dec 2026)
+      { source: "/guides/invisalign-and-other-clear-aligners", destination: "/invisalign", permanent: true },
       { source: "/treatment-costs", destination: "/treatments", permanent: true },
       { source: "/our-doctors", destination: "/our-dentists", permanent: true },
       { source: "/blog/tooth-filling-treatment-type-cost", destination: "/blog/tooth-filling-treatment-types", permanent: true },

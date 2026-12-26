@@ -57,7 +57,7 @@ export const DECEMBER_GUIDES_7: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Invisalign is one type of clear aligner. There are other systems too. The trays look similar, and the choice of system is a clinical decision that the dentist explains in the plan. Our guide on [Invisalign and other clear aligners](/guides/invisalign-and-other-clear-aligners) covers what actually differs between systems."
+        "text": "Invisalign is one type of clear aligner. There are other systems too. The trays look similar, and the choice of system is a clinical decision that the dentist explains in the plan. Our guide on [Invisalign and other clear aligners](/invisalign) covers what actually differs between systems."
       },
       {
         "type": "h2",
