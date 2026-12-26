@@ -204,7 +204,7 @@ export const DECEMBER_GUIDES_11: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A dental implant is a small titanium post placed in the jawbone to replace a missing tooth root. The bone needs time to bond with the implant surface, a process called osseointegration, before a permanent crown can be fitted on top. At Dentalkrafts, the final crown is commonly fitted three to six months after the implant is placed, which is why implants usually mean two separate trips. In selected cases a temporary tooth may be fitted earlier, but whether that suits you depends on the bone and the position of the implant."
+        "text": "A dental implant is a small titanium post placed in the jawbone to replace a missing tooth root. The bone needs time to bond with the implant surface, a process called osseointegration, before a permanent crown can be fitted on top. At Dentalkrafts, the final crown is often fitted a few months after the implant is placed, commonly in the range of three to six months, but the exact timing varies with bone quality, healing and the individual case, which is why implants usually mean two separate trips. In selected cases a temporary tooth may be fitted earlier, but whether that suits you depends on the bone and the position of the implant."
       },
       {
         "type": "p",
@@ -399,7 +399,7 @@ export const DECEMBER_GUIDES_11: Guide[] = [
       "Start by sending recent X-rays or photos for remote review, and wait for the written plan before booking flights.",
       "The written plan sets out treatment, visits, length of stay and offered dates, and the dates can be confirmed in writing.",
       "An in-person examination always comes first, and the plan can change after it.",
-      "Crowns, veneers, whitening and root canals often fit into one stay. Implants usually need two trips, with the final crown commonly three to six months later.",
+      "Crowns, veneers, whitening and root canals often fit into one stay. Implants usually need two trips, and the time to the final crown varies with bone quality, healing and the individual case.",
       "Dentalkrafts does not arrange hotels, airport transfers, visas, interpreters or packages.",
       "Take your records home, share them with your local dentist and use WhatsApp or email for follow-up questions."
     ],
@@ -410,7 +410,7 @@ export const DECEMBER_GUIDES_11: Guide[] = [
       },
       {
         "q": "How long do I need to stay in Gurugram for dental treatment?",
-        "a": "It depends on the treatment. At Dentalkrafts, crowns, veneers, whitening and root canals are often completed within a few days to a week in one stay. Implants usually need two trips, because the final crown is commonly fitted three to six months after the implant is placed. These timelines are indicative, and your written plan gives the real figure for your case."
+        "a": "It depends on the treatment. At Dentalkrafts, crowns, veneers, whitening and root canals are often completed within a few days to a week in one stay. Implants usually need two trips, because the final crown is fitted after the bone has healed around the implant. That often takes a few months, but it varies with bone quality, healing and the individual case, and does not follow one fixed timeline. These timelines are indicative, and your written plan gives the real figure for your case."
       },
       {
         "q": "Does Dentalkrafts help with visas, hotels or airport pickup?",
