@@ -12,7 +12,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
     "author": "ruchi",
     "reviewer": "parmod",
     "published": "2026-12-14",
-    "modified": "2026-12-25",
+    "modified": "2026-12-27",
     "readMins": 5,
     "image": "/images/ai/og-doctors-duo-1200x630.webp",
     "imageAlt": "dentist explaining a diagram of front teeth to a mother and teenage son",
@@ -52,7 +52,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
         "items": [
           "**Tooth and jaw size.** Teeth that are small compared with the jaw leave spaces.",
           "**Missing or small teeth.** A missing or narrow tooth beside the front teeth can let them drift apart.",
-          "**The lip attachment.** The labial frenum is the fold of tissue joining the upper lip to the gum. When it attaches low, between the front teeth, it can hold them apart. Better Health Channel describes this as the most common cause of a gap between the upper front teeth.",
+          "**The lip attachment.** The labial frenum is the fold of tissue joining the upper lip to the gum. When it attaches low, between the front teeth, it can hold them apart. A low frenum is one of several possible causes, not the only one.",
           "**Habits.** Pressing the tongue against the front teeth when swallowing can widen gaps over time.",
           "**Gum disease.** Advanced gum disease can weaken the bone that supports teeth, so teeth loosen and drift, opening new gaps."
         ]
@@ -233,7 +233,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
     "author": "ruchi",
     "reviewer": "parmod",
     "published": "2026-12-16",
-    "modified": "2026-12-16",
+    "modified": "2026-12-27",
     "readMins": 5,
     "image": "/images/ai/og-doctors-duo-1200x630.webp",
     "imageAlt": "dentist and patient reviewing a written treatment plan beside a model of teeth",
@@ -270,7 +270,7 @@ export const DECEMBER_GUIDES_14: Guide[] = [
       },
       {
         "type": "p",
-        "text": "The biggest practical difference is preparation. Cleveland Clinic notes that bonding typically does not require enamel removal, while porcelain veneers generally require removing a significant amount. That makes bonding easier to adjust or redo later. Once enamel is reduced for a veneer, that tooth will generally always need a veneer or similar covering."
+        "text": "The biggest practical difference is preparation. Cleveland Clinic notes that bonding typically does not require enamel removal, while porcelain veneers generally require removing a significant amount. That makes bonding easier to adjust or redo later. Enamel preparation for a veneer is irreversible, and the tooth may need a future restoration."
       },
       {
         "type": "p",
