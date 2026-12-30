@@ -40,7 +40,7 @@ export const DECEMBER_GUIDES_7: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If you have already read our short answer on [clear aligners or braces](/answers/clear-aligners-or-braces) or our post on [the types of teeth braces](/blog/teeth-braces-types), this guide goes further into the aligner process itself."
+        "text": "If you have already read our short answer on [clear aligners or braces](/answers/clear-aligners-or-braces) or our guide on [the types of teeth braces](/guides/teeth-braces-types), this guide goes further into the aligner process itself."
       },
       {
         "type": "h2",
@@ -87,7 +87,7 @@ export const DECEMBER_GUIDES_7: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Some cases are harder to treat with aligners alone. These can include severe crowding, large bite discrepancies, teeth that need to be raised or lowered a long way, or problems that come from the position of the jaws rather than the teeth. Fixed braces may move certain teeth more predictably in these situations. Our existing post on [teeth braces types](/blog/teeth-braces-types) explains the fixed options."
+        "text": "Some cases are harder to treat with aligners alone. These can include severe crowding, large bite discrepancies, teeth that need to be raised or lowered a long way, or problems that come from the position of the jaws rather than the teeth. Fixed braces may move certain teeth more predictably in these situations. Our existing guide on [teeth braces types](/guides/teeth-braces-types) explains the fixed options."
       },
       {
         "type": "p",

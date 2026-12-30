@@ -119,7 +119,7 @@ export const DECEMBER_GUIDES_17: Guide[] = [
       },
       {
         "type": "p",
-        "text": "For a closer look at ulcers specifically, see our blog on [mouth ulcer types and causes](/blog/mouth-ulcers-types-causes-treatment), and our short answer on [what to do when a mouth ulcer is not healing](/answers/mouth-ulcer-not-healing)."
+        "text": "For a closer look at ulcers specifically, see our guide on [mouth ulcer types and causes](/guides/mouth-ulcers-types-causes-treatment), and our short answer on [what to do when a mouth ulcer is not healing](/answers/mouth-ulcer-not-healing)."
       },
       {
         "type": "h2",

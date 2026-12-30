@@ -306,7 +306,7 @@ export const DECEMBER_GUIDES_18: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Bad breath is common with these habits, both from the products themselves and from the tartar and gum inflammation they encourage. Our blog on [bad breath remedies](/blog/bad-breath-remedies) covers the general causes."
+        "text": "Bad breath is common with these habits, both from the products themselves and from the tartar and gum inflammation they encourage. Our guide on [bad breath remedies](/guides/bad-breath-remedies) covers the general causes."
       },
       {
         "type": "h2",
@@ -680,7 +680,7 @@ export const DECEMBER_GUIDES_18: Guide[] = [
       },
       {
         "type": "p",
-        "text": "If your gums do bleed, our blog on [why gums bleed when brushing](/blog/why-gums-bleed-brushing) explains the usual causes."
+        "text": "If your gums do bleed, our guide on [why gums bleed when brushing](/guides/why-gums-bleed-brushing) explains the usual causes."
       },
       {
         "type": "h2",
@@ -864,7 +864,7 @@ export const DECEMBER_GUIDES_18: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Breath often freshens too, because the smell of smoke or tobacco is no longer there. Bad breath can have other causes, such as tartar, gum disease or a dry mouth, so if it continues, see our blog on [bad breath remedies](/blog/bad-breath-remedies) or our short answer on [bad breath that will not go away](/answers/bad-breath-that-wont-go-away)."
+        "text": "Breath often freshens too, because the smell of smoke or tobacco is no longer there. Bad breath can have other causes, such as tartar, gum disease or a dry mouth, so if it continues, see our guide on [bad breath remedies](/guides/bad-breath-remedies) or our short answer on [bad breath that will not go away](/answers/bad-breath-that-wont-go-away)."
       },
       {
         "type": "p",

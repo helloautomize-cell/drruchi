@@ -286,7 +286,7 @@ export const DECEMBER_GUIDES_15: Guide[] = [
       },
       {
         "type": "p",
-        "text": "For more general ideas on everyday prevention, Dentalkrafts has a blog post on [whether teeth cleanings really prevent cavities](/blog/do-teeth-cleanings-really-prevent-cavities)."
+        "text": "For more general ideas on everyday prevention, Dentalkrafts has a guide on [whether teeth cleanings really prevent cavities](/guides/do-teeth-cleanings-really-prevent-cavities)."
       },
       {
         "type": "h2",

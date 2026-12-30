@@ -724,7 +724,7 @@ export const DECEMBER_GUIDES_12: Guide[] = [
       },
       {
         "type": "p",
-        "text": "After an implant is placed, the bone needs time to heal before the final crown is fitted, which at Dentalkrafts is commonly three to six months later. Implant follow-ups are planned for your next visit to India. Between trips, keep the gums around the implant clean as instructed, and attend local check-ups so the gums can be monitored. The blog post on [dental implant aftercare](/blog/dental-implants-after-care) covers the early days in detail."
+        "text": "After an implant is placed, the bone needs time to heal before the final crown is fitted, which at Dentalkrafts is commonly three to six months later. Implant follow-ups are planned for your next visit to India. Between trips, keep the gums around the implant clean as instructed, and attend local check-ups so the gums can be monitored. The guide on [dental implant aftercare](/guides/dental-implants-after-care) covers the early days in detail."
       },
       {
         "type": "p",
@@ -909,7 +909,7 @@ export const DECEMBER_GUIDES_12: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Dr Gulia leads children's care at Dentalkrafts, including check-ups, cleanings, fillings, sealants (thin protective coatings on the chewing surfaces of back teeth), fluoride and habit correction. Milk teeth, also called baby or primary teeth, hold space for the adult teeth and help children chew and speak, so they are worth looking after even though they fall out. The blog post on [why milk teeth matter](/blog/why-milk-teeth-matter) explains more."
+        "text": "Dr Gulia leads children's care at Dentalkrafts, including check-ups, cleanings, fillings, sealants (thin protective coatings on the chewing surfaces of back teeth), fluoride and habit correction. Milk teeth, also called baby or primary teeth, hold space for the adult teeth and help children chew and speak, so they are worth looking after even though they fall out. The guide on [why milk teeth matter](/guides/why-milk-teeth-matter) explains more."
       },
       {
         "type": "p",

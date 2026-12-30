@@ -1,0 +1,32 @@
+{
+  "_note": "Blog posts moved to /guides/<slug> on 30 Dec 2026. Used by next.config.ts (301 redirects) and scripts/indexnow.mjs (re-crawl ping). Do not remove entries: the old URLs are indexed.",
+  "slugs": [
+    "bad-breath-remedies",
+    "can-i-eat-after-root-canal",
+    "chipped-tooth-symptoms",
+    "cracked-tooth-fractured-treatment",
+    "dental-implants-after-care",
+    "dental-implants-safe-painful-gurgaon",
+    "dentist-for-senior-citizens-gurgaon",
+    "do-teeth-cleanings-really-prevent-cavities",
+    "how-choose-right-dentist",
+    "mouth-ulcers-types-causes-treatment",
+    "oral-mucocele-causes-treatment",
+    "prevent-cavities-naturally",
+    "regular-dental-checkups-benefits",
+    "sensitive-teeth-treatment",
+    "signs-you-may-need-a-root-canal",
+    "stop-sensitive-teeth-pain",
+    "teeth-braces-types",
+    "teeth-whitening-tips",
+    "tips-for-dental-implant-surgery",
+    "tmj-exercises-pain-relief",
+    "tooth-filling-treatment-types",
+    "tooth-pain-causes-home-remedies",
+    "top-best-toothpastes-india",
+    "why-gums-bleed-brushing",
+    "why-milk-teeth-matter",
+    "wisdom-teeth-third-molar",
+    "zirconia-dental-crown"
+  ]
+}

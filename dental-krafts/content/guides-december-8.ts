@@ -316,7 +316,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A bonded wire can collect plaque and tartar along the back of the teeth. Clean around and under it carefully each day, using floss threaders or small interdental brushes as advised. Keep up regular check-ups and cleanings so the gums stay healthy. Our post on [why gums bleed when brushing](/blog/why-gums-bleed-brushing) explains early gum inflammation."
+        "text": "A bonded wire can collect plaque and tartar along the back of the teeth. Clean around and under it carefully each day, using floss threaders or small interdental brushes as advised. Keep up regular check-ups and cleanings so the gums stay healthy. Our guide on [why gums bleed when brushing](/guides/why-gums-bleed-brushing) explains early gum inflammation."
       },
       {
         "type": "h2",
@@ -343,7 +343,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A retainer is a long-term habit, much like brushing. If you have an old retainer that no longer fits, or you have stopped wearing one, a check-up can show whether teeth have moved and what the options are. Our post on [types of teeth braces](/blog/teeth-braces-types) covers the treatment stage that comes before."
+        "text": "A retainer is a long-term habit, much like brushing. If you have an old retainer that no longer fits, or you have stopped wearing one, a check-up can show whether teeth have moved and what the options are. Our guide on [types of teeth braces](/guides/teeth-braces-types) covers the treatment stage that comes before."
       }
     ],
     "takeaways": [
@@ -628,7 +628,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Tooth loss without replacement, habits such as tongue thrusting, and teeth grinding can also contribute. Wisdom teeth are often blamed for front-tooth crowding, but the link is debated, and removal is not done simply to prevent crowding. Our blog on [wisdom teeth](/blog/wisdom-teeth-third-molar) covers when removal is considered."
+        "text": "Tooth loss without replacement, habits such as tongue thrusting, and teeth grinding can also contribute. Wisdom teeth are often blamed for front-tooth crowding, but the link is debated, and removal is not done simply to prevent crowding. Our guide on [wisdom teeth](/guides/wisdom-teeth-third-molar) covers when removal is considered."
       },
       {
         "type": "h2",
@@ -699,7 +699,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Often, yes. Relapse usually involves small movements of front teeth, which aligners may handle well. At Dentalkrafts, aligners are worn 20 to 22 hours a day with reviews every few weeks. Larger bite changes may need fixed braces; our post on [types of teeth braces](/blog/teeth-braces-types) explains those options, and our answer on [clear aligners or braces](/answers/clear-aligners-or-braces) covers the choice."
+        "text": "Often, yes. Relapse usually involves small movements of front teeth, which aligners may handle well. At Dentalkrafts, aligners are worn 20 to 22 hours a day with reviews every few weeks. Larger bite changes may need fixed braces; our guide on [types of teeth braces](/guides/teeth-braces-types) explains those options, and our answer on [clear aligners or braces](/answers/clear-aligners-or-braces) covers the choice."
       },
       {
         "type": "p",

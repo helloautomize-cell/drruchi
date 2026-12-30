@@ -19,7 +19,7 @@ import { waUrl } from "@/lib/whatsapp";
 import { emLast } from "@/lib/inner";
 import { PatientAnswers } from "@/components/patient-answers";
 import { answersFor } from "@/content/answers";
-import { postsForTreatment } from "@/content/posts";
+import { guidesForTreatment } from "@/content/guides";
 
 export const ensureStatic = "navigation";
 
@@ -194,11 +194,11 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
             <div>{faqs.map((f) => <QA key={f.q} q={f.q} a={f.a} />)}</div>
           </section>
           <PatientAnswers items={answersFor(`/${t.slug}`)} />
-          {postsForTreatment(t.slug).length > 0 && (
+          {guidesForTreatment(t.slug).length > 0 && (
             <section className="ans-pa" aria-labelledby="t-reading">
               <h2 id="t-reading" className="gd-bh2 gd-small-h">Related reading</h2>
               <ul className="gd-rel ans-rel">
-                {postsForTreatment(t.slug).map((p) => <li key={p.slug}><Icon name="arrow-right" cls="ic ic-sm" /><Link href={`/blog/${p.slug}`}>{p.title}</Link></li>)}
+                {guidesForTreatment(t.slug).map((g) => <li key={g.slug}><Icon name="arrow-right" cls="ic ic-sm" /><Link href={`/guides/${g.slug}`}>{g.title}</Link></li>)}
               </ul>
             </section>
           )}

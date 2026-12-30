@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/content/site";
 import { treatments } from "@/content/treatments";
-import { posts } from "@/content/posts";
 import { GUIDES, GUIDE_CATEGORIES, guidesByDate } from "@/content/guides";
 import { LAST_REVIEWED } from "@/lib/schema";
 import { ANSWERS, answerReviewed } from "@/content/answers";
@@ -15,7 +14,6 @@ const STATIC = [
   "/dental-clinic-sector-57-gurgaon",
   "/medical-tourism",
   "/about-us",
-  "/blog",
   "/guides",
   "/answers",
   "/contact-us",
@@ -60,12 +58,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(LAST_REVIEWED),
       changeFrequency: "monthly" as const,
       priority: 0.8,
-    })),
-    ...posts.map((p) => ({
-      url: `${site.domain}/blog/${p.slug}`,
-      lastModified: new Date(LAST_REVIEWED),
-      changeFrequency: "yearly" as const,
-      priority: 0.5,
     })),
     ...GUIDES.map((g) => ({
       url: `${site.domain}/guides/${g.slug}`,

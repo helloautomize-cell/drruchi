@@ -179,7 +179,7 @@ export const DECEMBER_GUIDES_9: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Enamel is strong but brittle. Repeated force can chip edges, cause fine cracks, or split a cusp off a back tooth. Teeth with large fillings are more at risk because less natural tooth is left to absorb the load. A cracked tooth can cause sharp pain on biting or with cold. Dentalkrafts has a separate post on [cracked and fractured teeth](/blog/cracked-tooth-fractured-treatment)."
+        "text": "Enamel is strong but brittle. Repeated force can chip edges, cause fine cracks, or split a cusp off a back tooth. Teeth with large fillings are more at risk because less natural tooth is left to absorb the load. A cracked tooth can cause sharp pain on biting or with cold. Dentalkrafts has a separate guide on [cracked and fractured teeth](/guides/cracked-tooth-fractured-treatment)."
       },
       {
         "type": "p",
@@ -203,7 +203,7 @@ export const DECEMBER_GUIDES_9: Guide[] = [
       },
       {
         "type": "p",
-        "text": "As enamel thins, teeth can become sensitive to cold, sweet or acidic food. Sensitivity has many other causes too, and Dentalkrafts covers them in its post on [sensitive teeth treatment](/blog/sensitive-teeth-treatment)."
+        "text": "As enamel thins, teeth can become sensitive to cold, sweet or acidic food. Sensitivity has many other causes too, and Dentalkrafts covers them in its guide on [sensitive teeth treatment](/guides/sensitive-teeth-treatment)."
       },
       {
         "type": "h2",
@@ -326,7 +326,7 @@ export const DECEMBER_GUIDES_9: Guide[] = [
       },
       {
         "type": "p",
-        "text": "For awake bruxism, the first step is noticing it. The resting position for the jaw is lips together, teeth slightly apart and tongue resting gently on the roof of the mouth. Some people set reminders on their phone or put a small sticker on their monitor as a cue to check their jaw. Gentle jaw stretches can also help some people, and Dentalkrafts has a post on [TMJ exercises for pain relief](/blog/tmj-exercises-pain-relief)."
+        "text": "For awake bruxism, the first step is noticing it. The resting position for the jaw is lips together, teeth slightly apart and tongue resting gently on the roof of the mouth. Some people set reminders on their phone or put a small sticker on their monitor as a cue to check their jaw. Gentle jaw stretches can also help some people, and Dentalkrafts has a guide on [TMJ exercises for pain relief](/guides/tmj-exercises-pain-relief)."
       },
       {
         "type": "p",

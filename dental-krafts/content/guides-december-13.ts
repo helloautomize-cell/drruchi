@@ -93,7 +93,7 @@ export const DECEMBER_GUIDES_13: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Small chips in enamel are often suitable for bonding. A larger break, a crack that runs into the tooth, or a chip with pain or sensitivity may need a different approach, such as a crown or, if the nerve is affected, a root canal treatment first. The existing article on [chipped tooth symptoms](/blog/chipped-tooth-symptoms) covers the signs that a chip needs a closer look. This article picks up from the point where a chip has been assessed and a cosmetic repair is being considered."
+        "text": "Small chips in enamel are often suitable for bonding. A larger break, a crack that runs into the tooth, or a chip with pain or sensitivity may need a different approach, such as a crown or, if the nerve is affected, a root canal treatment first. The existing guide on [chipped tooth symptoms](/guides/chipped-tooth-symptoms) covers the signs that a chip needs a closer look. This article picks up from the point where a chip has been assessed and a cosmetic repair is being considered."
       },
       {
         "type": "h2",
@@ -352,7 +352,7 @@ export const DECEMBER_GUIDES_13: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Bonded teeth are cared for much like natural teeth. Brush twice a day with a fluoride toothpaste and clean between your teeth daily. The general advice in [teeth whitening tips](/blog/teeth-whitening-tips) on limiting heavy staining drinks applies to bonded teeth too, because resin picks up stains readily."
+        "text": "Bonded teeth are cared for much like natural teeth. Brush twice a day with a fluoride toothpaste and clean between your teeth daily. The general advice in [teeth whitening tips](/guides/teeth-whitening-tips) on limiting heavy staining drinks applies to bonded teeth too, because resin picks up stains readily."
       },
       {
         "type": "p",

@@ -17,6 +17,13 @@ const DIMS: Record<string, [number, number]> = {
   "/images/guides/t-dental-implants.webp": [574, 400],
   "/images/guides/t-kids.webp": [900, 320],
   "/images/doctors/dr-ruchi-goel.webp": [320, 320],
+  "/images/ai/treat-gums-emergency.webp": [1536, 1024],
+  "/images/ai/treat-rootcanal.webp": [1536, 1024],
+  "/images/ai/treat-crowns.webp": [1536, 1024],
+  "/images/ai/treat-implants.webp": [1536, 1024],
+  "/images/ai/treat-aligners.webp": [1536, 1024],
+  "/images/ai/treat-smile-design.webp": [1536, 1024],
+  "/images/ai/treat-kids.webp": [1536, 1024],
   "/images/doctors/dr-parmod-gulia.webp": [320, 320],
 };
 export const gdDims = (src: string): [number, number] => DIMS[src] ?? [1400, 1050];
