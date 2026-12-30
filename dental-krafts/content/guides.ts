@@ -19,6 +19,8 @@ export type Guide = {
   about: { type: string; name: string; sameAs: string[] };
   treatment: { name: string; href: string; img: string; icon?: string; line: string };
   quick: string; body: GuideBlock[]; takeaways: string[];
+  /** Heading for the FAQ section; defaults to "Common questions". */
+  faqTitle?: string;
   faq: { q: string; a: string }[]; sources: { title: string; url: string; site: string }[];
 };
 
@@ -33,6 +35,15 @@ import { DECEMBER_GUIDES_7 } from "./guides-december-7";
 import { DECEMBER_GUIDES_8 } from "./guides-december-8";
 import { DECEMBER_GUIDES_9 } from "./guides-december-9";
 import { DECEMBER_GUIDES_10 } from "./guides-december-10";
+import { DECEMBER_GUIDES_11 } from "./guides-december-11";
+import { DECEMBER_GUIDES_12 } from "./guides-december-12";
+import { DECEMBER_GUIDES_13 } from "./guides-december-13";
+import { DECEMBER_GUIDES_14 } from "./guides-december-14";
+import { DECEMBER_GUIDES_15 } from "./guides-december-15";
+import { DECEMBER_GUIDES_16 } from "./guides-december-16";
+import { DECEMBER_GUIDES_17 } from "./guides-december-17";
+import { DECEMBER_GUIDES_18 } from "./guides-december-18";
+import { BLOG_GUIDES } from "./guides-from-blog";
 
 export const SITE = "https://www.dentalkrafts.com";
 
@@ -56,6 +67,10 @@ export const GUIDE_CATEGORIES = [
   {
     "slug": "kids-teeth",
     "name": "Kids' teeth"
+  },
+  {
+    "slug": "international-patients",
+    "name": "International patients"
   },
   {
     "slug": "gums-and-everyday-care",
@@ -534,7 +549,39 @@ export const GUIDES: Guide[] = [
   ...DECEMBER_GUIDES_8,
   ...DECEMBER_GUIDES_9,
   ...DECEMBER_GUIDES_10,
+  ...DECEMBER_GUIDES_11,
+  ...DECEMBER_GUIDES_12,
+  ...DECEMBER_GUIDES_13,
+  ...DECEMBER_GUIDES_14,
+  ...DECEMBER_GUIDES_15,
+  ...DECEMBER_GUIDES_16,
+  ...DECEMBER_GUIDES_17,
+  ...DECEMBER_GUIDES_18,
+  // former /blog articles, merged into the guides on 30 Dec 2026
+  ...BLOG_GUIDES,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
+
+/** Guide category -> treatment pages it supports (internal links from treatment pages). */
+const CATEGORY_TREATMENTS: Record<string, string[]> = {
+  "implants-and-missing-teeth": ["dental-implants", "all-on-4-dental-implants", "dentures", "full-mouth-rehabilitation"],
+  "root-canal-and-saving-teeth": ["root-canal-treatment", "dental-fillings", "dental-crowns", "toothache-treatment", "emergency-dentist"],
+  "smile-design": ["smile-makeover", "dental-veneers", "teeth-whitening", "cosmetic-dentistry"],
+  "braces-and-aligners": ["teeth-braces", "invisalign"],
+  "kids-teeth": ["pediatric-dentist"],
+  "gums-and-everyday-care": ["gum-disease", "teeth-cleaning", "laser-dentistry", "wisdom-tooth-extraction", "general-dentistry"],
+};
+
+/** Guides to list on a treatment page, max n: guides about that treatment first, then others from its category. */
+export function guidesForTreatment(slug: string, n = 5) {
+  const href = `/${slug}`;
+  const direct = GUIDES.filter((g) => g.treatment.href === href);
+  const cats = Object.keys(CATEGORY_TREATMENTS).filter((c) => CATEGORY_TREATMENTS[c].includes(slug));
+  const pool = GUIDES.filter((g) => cats.includes(g.category) && !direct.includes(g));
+  // rotate by the treatment's position in its category so sibling pages link different guides
+  const pos = cats.length ? Math.max(0, CATEGORY_TREATMENTS[cats[0]].indexOf(slug)) : 0;
+  const start = pool.length ? (pos * n) % pool.length : 0;
+  return [...direct, ...pool.slice(start), ...pool.slice(0, start)].slice(0, n);
+}
 export const guidesByDate = () => [...GUIDES].sort((a, b) => b.published.localeCompare(a.published));

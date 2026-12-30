@@ -5,7 +5,6 @@ import { doctorById } from "@/content/doctors";
 import { ratings } from "@/data/ratings";
 import { treatments, type Treatment } from "@/content/treatments";
 import { GUIDE_CATEGORIES, GUIDE_AUTHORS, guidesByDate, type Guide, type DoctorKey } from "@/content/guides";
-import type { Post } from "@/content/posts";
 import { ANSWERS, ANSWER_TOPICS, answerPublished, answerReviewed, type Answer } from "@/content/answers";
 import type { Case } from "@/content/results";
 
@@ -30,7 +29,7 @@ const GEO: Record<Clinic["id"], { latitude: number; longitude: number }> = {
 /* Google shows no star snippets for a LocalBusiness rating about itself, and
    discourages marking up ratings collected on another site, kept behind one
    flag so a Search Console warning can turn it off without touching markup. */
-const INCLUDE_GOOGLE_RATING_SCHEMA = true;
+const INCLUDE_GOOGLE_RATING_SCHEMA = false;
 
 const OPEN_DAYS = ["Monday", "Tuesday", "Thursday", "Friday", "Saturday", "Sunday"];
 
@@ -332,25 +331,6 @@ export function imageObject(c: Case) {
   };
 }
 
-/* --------------------------------- blog ---------------------------------- */
-
-export function articleNode(p: Post) {
-  const doc = doctorById(p.author);
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: p.title,
-    description: p.excerpt,
-    image: abs(p.image),
-    author: { "@id": p.author === "parmod" ? ID.parmod : ID.ruchi, "@type": "Physician", name: doc.name, url: abs(doc.slug) },
-    reviewedBy: { "@id": p.author === "parmod" ? ID.ruchi : ID.parmod },
-    publisher: { "@id": ID.org },
-    mainEntityOfPage: abs(`/blog/${p.slug}`),
-    inLanguage: "en-IN",
-    dateModified: LAST_REVIEWED,
-  };
-}
-
 /* --------------------------------- guides -------------------------------- */
 
 /** Person node for guide author/reviewer — links to the site-wide physician @ids. */
@@ -475,7 +455,7 @@ export function guideArticleGraph(g: Guide) {
         publisher: { "@id": ID.org },
         isPartOf: { "@id": ID.website },
         inLanguage: "en-IN",
-        citation: g.sources.map((s) => s.url),
+        ...(g.sources.length ? { citation: g.sources.map((s) => s.url) } : {}),
       },
       {
         "@type": "BreadcrumbList",
@@ -487,7 +467,7 @@ export function guideArticleGraph(g: Guide) {
           { "@type": "ListItem", position: 4, name: g.title, item: url },
         ],
       },
-      {
+      ...(g.faq.length === 0 ? [] : [{
         "@type": "FAQPage",
         "@id": `${url}#faq`,
         inLanguage: "en-IN",
@@ -496,7 +476,7 @@ export function guideArticleGraph(g: Guide) {
           name: f.q,
           acceptedAnswer: { "@type": "Answer", text: f.a },
         })),
-      },
+      }]),
     ],
   };
 }

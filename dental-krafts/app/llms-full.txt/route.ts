@@ -92,7 +92,6 @@ function build(): string {
   L.push("");
   L.push(`- [Before and after results](${U("/gallery")})`);
   L.push(`- [Patient stories](${U("/patient-stories")})`);
-  L.push(`- [Blog](${U("/blog")})`);
   L.push(`- [Patient guides](${U("/guides")})`);
   for (const g of guidesByDate()) L.push(`  - [${g.title}](${U(`/guides/${g.slug}`)}), ${g.excerpt}`);
   L.push(`- [International patients](${U("/medical-tourism")})`);

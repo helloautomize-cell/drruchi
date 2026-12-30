@@ -3,189 +3,6 @@ import type { Guide } from "./guides";
 // Patient guides published 2 to 9 December 2026: clear aligners.
 export const DECEMBER_GUIDES_8: Guide[] = [
   {
-    "slug": "invisalign-and-other-clear-aligners",
-    "category": "braces-and-aligners",
-    "title": "Invisalign and Other Clear Aligners: What Actually Differs Between Systems",
-    "seoTitle": "Invisalign and Other Clear Aligners: What Differs Between Systems",
-    "dek": "Invisalign is one type of clear aligner. Learn what actually differs between aligner systems, what stays the same, and what to ask your dentist in Gurgaon.",
-    "excerpt": "Invisalign and other clear aligners work the same basic way. This article explains where systems differ, where they do not, and which questions matter most.",
-    "author": "ruchi",
-    "reviewer": "parmod",
-    "published": "2026-12-02",
-    "modified": "2026-12-02",
-    "readMins": 4,
-    "image": "/images/ai/og-doctors-duo-1200x630.webp",
-    "imageAlt": "dentist showing two unbranded clear aligner trays to a male patient across a desk",
-    "imagePos": "50% 50%",
-    "icon": "tooth-check",
-    "about": {
-      "type": "MedicalDevice",
-      "name": "Clear aligners",
-      "sameAs": []
-    },
-    "treatment": {
-      "name": "Clear aligners",
-      "href": "/invisalign",
-      "img": "",
-      "icon": "braces-teeth",
-      "line": "Clear aligner treatment planned after an examination, with reviews every few weeks and retainers afterwards."
-    },
-    "quick": "All clear aligner systems use a series of custom plastic trays to move teeth gradually. Systems can differ in tray material, planning tools, how movements are staged and what support comes with treatment. For most people, the dentist's assessment and the patient's wear time affect the result more than the system itself.",
-    "body": [
-      {
-        "type": "lead",
-        "text": "Invisalign is one type of clear aligner, and there are other aligner systems too. Many people assume the name on the box decides how well treatment goes. In practice, the examination, the planning and how consistently the trays are worn usually matter more. This article explains what is the same across systems, where they can differ and what to ask."
-      },
-      {
-        "type": "p",
-        "text": "For the full picture of aligner treatment, including cost factors and visits, see our pillar guide on [clear aligners in Gurugram](/guides/clear-aligners-gurgaon-cost-process-time)."
-      },
-      {
-        "type": "h2",
-        "id": "what-do-all-clear-aligner-systems-have-in-common",
-        "text": "What do all clear aligner systems have in common?"
-      },
-      {
-        "type": "p",
-        "text": "Every system follows the same basic idea. Records of your teeth are taken, the tooth movements are planned in stages, and a tray is made for each stage. You wear each tray for a set time, then move to the next. Teeth move because steady pressure lets the bone around the roots slowly reshape."
-      },
-      {
-        "type": "p",
-        "text": "All systems also share the same limits. Trays only work while they are in the mouth. Some movements, such as large rotations or moving teeth up or down a long way, can be harder with aligners than with fixed braces. A retainer is needed afterwards in every case."
-      },
-      {
-        "type": "h2",
-        "id": "where-can-aligner-systems-differ",
-        "text": "Where can aligner systems differ?"
-      },
-      {
-        "type": "p",
-        "text": "**Tray material and fit**"
-      },
-      {
-        "type": "p",
-        "text": "Aligner systems use different plastics and different thicknesses. This can affect how the tray feels, how firmly it grips and how it holds up over its wearing period. These are differences in feel and handling rather than a guarantee of a better result."
-      },
-      {
-        "type": "p",
-        "text": "**Planning software and staging**"
-      },
-      {
-        "type": "p",
-        "text": "Each system has its own way of planning tooth movements and dividing them into stages. Staging decides how far teeth move with each tray and how many trays are needed. The dentist reviews and adjusts the plan, so the clinical judgement behind it is as important as the software."
-      },
-      {
-        "type": "p",
-        "text": "**Attachments and other features**"
-      },
-      {
-        "type": "p",
-        "text": "Most systems use small tooth-coloured bumps called attachments to help trays grip certain teeth. The shapes and placement can vary between systems. Our guide on [aligner attachments and IPR](/guides/aligner-attachments-and-ipr) explains what they do."
-      },
-      {
-        "type": "p",
-        "text": "**Refinements and support**"
-      },
-      {
-        "type": "p",
-        "text": "Systems handle refinement trays differently. Some plans allow for extra trays if teeth lag behind, while others treat refinements separately. This can affect both treatment time and cost, so it is worth asking about up front."
-      },
-      {
-        "type": "h2",
-        "id": "does-the-system-decide-whether-aligners-will-work-for-me",
-        "text": "Does the system decide whether aligners will work for me?"
-      },
-      {
-        "type": "p",
-        "text": "Not on its own. Whether aligners suit your teeth depends mostly on the problem being treated: how crowded the teeth are, how the bite fits together, and the health of your gums and bone. A mild case can often be treated well with more than one system. A complex case may be better suited to fixed braces regardless of which aligner is considered. Our post on [types of teeth braces](/blog/teeth-braces-types) describes the fixed options, and our answer on [clear aligners or braces](/answers/clear-aligners-or-braces) covers that choice."
-      },
-      {
-        "type": "h2",
-        "id": "what-matters-more-than-the-system",
-        "text": "What matters more than the system?"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "An in-person examination, with X-rays where needed, before any trays are made",
-          "Treating any decay or gum disease first",
-          "Regular review visits to check progress",
-          "Wearing the trays as advised. At Dentalkrafts, aligners are worn 20 to 22 hours a day, with reviews every few weeks",
-          "Wearing a retainer afterwards"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "The US Food and Drug Administration describes clear aligners as prescription devices that should be used under the supervision of a licensed practitioner. Supervision is the common thread that matters across every system."
-      },
-      {
-        "type": "h2",
-        "id": "questions-to-ask-about-the-aligner-system-in-your-plan",
-        "text": "Questions to ask about the aligner system in your plan"
-      },
-      {
-        "type": "ul",
-        "items": [
-          "Which aligner system are you recommending, and why for my teeth?",
-          "How many trays does the plan expect?",
-          "Are refinement trays included if teeth do not track?",
-          "Will I need attachments or IPR?",
-          "What retainer comes at the end?"
-        ]
-      },
-      {
-        "type": "p",
-        "text": "At Dentalkrafts in Gurugram, treatment is quoted in writing after an examination, and the written plan lists the options and the number of visits. You can read more on the [Invisalign and clear aligners page](/invisalign)."
-      },
-      {
-        "type": "h2",
-        "id": "final-thoughts",
-        "text": "Final thoughts"
-      },
-      {
-        "type": "p",
-        "text": "If you have been comparing aligners online, it can help to shift the question from \"which brand\" to \"which plan, and who checks it\". A dentist who examines your teeth and explains why a system suits them gives you something more useful than a brand comparison."
-      }
-    ],
-    "takeaways": [
-      "Invisalign is one type of clear aligner, and all systems move teeth the same basic way.",
-      "Systems can differ in material, planning, attachments and refinement policies.",
-      "Examination, supervision and wear time usually matter more than the system.",
-      "Ask what the recommended system includes before starting."
-    ],
-    "faq": [
-      {
-        "q": "Is Invisalign different from clear aligners?",
-        "a": "Invisalign is one type of clear aligner. Other aligner systems also exist. All of them use a series of custom plastic trays to move teeth gradually. They can differ in tray material, planning software and how treatment is staged, but the basic method of moving teeth is the same."
-      },
-      {
-        "q": "Is one aligner system always better than another?",
-        "a": "No single system is better for everyone. The right choice depends on the problem being treated, the planned movements and the dentist's assessment. For many mild cases, more than one system can work well. Wearing the trays consistently and attending review visits often affect the outcome more than the system chosen."
-      },
-      {
-        "q": "Can I choose which aligner system I get?",
-        "a": "You can ask about the options and why one is recommended. The dentist explains which system suits the movements your teeth need and what that system includes. If you have a preference, mention it at the consultation so it can be discussed in your written plan."
-      },
-      {
-        "q": "Does the aligner system affect cost?",
-        "a": "It can. Systems differ in what they include, such as refinement trays or retainers. The overall cost also depends on case complexity, the number of trays and any treatment needed first. At Dentalkrafts, prices are not published, and treatment is quoted in writing after an examination."
-      }
-    ],
-    "sources": [
-      {
-        "title": "Clear Dental Aligners",
-        "url": "https://www.fda.gov/medical-devices/dental-devices/clear-dental-aligners",
-        "site": "US Food and Drug Administration"
-      },
-      {
-        "title": "Clear Aligners",
-        "url": "https://my.clevelandclinic.org/health/treatments/clear-aligners",
-        "site": "Cleveland Clinic"
-      }
-    ],
-    "wordCount": 1137
-  },
-  {
     "slug": "wearing-aligners-daily-routine",
     "category": "braces-and-aligners",
     "title": "Wearing Aligners 20 to 22 Hours a Day: Eating, Cleaning and Routine Tips",
@@ -499,7 +316,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A bonded wire can collect plaque and tartar along the back of the teeth. Clean around and under it carefully each day, using floss threaders or small interdental brushes as advised. Keep up regular check-ups and cleanings so the gums stay healthy. Our post on [why gums bleed when brushing](/blog/why-gums-bleed-brushing) explains early gum inflammation."
+        "text": "A bonded wire can collect plaque and tartar along the back of the teeth. Clean around and under it carefully each day, using floss threaders or small interdental brushes as advised. Keep up regular check-ups and cleanings so the gums stay healthy. Our guide on [why gums bleed when brushing](/guides/why-gums-bleed-brushing) explains early gum inflammation."
       },
       {
         "type": "h2",
@@ -526,7 +343,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "A retainer is a long-term habit, much like brushing. If you have an old retainer that no longer fits, or you have stopped wearing one, a check-up can show whether teeth have moved and what the options are. Our post on [types of teeth braces](/blog/teeth-braces-types) covers the treatment stage that comes before."
+        "text": "A retainer is a long-term habit, much like brushing. If you have an old retainer that no longer fits, or you have stopped wearing one, a check-up can show whether teeth have moved and what the options are. Our guide on [types of teeth braces](/guides/teeth-braces-types) covers the treatment stage that comes before."
       }
     ],
     "takeaways": [
@@ -811,7 +628,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Tooth loss without replacement, habits such as tongue thrusting, and teeth grinding can also contribute. Wisdom teeth are often blamed for front-tooth crowding, but the link is debated, and removal is not done simply to prevent crowding. Our blog on [wisdom teeth](/blog/wisdom-teeth-third-molar) covers when removal is considered."
+        "text": "Tooth loss without replacement, habits such as tongue thrusting, and teeth grinding can also contribute. Wisdom teeth are often blamed for front-tooth crowding, but the link is debated, and removal is not done simply to prevent crowding. Our guide on [wisdom teeth](/guides/wisdom-teeth-third-molar) covers when removal is considered."
       },
       {
         "type": "h2",
@@ -882,7 +699,7 @@ export const DECEMBER_GUIDES_8: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Often, yes. Relapse usually involves small movements of front teeth, which aligners may handle well. At Dentalkrafts, aligners are worn 20 to 22 hours a day with reviews every few weeks. Larger bite changes may need fixed braces; our post on [types of teeth braces](/blog/teeth-braces-types) explains those options, and our answer on [clear aligners or braces](/answers/clear-aligners-or-braces) covers the choice."
+        "text": "Often, yes. Relapse usually involves small movements of front teeth, which aligners may handle well. At Dentalkrafts, aligners are worn 20 to 22 hours a day with reviews every few weeks. Larger bite changes may need fixed braces; our guide on [types of teeth braces](/guides/teeth-braces-types) explains those options, and our answer on [clear aligners or braces](/answers/clear-aligners-or-braces) covers the choice."
       },
       {
         "type": "p",

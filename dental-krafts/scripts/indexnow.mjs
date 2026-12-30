@@ -75,6 +75,15 @@ async function collectUrls(signal) {
       }
     });
 
+  // Old /blog URLs that now 301 to /guides: ping them too so engines re-crawl
+  // and pick up the redirect sooner.
+  try {
+    const moved = JSON.parse(await readFile(path.join(process.cwd(), "data/blog-moved.json"), "utf8")).slugs;
+    urls.push(`https://${HOST}/blog`, ...moved.map((s) => `https://${HOST}/blog/${s}`));
+  } catch {
+    // list missing: sitemap URLs only
+  }
+
   let result = onHost(urls);
   if (result.length === 0 && !source.startsWith("https://")) {
     // Local sitemap had no URLs on the canonical host; use the live one.

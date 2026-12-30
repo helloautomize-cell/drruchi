@@ -41,10 +41,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const sections = g.body.filter((b) => b.type === "h2");
   const toc = [
     ...sections.map((s) => ({ id: s.id, label: s.text })),
-    { id: "takeaways", label: "Key takeaways" },
-    { id: "faq", label: "Common questions" },
-    { id: "sources", label: "Sources" },
+    ...(g.takeaways.length ? [{ id: "takeaways", label: "Key takeaways" }] : []),
+    ...(g.faq.length ? [{ id: "faq", label: g.faqTitle ?? "Common questions" }] : []),
+    ...(g.sources.length ? [{ id: "sources", label: "Sources" }] : []),
   ];
+  // Guides moved from the old blog have no guide-specific answers yet, so fall back to the treatment's.
+  const pa = answersFor(`/guides/${g.slug}`);
+  const answers = pa.length ? pa : answersFor(g.treatment.href);
   // Same-category guides first, newest first; lists are capped so pages stay short as the library grows.
   const others = [...GUIDES].filter((x) => x.slug !== g.slug)
     .sort((a, b) => Number(b.category === g.category) - Number(a.category === g.category) || b.published.localeCompare(a.published));
@@ -82,31 +85,39 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <div className="wrap gd-body">
         <GuideToc links={toc} url={url} title={g.title} />
         <div className="gd-prose">
-          <aside className="gd-quick" aria-label="Quick answer">
-            <p className="gd-quick-h"><span className="tri" aria-hidden="true"><i /><i /><i /></span>Quick answer</p>
-            <p><Inline text={g.quick} /></p>
-          </aside>
+          {g.quick && (
+            <aside className="gd-quick" aria-label="Quick answer">
+              <p className="gd-quick-h"><span className="tri" aria-hidden="true"><i /><i /><i /></span>Quick answer</p>
+              <p><Inline text={g.quick} /></p>
+            </aside>
+          )}
           <GuideBlocks g={g} />
-          <PatientAnswers items={answersFor(`/guides/${g.slug}`)} />
+          <PatientAnswers items={answers} />
           <h2 className="gd-bh2 gd-small-h">Read next</h2>
           <ul className="gd-rel">
             {readNext.map((o) => <li key={o.slug}><Link href={`/guides/${o.slug}`}>{o.title}</Link></li>)}
             <li><Link href={g.treatment.href}>{g.treatment.name} at Dentalkrafts</Link></li>
           </ul>
-          <aside className="gd-take" id="takeaways" aria-labelledby={`tk-${g.slug}`}>
-            <h2 id={`tk-${g.slug}`} className="gd-take-h">Key takeaways</h2>
-            <ol>{g.takeaways.map((t, i) => <li key={i}><Inline text={t} /></li>)}</ol>
-          </aside>
-          <section className="gd-faq" id="faq" aria-labelledby={`fq-${g.slug}`}>
-            <h2 id={`fq-${g.slug}`} className="gd-bh2">Common questions</h2>
-            {g.faq.map((f, i) => (
-              <details key={i}><summary><h3>{f.q}</h3><span className="gd-pl"><Icon name="plus" cls="ic ic-sm" /></span></summary><p>{f.a}</p></details>
-            ))}
-          </section>
-          <section className="gd-src" id="sources" aria-labelledby={`sq-${g.slug}`}>
-            <h2 id={`sq-${g.slug}`} className="gd-bh2 gd-small-h">Sources</h2>
-            <ol>{g.sources.map((s, i) => <li key={i}><a href={s.url} rel="noopener" target="_blank">{s.title}</a> <span>· {s.site}</span></li>)}</ol>
-          </section>
+          {g.takeaways.length > 0 && (
+            <aside className="gd-take" id="takeaways" aria-labelledby={`tk-${g.slug}`}>
+              <h2 id={`tk-${g.slug}`} className="gd-take-h">Key takeaways</h2>
+              <ol>{g.takeaways.map((t, i) => <li key={i}><Inline text={t} /></li>)}</ol>
+            </aside>
+          )}
+          {g.faq.length > 0 && (
+            <section className="gd-faq" id="faq" aria-labelledby={`fq-${g.slug}`}>
+              <h2 id={`fq-${g.slug}`} className="gd-bh2">{g.faqTitle ?? "Common questions"}</h2>
+              {g.faq.map((f, i) => (
+                <details key={i}><summary><h3>{f.q}</h3><span className="gd-pl"><Icon name="plus" cls="ic ic-sm" /></span></summary><p>{f.a}</p></details>
+              ))}
+            </section>
+          )}
+          {g.sources.length > 0 && (
+            <section className="gd-src" id="sources" aria-labelledby={`sq-${g.slug}`}>
+              <h2 id={`sq-${g.slug}`} className="gd-bh2 gd-small-h">Sources</h2>
+              <ol>{g.sources.map((s, i) => <li key={i}><a href={s.url} rel="noopener" target="_blank">{s.title}</a> <span>· {s.site}</span></li>)}</ol>
+            </section>
+          )}
           <div className="gd-disc">
             <p>This guide is general information and does not replace an examination by a dentist. If you are in pain or have swelling, call either clinic.</p>
             <ShareButtons url={url} title={g.title} />

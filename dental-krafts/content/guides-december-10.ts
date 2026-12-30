@@ -487,7 +487,7 @@ export const DECEMBER_GUIDES_10: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Grinding and clenching are common contributors to jaw strain. Our main guide, [teeth grinding (bruxism): causes, damage and treatment](/guides/teeth-grinding-bruxism-causes-damage-treatment), covers grinding in depth. For gentle stretches, see [TMJ exercises for pain relief](/blog/tmj-exercises-pain-relief). This article focuses on the decision of when clicking and locking need attention."
+        "text": "Grinding and clenching are common contributors to jaw strain. Our main guide, [teeth grinding (bruxism): causes, damage and treatment](/guides/teeth-grinding-bruxism-causes-damage-treatment), covers grinding in depth. For gentle stretches, see [TMJ exercises for pain relief](/guides/tmj-exercises-pain-relief). This article focuses on the decision of when clicking and locking need attention."
       },
       {
         "type": "h2",
@@ -738,7 +738,7 @@ export const DECEMBER_GUIDES_10: Guide[] = [
       },
       {
         "type": "p",
-        "text": "Milk teeth, also called primary teeth, have thinner enamel than adult teeth, so they can show flattening from grinding. In many children this wear is mild and the teeth are replaced in time by permanent teeth. That said, [milk teeth still matter](/blog/why-milk-teeth-matter) for chewing, speech and holding space for adult teeth, so heavy wear, pain or chipping deserves a look."
+        "text": "Milk teeth, also called primary teeth, have thinner enamel than adult teeth, so they can show flattening from grinding. In many children this wear is mild and the teeth are replaced in time by permanent teeth. That said, [milk teeth still matter](/guides/why-milk-teeth-matter) for chewing, speech and holding space for adult teeth, so heavy wear, pain or chipping deserves a look."
       },
       {
         "type": "p",

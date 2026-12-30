@@ -44,7 +44,6 @@ function build(): string {
   lines.push("");
   lines.push(`- [Before and after results](${U("/gallery")}), cases shared with patient consent`);
   lines.push(`- [Patient stories](${U("/patient-stories")}), verified reviews from Practo and Justdial`);
-  lines.push(`- [Blog](${U("/blog")}), dental questions answered by the specialists`);
   lines.push(`- [Patient guides](${U("/guides")}), in-depth, plain-language guides written by one specialist and medically reviewed by the other`);
   for (const g of guidesByDate()) {
     lines.push(`  - [${g.title}](${U(`/guides/${g.slug}`)}), ${g.excerpt}`);
