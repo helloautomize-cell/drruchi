@@ -410,7 +410,7 @@ export const treatments: Treatment[] = [
       { q: "Will it look like my other teeth?", a: "Yes. We match shade and shape, and check it with you before cementing." },
       { q: "Bridge or implant?", a: "An implant doesn't touch the neighbouring teeth. A bridge is quicker and doesn't need surgery. Dr Ruchi will explain which suits you." },
     ],
-    resultFiles: ["ba-12-smile-makeover", "ba-13-smile-makeover", "ba-16-crowns", "ba-08-teeth-whitening"],
+    resultFiles: ["ba-50-upper-crowns", "ba-12-smile-makeover", "ba-13-smile-makeover", "ba-16-crowns", "ba-08-teeth-whitening"],
     reviewIds: ["anshul"],
     related: ["root-canal-treatment", "dental-implants", "dental-veneers"],
   },
