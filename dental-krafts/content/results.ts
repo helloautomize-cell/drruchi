@@ -50,6 +50,22 @@ export const cases: Case[] = [
   { file: "ba-31-dental", cat: "Repairs", caption: "Worn edges rebuilt with tooth-coloured materials." },
   { file: "ba-32-dental", cat: "Repairs", caption: "Chipped teeth restored in one visit." },
   { file: "ba-33-dental", cat: "Repairs", caption: "Uneven front teeth evened out." },
+  // Cases 34-48: shared by the clinic with patient consent, 27-28 Dec 2026
+  { file: "ba-34-teeth-whitening", cat: "Whitening and cleaning", caption: "Yellowed teeth brightened with in-clinic whitening." },
+  { file: "ba-35-teeth-whitening", cat: "Whitening and cleaning", caption: "Upper and lower teeth lifted several shades with professional whitening." },
+  { file: "ba-36-teeth-whitening", cat: "Whitening and cleaning", caption: "Yellow-toned front teeth whitened in the clinic." },
+  { file: "ba-37-dental-implants", cat: "Implants", caption: "Several missing teeth replaced with a fixed, implant-supported bridge." },
+  { file: "ba-38-dental-implants", cat: "Implants", caption: "Missing upper teeth replaced with implants and crowns." },
+  { file: "ba-39-dental-implants", cat: "Implants", caption: "Gaps in the upper smile filled with implant-supported teeth." },
+  { file: "ba-40-dental-implant", cat: "Implants", caption: "A missing upper tooth replaced with an implant crown matched to its neighbours." },
+  { file: "ba-41-implant-supported-teeth", cat: "Implants", caption: "Missing upper teeth replaced with implant-supported fixed teeth." },
+  { file: "ba-42-dental-implant", cat: "Implants", caption: "A missing upper tooth restored with an implant." },
+  { file: "ba-43-front-tooth-implant", cat: "Implants", caption: "A missing front tooth replaced with an implant crown." },
+  { file: "ba-44-dental-veneers", cat: "Veneers and gaps", caption: "Stained, uneven front teeth covered with veneers." },
+  { file: "ba-45-dental-veneers", cat: "Veneers and gaps", caption: "Discoloured front teeth reshaped and brightened with veneers." },
+  { file: "ba-46-gap-closure", cat: "Veneers and gaps", caption: "Gaps between the front teeth closed for an even smile." },
+  { file: "ba-47-smile-makeover-veneers", cat: "Veneers and gaps", caption: "Stained, worn teeth rebuilt in a smile makeover with veneers." },
+  { file: "ba-48-dental-veneers", cat: "Veneers and gaps", caption: "Chipped, worn and discoloured front teeth rebuilt with veneers." },
 ];
 
 export const visibleCases = cases.filter((c) => c.consent !== false);
