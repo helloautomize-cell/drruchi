@@ -69,6 +69,7 @@ export const cases: Case[] = [
   { file: "ba-49-replaced-front-teeth", cat: "Crowns and bridges", caption: "Missing upper front teeth replaced with a fixed row of teeth." },
   { file: "ba-50-upper-crowns", cat: "Crowns and bridges", caption: "Worn, stained upper teeth replaced with a new row of crowns." },
   { file: "ba-51-front-tooth-repair", cat: "Repairs", caption: "A broken front tooth rebuilt to match its neighbours." },
+  { file: "ba-52-replaced-front-teeth-smile", cat: "Crowns and bridges", caption: "The same smile before and after missing upper front teeth were replaced, seen without a retractor." },
 ];
 
 export const visibleCases = cases.filter((c) => c.consent !== false);

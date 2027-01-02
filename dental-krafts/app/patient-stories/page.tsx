@@ -5,6 +5,7 @@ import { Icon } from "@/components/icons";
 import { ReelCard } from "@/components/media";
 import { CtaBand } from "@/components/bits";
 import { PatientPhotos } from "@/components/patient-photos";
+import { PatientSmiles } from "@/components/patient-smiles";
 import { StoriesFilter } from "@/components/stories-filter";
 import { reviews } from "@/content/reviews";
 import { site } from "@/content/site";
@@ -54,6 +55,12 @@ export default function PatientStories() {
       <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
         <div className="head"><div><span className="eyebrow">At the clinic</span><h2 className="d h2">Our patients, <em>with Dr Ruchi.</em></h2></div></div>
         <PatientPhotos />
+      </div></section>
+
+      {/* Smiles after treatment */}
+      <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
+        <div className="head"><div><span className="eyebrow">After treatment</span><h2 className="d h2">New smiles, <em>in the chair.</em></h2></div></div>
+        <PatientSmiles />
       </div></section>
 
       {/* Videos */}
