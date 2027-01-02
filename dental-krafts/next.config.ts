@@ -32,6 +32,7 @@ const nextConfig: NextConfig = {
       { source: "/guides/invisalign-and-other-clear-aligners", destination: "/invisalign", permanent: true },
       { source: "/treatment-costs", destination: "/treatments", permanent: true },
       { source: "/our-doctors", destination: "/our-dentists", permanent: true },
+      { source: "/testimonials", destination: "/patient-stories", permanent: true },
       { source: "/blog/tooth-filling-treatment-type-cost", destination: "/guides/tooth-filling-treatment-types", permanent: true },
       // posts merged into treatment pages and guides (17 Nov 2026)
       { source: "/blog/ex-aiims-dentists-gurgaon", destination: "/our-dentists", permanent: true },
