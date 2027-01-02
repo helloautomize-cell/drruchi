@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 import { CtaBand } from "@/components/bits";
 import { GalleryGrid } from "@/components/gallery-grid";
+import { PatientSmiles } from "@/components/patient-smiles";
 import { visibleCases } from "@/content/results";
 import { JsonLd, imageObject, breadcrumb } from "@/lib/schema";
 
@@ -38,6 +39,11 @@ export default function Gallery() {
       <section className="sp"><div className="wrap">
         <GalleryGrid cases={visibleCases} />
         <p className="note" style={{ marginTop: 24 }}>Shared with patient consent. Results vary from person to person, your dentist will show you what's realistic for your teeth.</p>
+      </div></section>
+
+      <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
+        <div className="head"><div><span className="eyebrow">After treatment</span><h2 className="d h2">The smiles <em>behind the results.</em></h2></div></div>
+        <PatientSmiles />
       </div></section>
 
       <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">

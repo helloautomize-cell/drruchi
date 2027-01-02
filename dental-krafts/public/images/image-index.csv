@@ -134,3 +134,7 @@ P05,patients/patient-with-dr-ruchi-clinic.webp,REAL,"Patient with Dr Ruchi Goel 
 BA49,results/split/ba-49-replaced-front-teeth__before.webp + __after.webp,REAL,"Before/after, Crowns and bridges: Missing upper front teeth replaced with a fixed row of teeth. Shared by clinic 27 Dec 2026",clinic email
 BA50,results/split/ba-50-upper-crowns__before.webp + __after.webp,REAL,"Before/after, Crowns and bridges: Worn, stained upper teeth replaced with a new row of crowns. Shared by clinic 27 Dec 2026",clinic email
 BA51,results/split/ba-51-front-tooth-repair__before.webp + __after.webp,REAL,"Before/after, Repairs: A broken front tooth rebuilt to match its neighbours. Shared by clinic 27 Dec 2026",clinic email
+BA52,results/split/ba-52-replaced-front-teeth-smile__before.webp + __after.webp,REAL,"Before/after smile view, same patient as BA49. Shared by clinic 27 Dec 2026",clinic email
+P06,patients/patient-smile-after-fixed-front-teeth.webp,REAL,"Patient smiling after missing front teeth replaced (BA49), shared with consent 27 Dec 2026",clinic email
+P07,patients/patient-smile-after-new-crowns.webp,REAL,"Patient smiling with new upper crowns (BA50), shared with consent 27 Dec 2026",clinic email
+P08,patients/patient-laughing-after-new-crowns.webp,REAL,"Patient laughing after new upper crowns (BA50), shared with consent 27 Dec 2026",clinic email
