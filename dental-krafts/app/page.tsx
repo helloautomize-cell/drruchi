@@ -230,7 +230,7 @@ export default function Home() {
           <p className="case-k" data-k>{HOME_CASES[0]?.cat}</p>
           <p className="case-c" data-c>{HOME_CASES[0]?.caption}</p>
           <p className="fine">Shared with patient consent. Individual results vary.</p>
-          <div className="row"><Link className="tl" href="/gallery">See all 33 cases <Icon name="arrow-right" cls="ic ic-sm" /></Link></div>
+          <div className="row" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 18 }}><BookLink className="btn btn-p btn-sm">Plan a result like this <Icon name="arrow-right" cls="ic ic-sm" /></BookLink><Link className="tl" href="/gallery">See all 33 cases <Icon name="arrow-right" cls="ic ic-sm" /></Link></div>
         </div>
         <BaShowcase cases={HOME_CASES} />
       </div></section>

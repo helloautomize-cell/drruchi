@@ -98,6 +98,19 @@ export default function DrParmodGulia() {
         </ul>
       </div></section>
 
+      <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
+        <aside className="icta" aria-label="Book a consultation">
+          <div>
+            <b>Is your child due for a check-up?</b>
+            <p>Dr Parmod sees children from their first tooth onwards, gently and at their pace. Book a visit or message us with a question first.</p>
+          </div>
+          <div className="icta-a">
+            <Link className="btn btn-p" href="/contact-us?doctor=Dr%20Parmod%20Gulia">Book a visit <Icon name="arrow-right" cls="ic ic-sm" /></Link>
+            <a className="btn btn-wa" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> WhatsApp</a>
+          </div>
+        </aside>
+      </div></section>
+
       {/* 6 · Cases */}
       {CASES.length > 0 && (
         <section className="sec"><div className="wrap rx">
