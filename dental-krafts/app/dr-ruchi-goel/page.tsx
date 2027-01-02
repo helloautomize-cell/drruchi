@@ -105,6 +105,19 @@ export default function DrRuchiGoel() {
         </ul>
       </div></section>
 
+      <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
+        <aside className="icta" aria-label="Book a consultation">
+          <div>
+            <b>Is your concern on this list?</b>
+            <p>Dr Ruchi plans every implant, crown and smile makeover herself. Book a visit and bring any X-rays you already have.</p>
+          </div>
+          <div className="icta-a">
+            <Link className="btn btn-p" href="/contact-us?doctor=Dr%20Ruchi%20Goel">Book a visit <Icon name="arrow-right" cls="ic ic-sm" /></Link>
+            <a className="btn btn-wa" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> WhatsApp</a>
+          </div>
+        </aside>
+      </div></section>
+
       {/* 6 · Cases */}
       <section className="sec"><div className="wrap rx">
         <div>

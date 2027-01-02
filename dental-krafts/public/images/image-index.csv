@@ -114,3 +114,27 @@ BA30,results/ba-30-dental.webp,REAL,"Before/after, site label: 'dental treatment
 BA31,results/ba-31-dental.webp,REAL,"Before/after, site label: 'best dental treatment gurgaon'",img-before-after-002.webp
 BA32,results/ba-32-dental.webp,REAL,"Before/after, site label: 'dental treatment gurgaon'",img-before-after-003.webp
 BA33,results/ba-33-dental.webp,REAL,"Before/after, site label: 'dental treatment gurgaon'",img-before-after-004.webp
+BA34,results/split/ba-34-teeth-whitening__before.webp + __after.webp,REAL,"Before/after, Whitening and cleaning: Yellowed teeth brightened with in-clinic whitening. Shared by clinic 27-28 Dec 2026",clinic email
+BA35,results/split/ba-35-teeth-whitening__before.webp + __after.webp,REAL,"Before/after, Whitening and cleaning: Upper and lower teeth lifted several shades with professional whitening. Shared by clinic 27-28 Dec 2026",clinic email
+BA36,results/split/ba-36-teeth-whitening__before.webp + __after.webp,REAL,"Before/after, Whitening and cleaning: Yellow-toned front teeth whitened in the clinic. Shared by clinic 27-28 Dec 2026",clinic email
+BA37,results/split/ba-37-dental-implants__before.webp + __after.webp,REAL,"Before/after, Implants: Several missing teeth replaced with a fixed, implant-supported bridge. Shared by clinic 27-28 Dec 2026",clinic email
+BA38,results/split/ba-38-dental-implants__before.webp + __after.webp,REAL,"Before/after, Implants: Missing upper teeth replaced with implants and crowns. Shared by clinic 27-28 Dec 2026",clinic email
+BA39,results/split/ba-39-dental-implants__before.webp + __after.webp,REAL,"Before/after, Implants: Gaps in the upper smile filled with implant-supported teeth. Shared by clinic 27-28 Dec 2026",clinic email
+BA40,results/split/ba-40-dental-implant__before.webp + __after.webp,REAL,"Before/after, Implants: A missing upper tooth replaced with an implant crown matched to its neighbours. Shared by clinic 27-28 Dec 2026",clinic email
+BA41,results/split/ba-41-implant-supported-teeth__before.webp + __after.webp,REAL,"Before/after, Implants: Missing upper teeth replaced with implant-supported fixed teeth. Shared by clinic 27-28 Dec 2026",clinic email
+BA42,results/split/ba-42-dental-implant__before.webp + __after.webp,REAL,"Before/after, Implants: A missing upper tooth restored with an implant. Shared by clinic 27-28 Dec 2026",clinic email
+BA43,results/split/ba-43-front-tooth-implant__before.webp + __after.webp,REAL,"Before/after, Implants: A missing front tooth replaced with an implant crown. Shared by clinic 27-28 Dec 2026",clinic email
+BA44,results/split/ba-44-dental-veneers__before.webp + __after.webp,REAL,"Before/after, Veneers and gaps: Stained, uneven front teeth covered with veneers. Shared by clinic 27-28 Dec 2026",clinic email
+BA45,results/split/ba-45-dental-veneers__before.webp + __after.webp,REAL,"Before/after, Veneers and gaps: Discoloured front teeth reshaped and brightened with veneers. Shared by clinic 27-28 Dec 2026",clinic email
+BA46,results/split/ba-46-gap-closure__before.webp + __after.webp,REAL,"Before/after, Veneers and gaps: Gaps between the front teeth closed for an even smile. Shared by clinic 27-28 Dec 2026",clinic email
+BA47,results/split/ba-47-smile-makeover-veneers__before.webp + __after.webp,REAL,"Before/after, Veneers and gaps: Stained, worn teeth rebuilt in a smile makeover with veneers. Shared by clinic 27-28 Dec 2026",clinic email
+BA48,results/split/ba-48-dental-veneers__before.webp + __after.webp,REAL,"Before/after, Veneers and gaps: Chipped, worn and discoloured front teeth rebuilt with veneers. Shared by clinic 27-28 Dec 2026",clinic email
+P04,patients/patient-with-dr-ruchi-treatment-room.webp,REAL,"Patient with Dr Ruchi Goel in treatment room, shared with consent 27 Dec 2026",clinic email
+P05,patients/patient-with-dr-ruchi-clinic.webp,REAL,"Patient with Dr Ruchi Goel at the clinic, shared with consent 27 Dec 2026",clinic email
+BA49,results/split/ba-49-replaced-front-teeth__before.webp + __after.webp,REAL,"Before/after, Crowns and bridges: Missing upper front teeth replaced with a fixed row of teeth. Shared by clinic 27 Dec 2026",clinic email
+BA50,results/split/ba-50-upper-crowns__before.webp + __after.webp,REAL,"Before/after, Crowns and bridges: Worn, stained upper teeth replaced with a new row of crowns. Shared by clinic 27 Dec 2026",clinic email
+BA51,results/split/ba-51-front-tooth-repair__before.webp + __after.webp,REAL,"Before/after, Repairs: A broken front tooth rebuilt to match its neighbours. Shared by clinic 27 Dec 2026",clinic email
+BA52,results/split/ba-52-replaced-front-teeth-smile__before.webp + __after.webp,REAL,"Before/after smile view, same patient as BA49. Shared by clinic 27 Dec 2026",clinic email
+P06,patients/patient-smile-after-fixed-front-teeth.webp,REAL,"Patient smiling after missing front teeth replaced (BA49), shared with consent 27 Dec 2026",clinic email
+P07,patients/patient-smile-after-new-crowns.webp,REAL,"Patient smiling with new upper crowns (BA50), shared with consent 27 Dec 2026",clinic email
+P08,patients/patient-laughing-after-new-crowns.webp,REAL,"Patient laughing after new upper crowns (BA50), shared with consent 27 Dec 2026",clinic email

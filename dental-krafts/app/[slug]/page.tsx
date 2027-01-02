@@ -136,6 +136,16 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
                 {(v?.options ?? t.options).map((o) => <div key={o.title}><b>{o.title}</b><span>{o.text}</span></div>)}
               </div>
               <GsImg i={2} />
+              <aside className="icta" aria-label="Book a consultation">
+                <div>
+                  <b>Not sure which option is right for your teeth?</b>
+                  <p>An examination and X-ray tell us what will actually last. You get every option in writing, with the cost, before anything starts.</p>
+                </div>
+                <div className="icta-a">
+                  <Link className="btn btn-p" href={`/contact-us?concern=${encodeURIComponent(t.name)}`}>Book a consultation <Icon name="arrow-right" cls="ic ic-sm" /></Link>
+                  <a className="btn btn-wa" href={waUrl(`Hello Dentalkrafts, I'd like to ask which ${t.name.toLowerCase()} option suits me.`)}><Icon name="whatsapp" cls="ic ic-sm" /> Ask on WhatsApp</a>
+                </div>
+              </aside>
             </section>
           )}
           {(v?.steps.length || t.steps.length > 0) && (

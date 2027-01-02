@@ -1725,21 +1725,35 @@ body .btn-wa:hover { box-shadow: 0 18px 36px -16px rgba(31,122,77,.7); }
 }
 
 /* Patient photo strip (23 Dec 2026) */
-.pts{display:grid;grid-template-columns:.889fr 1.333fr .8fr;gap:14px;align-items:start;margin-top:34px}
+.pts{display:grid;grid-template-columns:.889fr 1.333fr .8fr .75fr .75fr;gap:14px;align-items:start;margin-top:34px}
 .pts .pt{margin:0}
 .pts .ph{border-radius:var(--r-lg)}
 .pts .p1 .ph{aspect-ratio:8/9}
 .pts .p2 .ph{aspect-ratio:4/3}
 .pts .p3 .ph{aspect-ratio:4/5}
+.pts .p4 .ph,.pts .p5 .ph{aspect-ratio:3/4}
 .pts .ph img{object-position:50% 70%}
 .pts-cap{grid-column:1/-1;margin:2px 0 0;font-size:13.5px;color:var(--ink-2)}
+.pts.pts-sm{grid-template-columns:repeat(3,1fr)}
+.pts.pts-sm .ph{aspect-ratio:4/5}
+.pts.pts-sm .ph img{object-position:50% 50%}
 @media (max-width:640px){
   .pts{grid-template-columns:1fr 1fr;gap:10px}
   .pts .p2{grid-column:1/-1;order:-1}
   .pts .p1 .ph,.pts .p3 .ph{aspect-ratio:4/5}
+  .pts.pts-sm{grid-template-columns:1fr 1fr}
+  .pts.pts-sm .pt:first-child{grid-column:1/-1}
 }
 
 /* Medical tourism: visitor video story (23 Dec 2026) */
 .mt-vs{grid-template-columns:minmax(0,340px) minmax(0,1fr)}
 .mt-vs-v{max-width:340px;width:100%}
 @media (max-width:760px){.mt-vs{grid-template-columns:1fr}.mt-vs-v{max-width:320px;margin:0 auto}}
+
+/* In-content CTA */
+.icta{margin:30px 0 4px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 26px;padding:22px 24px;border-radius:var(--r-lg);background:linear-gradient(135deg,var(--peach),var(--white) 70%);border:1px solid color-mix(in oklab,var(--orange) 22%,transparent)}
+.icta>div:first-child{flex:1 1 280px;min-width:0}
+.icta b{display:block;font:500 clamp(19px,1.8vw,23px)/1.25 var(--display);color:var(--ink)}
+.icta p{margin:6px 0 0;color:var(--ink-2);line-height:1.55}
+.icta-a{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:600px){.icta-a{width:100%}.icta-a .btn{flex:1 1 100%;justify-content:center}}

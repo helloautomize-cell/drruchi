@@ -5,6 +5,7 @@ import { Icon } from "@/components/icons";
 import { ReelCard } from "@/components/media";
 import { CtaBand, Eb } from "@/components/bits";
 import { StoriesFilter } from "@/components/stories-filter";
+import { PatientSmiles } from "@/components/patient-smiles";
 import { TmProvider, TmTile, TmFan, TmInk, TmWatch } from "@/components/testimonials";
 import { reviews } from "@/content/reviews";
 import { testimonials, tmPhotos } from "@/content/testimonials";
@@ -142,6 +143,15 @@ export default function PatientStories() {
           ))}
         </div>
       </section>
+
+      {/* 4b · Smiles after treatment */}
+      <section className="sec" style={{ paddingTop: 0 }}><div className="wrap">
+        <div className="sh">
+          <Eb r>After treatment</Eb>
+          <h2 className="d h2" data-split>New smiles, <em>in the chair.</em></h2>
+        </div>
+        <PatientSmiles />
+      </div></section>
 
       {/* 5 · More videos (existing reels + YouTube) */}
       <section className="sec tint-mist"><div className="wrap">

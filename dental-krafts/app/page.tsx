@@ -11,7 +11,7 @@ import { BaShowcase } from "@/components/ba-slider";
 import { BookingV5, BookLink } from "@/components/booking-form";
 import { QA, Eb } from "@/components/bits";
 import { PatientPhotos } from "@/components/patient-photos";
-import { caseByFile } from "@/content/results";
+import { caseByFile, visibleCases } from "@/content/results";
 import { homeFaqs } from "@/content/faqs";
 import { clinics } from "@/content/clinics";
 import { JsonLd, faqPage, videoObject } from "@/lib/schema";
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
 };
 
 const HOME_CASES = [
+  "ba-43-front-tooth-implant", "ba-44-dental-veneers", "ba-34-teeth-whitening",
   "ba-13-smile-makeover", "ba-12-smile-makeover", "ba-16-crowns", "ba-24-full-mouth-rehabilitation",
   "ba-01-direct-veneers", "ba-07-gap-filling", "ba-03-back-teeth-implant", "ba-14-dentures",
   "ba-18-deep-cleaning-stain-removal",
@@ -230,7 +231,7 @@ export default function Home() {
           <p className="case-k" data-k>{HOME_CASES[0]?.cat}</p>
           <p className="case-c" data-c>{HOME_CASES[0]?.caption}</p>
           <p className="fine">Shared with patient consent. Individual results vary.</p>
-          <div className="row"><Link className="tl" href="/gallery">See all 33 cases <Icon name="arrow-right" cls="ic ic-sm" /></Link></div>
+          <div className="row" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 18 }}><BookLink className="btn btn-p btn-sm">Plan a result like this <Icon name="arrow-right" cls="ic ic-sm" /></BookLink><Link className="tl" href="/gallery">See all {visibleCases.length} cases <Icon name="arrow-right" cls="ic ic-sm" /></Link></div>
         </div>
         <BaShowcase cases={HOME_CASES} />
       </div></section>

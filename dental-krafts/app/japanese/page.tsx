@@ -61,6 +61,12 @@ export default function Japanese() {
           <div className="prose" style={{ fontFamily: "inherit" }}>
             {s.paras.map((t, j) => <p key={j} style={{ fontFamily: "inherit" }}>{t}</p>)}
           </div>
+          {i === Math.floor(p.sections.length / 2) - 1 && (
+            <div className="icta-a" style={{ marginTop: 26 }}>
+              <Link className="btn btn-p" href="/contact-us">{p.ctaBook} <Icon name="arrow-right" cls="ic ic-sm" /></Link>
+              <a className="btn btn-wa" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> {p.ctaWa}</a>
+            </div>
+          )}
         </div></section>
       ))}
 

@@ -75,6 +75,19 @@ export default function AboutUs() {
         </div>
       </div></section>
 
+      <section className="sp" style={{ paddingTop: 0 }}><div className="wrap">
+        <aside className="icta" aria-label="Book a consultation">
+          <div>
+            <b>See how we work, first-hand.</b>
+            <p>Book a consultation at Sector 53 or Sector 57. You leave with a written plan and the cost, with no pressure to start that day.</p>
+          </div>
+          <div className="icta-a">
+            <Link className="btn btn-p" href="/contact-us">Book a visit <Icon name="arrow-right" cls="ic ic-sm" /></Link>
+            <a className="btn btn-wa" href={site.whatsappLink}><Icon name="whatsapp" cls="ic ic-sm" /> WhatsApp</a>
+          </div>
+        </aside>
+      </div></section>
+
       {/* Milestones */}
       <section className="sp"><div className="wrap">
         <div className="head"><div><span className="eyebrow">Milestones</span><h2 className="d h2">The road <em>so far.</em></h2></div></div>
