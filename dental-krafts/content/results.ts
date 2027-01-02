@@ -66,6 +66,9 @@ export const cases: Case[] = [
   { file: "ba-46-gap-closure", cat: "Veneers and gaps", caption: "Gaps between the front teeth closed for an even smile." },
   { file: "ba-47-smile-makeover-veneers", cat: "Veneers and gaps", caption: "Stained, worn teeth rebuilt in a smile makeover with veneers." },
   { file: "ba-48-dental-veneers", cat: "Veneers and gaps", caption: "Chipped, worn and discoloured front teeth rebuilt with veneers." },
+  { file: "ba-49-replaced-front-teeth", cat: "Crowns and bridges", caption: "Missing upper front teeth replaced with a fixed row of teeth." },
+  { file: "ba-50-upper-crowns", cat: "Crowns and bridges", caption: "Worn, stained upper teeth replaced with a new row of crowns." },
+  { file: "ba-51-front-tooth-repair", cat: "Repairs", caption: "A broken front tooth rebuilt to match its neighbours." },
 ];
 
 export const visibleCases = cases.filter((c) => c.consent !== false);

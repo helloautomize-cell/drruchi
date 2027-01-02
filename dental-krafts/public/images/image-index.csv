@@ -131,3 +131,6 @@ BA47,results/split/ba-47-smile-makeover-veneers__before.webp + __after.webp,REAL
 BA48,results/split/ba-48-dental-veneers__before.webp + __after.webp,REAL,"Before/after, Veneers and gaps: Chipped, worn and discoloured front teeth rebuilt with veneers. Shared by clinic 27-28 Dec 2026",clinic email
 P04,patients/patient-with-dr-ruchi-treatment-room.webp,REAL,"Patient with Dr Ruchi Goel in treatment room, shared with consent 27 Dec 2026",clinic email
 P05,patients/patient-with-dr-ruchi-clinic.webp,REAL,"Patient with Dr Ruchi Goel at the clinic, shared with consent 27 Dec 2026",clinic email
+BA49,results/split/ba-49-replaced-front-teeth__before.webp + __after.webp,REAL,"Before/after, Crowns and bridges: Missing upper front teeth replaced with a fixed row of teeth. Shared by clinic 27 Dec 2026",clinic email
+BA50,results/split/ba-50-upper-crowns__before.webp + __after.webp,REAL,"Before/after, Crowns and bridges: Worn, stained upper teeth replaced with a new row of crowns. Shared by clinic 27 Dec 2026",clinic email
+BA51,results/split/ba-51-front-tooth-repair__before.webp + __after.webp,REAL,"Before/after, Repairs: A broken front tooth rebuilt to match its neighbours. Shared by clinic 27 Dec 2026",clinic email
